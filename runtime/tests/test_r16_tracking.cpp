@@ -87,7 +87,7 @@ void pinned_resume() {
 }
 int main() try {
     using namespace std::chrono_literals;
-    static_assert(cadence::capture(false,true,false,true)==40ms && cadence::capture(false,false,false,true)==65ms &&
+    static_assert(cadence::capture(false,true,false,true)==16ms && cadence::capture(false,false,false,true)==65ms &&
         cadence::capture(false,false,false)==85ms && cadence::capture(false,false,true)==220ms);
     continuity();ticks();pinned_resume();
     std::puts("R16 display, source-bound WGC policy, four tested misses, 60s terrain identity: passed");

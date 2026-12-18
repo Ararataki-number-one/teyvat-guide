@@ -143,9 +143,9 @@ void preferences_and_cadence() {
         ensure(visible_completion(hide,state,true) && (visible_completion(hide,state,false)==(!hide || state!=1)),
                "completion filter hid target or noncompleted");
     using namespace std::chrono_literals;
-    static_assert(cadence::capture(false,true,false)==40ms && cadence::capture(false,false,false)==85ms &&
+    static_assert(cadence::capture(false,true,false)==16ms && cadence::capture(false,false,false)==85ms &&
                   cadence::capture(true,true,false)==1000ms && cadence::capture(false,false,true)==220ms);
-    static_assert(!cadence::probe(true,false,true,.035,0) && cadence::probe(true,false,true,.036,0) &&
+    static_assert(!cadence::probe(true,false,true,.013,0) && cadence::probe(true,false,true,.014,0) &&
                   !cadence::probe(true,false,false,.449,0) && cadence::probe(true,false,false,.450,0) &&
                   !cadence::probe(true,true,true,1,0) && !cadence::probe(false,false,true,1,0));
     ensure(parse_pin_id("9007199254740991")==max_pin_id && !parse_pin_id("9007199254740992") &&

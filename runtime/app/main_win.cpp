@@ -742,12 +742,12 @@ struct App {
         if(!overview && v.world.valid()) {
             auto fresh=pipeline->snapshot();
             if(!fresh.world.valid() || fresh.world_held || !fresh.world_fresh(now) || fresh.world.layer!=v.world.layer ||
-               fresh.world.width!=v.world.width || fresh.world.height!=v.world.height) return;
+               fresh.epoch!=v.measured_world.epoch || fresh.world.width!=v.world.width || fresh.world.height!=v.world.height) return;
         }
         if(c.projected) {
             const auto fix=pipeline->snapshot();const auto &w=fix.world;
             if(pin_pass || overview || !pin_action(a.kind) || !v.world.valid() || !w.valid() ||
-               fix.world_held || !fix.world_fresh(now) || w.layer!=v.world.layer || w.width!=v.world.width || w.height!=v.world.height)
+               fix.world_held || !fix.world_fresh(now) || fix.epoch!=c.world_epoch || c.world_epoch!=v.measured_world.epoch || w.layer!=v.world.layer || w.width!=v.world.width || w.height!=v.world.height)
                 return;
             const Point *point=nullptr;
             if(!c.official_pin.empty()) point=markers->official(c.official_pin);
@@ -1289,7 +1289,10 @@ struct App {
         v.show_part_chain=options.show_part_chain;v.capture_preference=options.capture_view.enabled();
         v.show_official_pins=options.show_official_pins;v.official_total=official_total;v.hide_completed=options.hide_completed;v.sound_cue=options.sound_cue;
         if(world_fresh && (fix.world.pending || (fix.world.width==rc.right && fix.world.height==rc.bottom)))
-            v.world=fix.world;
+        {
+            v.measured_world=fix.world;
+            v.world=fix.world_held || fix.heartbeat>=fix.time?fix.world:fix.world.extrapolate(now);
+        }
         if(capture_problem || v.world.valid() || v.world.pending) v.pose.status=GT_LOST;
         auto health=[&] {
             if(capture_problem) return capture==CaptureHealth::denied?GuideHealth::frame_denied:GuideHealth::frame_failed;

@@ -2,6 +2,7 @@
 #include <cstdint>
 #include <limits>
 #include <utility>
+#include <tuple>
 
 namespace gt {
 namespace {
@@ -35,10 +36,13 @@ std::vector<Corner> corners(const Plane &a,int pitch) {
 
 void blur(const Plane &src,Plane &dst) {
     dst.init(src.w,src.h);
-    std::copy(src.data.begin(),src.data.end(),dst.data.begin());
+    // Only the border is unfiltered. Avoid a second full-atlas traversal.
+    std::copy_n(src.row(0),src.w,dst.row(0));
+    if(src.h>1) std::copy_n(src.row(src.h-1),src.w,dst.row(src.h-1));
     for(int y=1;y<src.h-1;++y) {
         auto top=src.row(y-1),mid=src.row(y),bot=src.row(y+1);
         auto d=dst.row(y);
+        d[0]=mid[0];d[src.w-1]=mid[src.w-1];
         for(int x=1;x<src.w-1;++x)
             d[x]=byte((4*mid[x]+2*(mid[x-1]+mid[x+1]+top[x]+bot[x])+
                        top[x-1]+top[x+1]+bot[x-1]+bot[x+1]+8)/16);
@@ -106,7 +110,9 @@ struct Index {
     }
     // Shared between a rolling view and the global index.
     static std::vector<Corner> candidates(const Plane &query,const Plane &smooth,int limit) {
-        auto candidates=corners(smooth,12);
+        // Half-resolution close views cover few source-space cells; choose
+        // more independent query corners instead of relaxing consensus.
+        auto candidates=corners(smooth,query.w<=128?8:12);
         // Flat bright UI glyphs dominate the corner-energy ranking at
         // zoom-out. Prefer distributed terrain support, not white lettering.
         for(auto &p:candidates) {
@@ -144,7 +150,7 @@ struct Index {
 };
 
 constexpr int edge=256, big_levels=6;
-constexpr double low_scale=1.4, high_scale=16.5;
+constexpr double low_scale=.42, high_scale=16.5;
 struct Fit {double x{},y{},s{};int layer{-1};};
 struct Candidate {Fit f;int support{};};
 struct Sample {float u,v,a,b;int q;};
@@ -241,7 +247,7 @@ struct BigMap::Impl {
         const int count=layer<0?int(h.layers):1;
         // Bound working-set cost; an atlas with many large layers must be
         // configured for the desired layer, not silently searched partially.
-        while(first<1 && (pixels>>2*first)>12000000) ++first;
+        while(first<1 && (pixels>>2*first)>40000000) ++first;
         if((pixels>>2*first)*count>100000000)
             throw std::invalid_argument("big map index needs an explicit layer for this atlas");
         maps.resize(h.layers);
@@ -256,10 +262,13 @@ struct BigMap::Impl {
                 if(p[mip].w<32 || p[mip].h<32) break;
                 blur(p[mip],smooth);
                 Pattern pattern(smooth.w,1.);
-                for(auto &c:corners(smooth,12))
+                for(auto &c:corners(smooth,mip==0 && pixels>12000000?18:12))
                     index.features.push_back({c.x,c.y,mip,z,pattern.describe(smooth.row(c.y)+c.x)});
             }
         }
+        // The query planes are only 256-square after bootstrap. Release
+        // temporary full-layer capacities before building the lookup table.
+        smooth=Plane{};scratch=Plane{};
         index.build();
     }
     void reset() noexcept {last={};older={};last_time=good_time=-1;history=0;}
@@ -302,7 +311,7 @@ struct BigMap::Impl {
         return a.n>300 && a.aa-a.a*a.a/a.n>a.n*30 && a.bb-a.b*a.b/a.n>a.n*17;
     }
     const Plane &plane(Fit f,int &mip) const {
-        mip=std::clamp(int(std::lround(std::log2(f.s))),first,big_levels-1);
+        mip=f.s<1.?first:std::clamp(int(std::lround(std::log2(f.s))),first,big_levels-1);
         auto &layer=maps[f.layer];
         while(mip>first && layer[mip].w<32) --mip;
         return layer[mip];
@@ -317,7 +326,7 @@ struct BigMap::Impl {
         int m;
         const auto &map=plane(f,m);
         float k=1.f/(1<<m);
-        float x=f.x*k,y=f.y*k,s=f.s*k,d=3*s;
+        float x=f.x*k,y=f.y*k,s=f.s*k,d=std::max(1.5f,3*s);
         Acc raw[4],hp[4],all_a,all_b;
         for(auto &p:points) {
             float u=x+p.u*s,v=y+p.v*s;
@@ -346,15 +355,17 @@ struct BigMap::Impl {
         const bool partial=quadrants>=2 && total>=.72 && b>=.42;
         return {total,broad || partial,quadrants};
     }
-    Fit optimize(Fit fit,bool broad) const {
+    Fit optimize(Fit fit,bool broad,bool outer=false) const {
         // Bounded coarse translation and scale search. Once in the correct
         // basin, each stage uses finer independently sampled photometrics.
         if(broad) {
             Fit winner=fit;
             double best=-2.;
-            for(int dz=-2;dz<=2;++dz) for(int dy=-4;dy<=4;++dy) for(int dx=-4;dx<=4;++dx) {
+            const int radius=outer?10:4;
+            for(int dz=-3;dz<=3;++dz) for(int dy=-radius;dy<=radius;++dy) for(int dx=-radius;dx<=radius;++dx) {
+                if(outer && std::max(std::abs(dx),std::abs(dy))<=4) continue;
                 Fit p{fit.x+dx*11*fit.s,fit.y+dy*11*fit.s,
-                    std::clamp(fit.s*(1+dz*.055),low_scale,high_scale),fit.layer};
+                    std::clamp(fit.s*(1+dz*.065),low_scale,high_scale),fit.layer};
                 auto s=score(p,search_points,0).score;
                 if(s>best) {best=s;winner=p;}
             }
@@ -373,14 +384,33 @@ struct BigMap::Impl {
         }
         return fit;
     }
-    std::pair<Fit,Proof> locked(Fit fit) const {
+    // Local-only proposal; use a sparse, independent luminance lattice
+    // during descent. No proposal (including exact prediction) is published
+    // without the dense high-pass/quadrant proof and displaced rival check.
+    Fit fast_optimize(Fit fit) const {
+        double best=score(fit,search_points,0).score;
+        for(double step:{2.4,1.,.42,.16}) {
+            Fit winner=fit;
+            for(int dz=-1;dz<=1;++dz) for(int dy=-1;dy<=1;++dy) for(int dx=-1;dx<=1;++dx) {
+                if(!dx && !dy && !dz) continue;
+                Fit p{fit.x+dx*step*fit.s,fit.y+dy*step*fit.s,
+                    std::clamp(fit.s*(1+dz*step/64.),low_scale,high_scale),fit.layer};
+                double s=score(p,search_points,0).score;
+                if(s>best) {best=s;winner=p;}
+            }
+            fit=winner;
+        }
+        return fit;
+    }
+    std::pair<Fit,Proof> locked(Fit fit,bool fast=false) const {
         auto p=score(fit,verify_points,2);
-        if(!p.accepted) return {};
+        if(!p.accepted || (fast && (p.score<.78 || p.quadrants<3))) return {};
         double other=-1;
         // Verify a physically separate peak, not the adjacent subpixel
         // samples of the reported solution. Include a scale-only alias.
         for(int dz:{-1,0,1}) for(int dy:{-1,0,1}) for(int dx:{-1,0,1}) {
             if(!dx && !dy && !dz) continue;
+            if(fast && std::abs(dx)+std::abs(dy)+std::abs(dz)!=1) continue;
             Fit rival{fit.x+dx*18*fit.s,fit.y+dy*18*fit.s,
                        std::clamp(fit.s*(1+dz*.19),low_scale,high_scale),fit.layer};
             if(offset(fit,rival)<15) continue;
@@ -407,13 +437,20 @@ struct BigMap::Impl {
         if(flags!=GT_GLOBAL_ONLY && history && time-good_time<=1.2) {
             Fit prediction=last;
             if(history>=2) {
-                prediction.x+=std::clamp(last.x-older.x,-14*last.s,14*last.s);
-                prediction.y+=std::clamp(last.y-older.y,-14*last.s,14*last.s);
-                prediction.s=std::clamp(last.s+std::clamp(last.s-older.s,-.08*last.s,.08*last.s),
+                prediction.x+=std::clamp(last.x-older.x,-24*last.s,24*last.s);
+                prediction.y+=std::clamp(last.y-older.y,-24*last.s,24*last.s);
+                prediction.s=std::clamp(last.s+std::clamp(last.s-older.s,-.15*last.s,.15*last.s),
                                         low_scale,high_scale);
             }
-            auto [f,p]=locked(optimize(prediction,true));
+            auto [f,p]=locked(fast_optimize(prediction),true);
+            if(!p.accepted) std::tie(f,p)=locked(optimize(prediction,true));
             if(p.accepted) return publish(f,p,GT_LOCAL);
+            // One bounded outer annulus for a single-frame flick. Never
+            // pay for these offsets after a good fast or ordinary broad
+            // proof. Reuse full verification and the 26-rival ambiguity
+            // checks, and require strong distributed support this far out.
+            std::tie(f,p)=locked(optimize(prediction,true,true));
+            if(p.accepted && p.quadrants>=3 && p.score>=.78) return publish(f,p,GT_LOCAL);
         }
         if(flags==GT_LOCAL_ONLY) return lost;
         std::vector<Candidate> candidates;

@@ -31,7 +31,7 @@ struct View {
     const ActiveLeg *leg{};
     const MarkerGrid *markers{};
     AutoMarkMode mode{AutoMarkMode::off};
-    WorldView world{};
+    WorldView world{},measured_world{}; // display pose and unpredicted authority
     GuideHealth guide{GuideHealth::checking};
     bool show_official_pins{true};
     bool edit_mode{},can_auto{},auto_armed{};
@@ -66,7 +66,7 @@ struct HudClick {
     int part{-1},index{-1},old_state{-1};
     std::string route_key,official_map,official_pin;
     int official_old{-1};
-    bool projected{};float pin_x{},pin_y{};
+    bool projected{};float pin_x{},pin_y{};std::uint64_t world_epoch{};
 };
 struct OverlayDiag { int p{},c{},k{},w{};std::uint64_t ok{},drop{}; };
 class Overlay {

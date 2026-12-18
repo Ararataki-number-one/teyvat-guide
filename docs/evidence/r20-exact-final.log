@@ -1,0 +1,26 @@
+seeded-synthetic cold scale=0.55000 status=2 error_atlas=0.08545 scale_error_pct=0.01612 score=0.98952
+seeded-synthetic cold scale=0.75000 status=2 error_atlas=0.11098 scale_error_pct=0.06495 score=0.98870
+seeded-synthetic cold scale=1.00000 status=2 error_atlas=0.10143 scale_error_pct=0.03518 score=0.98827
+seeded-synthetic cold scale=1.30000 status=2 error_atlas=0.20139 scale_error_pct=0.02361 score=0.96879
+seeded-synthetic cold scale=2.00000 status=2 error_atlas=0.00523 scale_error_pct=0.09699 score=0.99496
+seeded-synthetic cold scale=4.00000 status=2 error_atlas=0.28686 scale_error_pct=0.04161 score=0.99548
+seeded-synthetic cold scale=8.00000 status=2 error_atlas=0.53669 scale_error_pct=0.06672 score=0.99270
+seeded-synthetic cold scale=14.00000 status=2 error_atlas=1.54375 scale_error_pct=0.01178 score=0.98103
+seeded-synthetic flick_atlas_px=80 crop_px=20 required_local status=1 error_atlas=0.38535
+seeded-synthetic continuous=4.00->0.60 local_frames=96 lost=0 failed_accuracy=0 max_error_atlas=0.50716 max_scale_error_pct=0.29802
+seeded-synthetic flick_crop_px=80 required_local status=1 error_atlas=0.09389 accepted=1
+seeded-synthetic distant_cut=LOST->GLOBAL error_atlas=0.19202
+full-atlas-derived cold scale=0.55000 status=2 error_atlas=0.09162 scale_error_pct=0.23026 score=0.99457
+full-atlas-derived cold scale=0.75000 status=2 error_atlas=0.07992 scale_error_pct=0.17421 score=0.99514
+full-atlas-derived cold scale=1.00000 status=2 error_atlas=0.15632 scale_error_pct=0.02722 score=0.99363
+full-atlas-derived cold scale=1.30000 status=2 error_atlas=0.24544 scale_error_pct=0.00966 score=0.99008
+full-atlas-derived cold scale=2.00000 status=2 error_atlas=0.27977 scale_error_pct=0.01911 score=0.99645
+full-atlas-derived cold scale=4.00000 status=2 error_atlas=0.55088 scale_error_pct=0.05726 score=0.99387
+full-atlas-derived cold scale=8.00000 status=2 error_atlas=0.73862 scale_error_pct=0.02600 score=0.99646
+full-atlas-derived cold scale=14.00000 status=2 error_atlas=0.61928 scale_error_pct=0.03262 score=0.99170
+full-atlas-derived flick_atlas_px=80 crop_px=20 required_local status=1 error_atlas=0.39883
+full-atlas-derived continuous=4.00->0.60 local_frames=96 lost=0 failed_accuracy=0 max_error_atlas=0.99456 max_scale_error_pct=0.20218
+full-atlas-derived flick_crop_px=80 required_local status=1 error_atlas=0.10132 accepted=1
+full-atlas-derived distant_cut=LOST->GLOBAL error_atlas=0.11856
+negative_local_and_global_checks=8 false_locks=0
+smooth_benchmark frames=128 mean_ms=0.73188 p50_ms=0.70092 p95_ms=0.86470 max_ms=1.02032

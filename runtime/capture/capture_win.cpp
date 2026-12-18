@@ -4,6 +4,7 @@
 #include <dxgi1_6.h>
 #include <dwmapi.h>
 #include <cstring>
+#include <cwchar>
 #include <chrono>
 #include <utility>
 
@@ -80,8 +81,13 @@ bool screen_geometry(HWND hwnd,HMONITOR monitor,DWORD pid,int w,int h,RECT &clie
         DWORD owner{},affinity{};
         if(!GetWindowThreadProcessId(top,&owner) || !owner) return false;
         const bool known=GetWindowDisplayAffinity(top,&affinity)!=FALSE;
-        if(!safe_overlap(owner==GetCurrentProcessId(),known,affinity,
-                         static_cast<unsigned long>(GetWindowLongPtrW(top,GWL_EXSTYLE)))) return false;
+        const auto ex=static_cast<unsigned long>(GetWindowLongPtrW(top,GWL_EXSTYLE));
+        const bool own=owner==GetCurrentProcessId();
+        wchar_t klass[96]{};
+        const bool visual=own && (ex&WS_EX_NOREDIRECTIONBITMAP) &&
+            GetClassNameW(top,klass,96)>0 && !std::wcscmp(klass,passive_composition_class);
+        if(!safe_overlap(own,known,affinity,ex,visual,
+                         visual?static_cast<unsigned long>(GetWindowLongPtrW(top,GWL_STYLE)):0)) return false;
     }
     return false;
 }

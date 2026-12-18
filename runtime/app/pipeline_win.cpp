@@ -63,6 +63,7 @@ WorldView view_of(const CaptureFrame &f,const gt_bigmap_pose &p,int steady) {
     v.x=p.x+v.scale*((v.width-1)*.5-f.big_crop.x-(f.big_crop.w-1)*.5);
     v.y=p.y+v.scale*((v.height-1)*.5-f.big_crop.y-(f.big_crop.h-1)*.5);
     v.settled=steady>=4;
+    v.local_fit=p.status==GT_LOCAL;v.measured_time=f.big_time;v.epoch=f.epoch;
     // The confirmed isotropic north-up fit establishes one transform for
     // the client viewport. Projection is not cropped to its sample square.
     v.visible.fill(1);v.confirmed=v.cols*v.rows;
@@ -338,8 +339,10 @@ struct Pipeline::Impl {
                         }
                     } else {
                         if(rc==CaptureResult::waiting && GetForegroundWindow()==a.game &&
-                           same_content_tick(last_fix,a.generation,capture.unchanged_wgc_source(),latest_source,now))
+                           same_content_tick(last_fix,a.generation,capture.unchanged_wgc_source(),latest_source,now)) {
+                            last_fix.world.freeze_motion();
                             aux_time=-1; // never retain an "armed" auxiliary receipt on a display-only tick
+                        }
                         feedback.capture(CaptureResult::waiting,now);
                     }
                 }
@@ -428,8 +431,15 @@ struct Pipeline::Impl {
             const auto *frame=frames.begin_read();
             // Registration never chases an old moving viewport when a
             // newer source image is already queued for this one consumer.
-            while(frame && frame->big_fresh && frames.ready_count()>1 && seconds()-frame->time>.06 &&
-                  available.try_acquire()) {
+            while(last_big>=0 && !world_gate.misses && frame && frame->big_fresh && !frame->cold_probe && !frame->aux_fresh) {
+                const auto *newer=frames.begin_read(1);
+                // Never skip a cold candidate, a minimap-only/aux sample,
+                // a scene transition or a change of activation. Acquire the
+                // successor's token *before* releasing the current slot.
+                if(!newer || !newer->big_fresh || newer->cold_probe || newer->aux_fresh ||
+                   frame->epoch!=seen || newer->epoch!=seen || newer->gate!=frame->gate ||
+                   cut(prior_big,frame->big) || cut(frame->big,newer->big) ||
+                   !available.try_acquire()) break;
                 frames.release();frame=frames.begin_read();
             }
             if(!frame) continue;
@@ -483,6 +493,9 @@ struct Pipeline::Impl {
                     still=stationary?std::min(still+1,4):0;
                     next.world=view_of(*frame,p,still);
                     if(next.world.valid()) {
+                        next.world.motion_from(previous.world,had_view && !scene_cut &&
+                            previous.epoch==seen && !previous.world_held && previous.time==last_big &&
+                            previous.world.measured_time==previous.time && previous.heartbeat<previous.time,stationary);
                         next.time=frame->big_time;past=p;prior_big=frame->big;last_big=next.time;
                         world_gate.measured();
                         const bool was_static_mini=previous.epoch==seen && previous.pose.status==GT_LOCAL &&
@@ -511,8 +524,10 @@ struct Pipeline::Impl {
                         if(foreground.generation==seen && last_fix.world.valid()) {last_fix={};wake_ui();}
                     } else {
                         std::lock_guard lock(state_lock);
-                        if(foreground.generation==seen && last_fix.world.valid())
+                        if(foreground.generation==seen && last_fix.world.valid()) {
                             last_fix.world_held=true; // draw only; a moving view is not clickable
+                            last_fix.world.freeze_motion();wake_ui();
+                        }
                     }
                 }
                 next.world={};

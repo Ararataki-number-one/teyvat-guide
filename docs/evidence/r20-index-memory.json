@@ -1,0 +1,28 @@
+{
+  "platform": "Linux, Python ctypes test process; file mmap and OS page cache included, not Windows whole-app memory",
+  "atlas_dimensions": [
+    7936,
+    4864
+  ],
+  "caller_initial_rss_kib": 9520,
+  "runs": [
+    {
+      "init_ms": 607.3086180000473,
+      "pre_reset_rss_kib": 9824,
+      "post_reset_rss_kib": 65320,
+      "process_peak_rss_kib": 203448
+    },
+    {
+      "init_ms": 599.1625620000605,
+      "pre_reset_rss_kib": 13164,
+      "post_reset_rss_kib": 66792,
+      "process_peak_rss_kib": 204860
+    },
+    {
+      "init_ms": 627.8988770000069,
+      "pre_reset_rss_kib": 11156,
+      "post_reset_rss_kib": 66796,
+      "process_peak_rss_kib": 204960
+    }
+  ]
+}

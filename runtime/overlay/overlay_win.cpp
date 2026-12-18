@@ -2,6 +2,7 @@
 #include "hud_model.hpp"
 #include "flagship_ux.hpp"
 #include "map_render_model.hpp"
+#include "world_pin_gate.hpp"
 #include "alpha_damage.hpp"
 #include "map_pin_art.hpp"
 #include "app/route_index.hpp"
@@ -182,12 +183,11 @@ struct Device {
 struct Layer {
     HWND window{};
     int w{},h{},x{INT_MAX},y{INT_MAX};
-    // All live layers are layered; the standalone no-capture preview uses DComp.
+    // Verified affinity is mandatory before every first publication, including DComp.
     bool require_exclusion{true},affinity_verified{};
     bool shown{},excluded{};BYTE opacity{255},published_opacity{};
-    const bool layered;
-    // The full-map surface has native layered hit-testing. Keep DComp
-    // resources entirely separate from its small transparent-pixel upload.
+    bool layered; // starts on the requested backend; verified legacy fallback latches per layer
+    // CPU transfer buffers are allocated only on a legacy surface, never in DComp mode.
     HDC upload_dc{};
     HBITMAP upload_bitmap{};
     HGDIOBJ upload_previous{};
@@ -198,7 +198,10 @@ struct Layer {
     ComPtr<ID3D11DeviceContext> copy_context;
     ComPtr<ID3D11Texture2D> color_target,staging;
     ComPtr<IDXGISwapChain1> chain;
+    ComPtr<IDCompositionDevice> composition;
     ComPtr<IDCompositionTarget> target;
+    ComPtr<IDCompositionEffectGroup> opacity_group;
+    bool tree_dirty{};
     ComPtr<IDCompositionVisual> visual;
     ComPtr<ID2D1DeviceContext> dc;
     ComPtr<ID2D1Bitmap1> bitmap;
@@ -224,9 +227,10 @@ struct Layer {
     Layer(const Layer&)=delete;
     ~Layer() { reset(); }
     void reset() {
+        hide();
         if(dc) dc->SetTarget(nullptr);
         crimson.Reset();ember.Reset();glass_warm.Reset();glass_cool.Reset();brush.Reset(); bitmap.Reset(); dc.Reset();
-        visual.Reset(); target.Reset(); chain.Reset();
+        opacity_group.Reset();visual.Reset(); target.Reset(); chain.Reset();composition.Reset();tree_dirty=false;published_opacity=0;
         staging.Reset();color_target.Reset();copy_context.Reset();
         if(upload_previous) SelectObject(upload_dc,upload_previous);
         if(upload_bitmap) DeleteObject(upload_bitmap);
@@ -253,9 +257,18 @@ struct Layer {
         if(!affinity_verified) hide();
         return affinity_verified;
     }
+    // This changes how we publish ONLY our own guidance pixels. It does
+    // not select/circumvent any capture backend or copy the game window.
+    void prefer_compat() {hide();reset();layered=true;}
+    bool policy(bool exclude) {
+        if(apply_affinity(exclude))return true;
+        if(layered)return false;
+        prefer_compat(); // next place() creates and verifies the new hidden HWND
+        return true;
+    }
     void create(Device &dev,int width,int height) {
         reset(); w=width;h=height;
-        const wchar_t *name=layered?L"TeyvatGuide.PassiveMap.v2":L"TeyvatGuide.Visual.v1";
+        const wchar_t *name=layered?L"TeyvatGuide.PassiveMap.v2":passive_composition_class;
         WNDCLASSW wc{};wc.hInstance=GetModuleHandleW(nullptr);wc.lpfnWndProc=pass_through;
         wc.lpszClassName=name;
         if(!RegisterClassW(&wc) && GetLastError()!=ERROR_CLASS_ALREADY_EXISTS)
@@ -265,13 +278,10 @@ struct Layer {
         // Never combine the layered style with DComp's NOREDIRECTIONBITMAP path.
         DWORD style=WS_EX_NOACTIVATE|WS_EX_TOOLWINDOW|WS_EX_TOPMOST|
             WS_EX_TRANSPARENT|(layered?WS_EX_LAYERED:WS_EX_NOREDIRECTIONBITMAP);
-        DWORD window_style=WS_POPUP|(layered?0:WS_DISABLED);
+        DWORD window_style=WS_POPUP|WS_DISABLED; // dedicated input proxy is created separately
         window=CreateWindowExW(style,name,L"",window_style,0,0,w,h,nullptr,nullptr,wc.hInstance,this);
         if(!window) throw std::runtime_error("cannot create overlay");
-        // Exclusively our own HWND, never the game. Older Windows may ignore this.
-        // The separate ROI-only preview has no capture backend. Preserve its
-        // original best-effort exclusion. Live layered surfaces use place().
-        if(!layered) (void)apply_affinity(true);
+        // HWND remains hidden until place() sets AND reads back the resolved policy.
         ComPtr<IDXGISurface> surface;
         if(layered) {
             // Render only our own transparent pixels; no game/desktop pixels
@@ -310,7 +320,9 @@ struct Layer {
             d.AlphaMode=DXGI_ALPHA_MODE_PREMULTIPLIED;
             check(dev.dxgi->CreateSwapChainForComposition(dev.d3d.Get(),&d,nullptr,&chain));
             check(dev.comp->CreateTargetForHwnd(window,TRUE,&target));
+            composition=dev.comp;tree_dirty=true;
             check(dev.comp->CreateVisual(&visual)); check(visual->SetContent(chain.Get()));
+            check(dev.comp->CreateEffectGroup(&opacity_group)); check(visual->SetEffect(opacity_group.Get()));
             check(target->SetRoot(visual.Get()));
             check(chain->GetBuffer(0,IID_PPV_ARGS(&surface)));
         }
@@ -318,7 +330,7 @@ struct Layer {
         auto props=D2D1::BitmapProperties1(D2D1_BITMAP_OPTIONS_TARGET|D2D1_BITMAP_OPTIONS_CANNOT_DRAW,
             D2D1::PixelFormat(DXGI_FORMAT_B8G8R8A8_UNORM,D2D1_ALPHA_MODE_PREMULTIPLIED),96,96);
         check(dc->CreateBitmapFromDxgiSurface(surface.Get(),&props,&bitmap));
-        dc->SetTarget(bitmap.Get()); dc->SetTextAntialiasMode(D2D1_TEXT_ANTIALIAS_MODE_GRAYSCALE);
+        dc->SetTarget(bitmap.Get());dc->SetAntialiasMode(D2D1_ANTIALIAS_MODE_PER_PRIMITIVE);dc->SetTextAntialiasMode(D2D1_TEXT_ANTIALIAS_MODE_GRAYSCALE);
         check(dc->CreateSolidColorBrush(ColorF(0xffffff),&brush));
         gradient(crimson,-20,-2,0xff6e54,0xd92b28,0x7d151b);
         gradient(ember,-13,15,0xff936c,0xe8453c,0x84273f);
@@ -326,19 +338,23 @@ struct Layer {
     }
     bool place(Device &dev,int px,int py,int width,int height) {
         bool dirty=!window || w!=width || h!=height;
-        if(dirty) create(dev,width,height);
-        if(layered && !apply_affinity(require_exclusion,!shown))
-            throw std::runtime_error("cannot verify overlay display affinity");
+        if(dirty) {
+            try {create(dev,width,height);}
+            catch(const std::exception &) {
+                if(layered || FAILED(dev.d3d->GetDeviceRemovedReason()))throw;
+                prefer_compat();create(dev,width,height);
+            }
+        }
+        if(!apply_affinity(require_exclusion,!shown)){
+            if(layered)throw std::runtime_error("cannot verify overlay display affinity");
+            prefer_compat();create(dev,width,height);dirty=true;
+            if(!apply_affinity(require_exclusion,true))
+                throw std::runtime_error("cannot verify compatibility overlay display affinity");
+        }
         if(x!=px || y!=py || !shown) {
             x=px;y=py;
-            if(layered) {
-                // Do not expose an old surface at a different screen origin.
-                hide();dirty=true;
-            } else {
-                SetWindowPos(window,HWND_TOPMOST,x,y,w,h,SWP_NOACTIVATE|SWP_SHOWWINDOW);
-                dirty=dirty || !shown;
-                shown=true;
-            }
+            // Reposition only when the new buffer is ready.
+            hide();dirty=true;
         }
         return dirty;
     }
@@ -364,11 +380,30 @@ struct Layer {
         }
         dc->BeginDraw();dc->SetTransform(D2D1::Matrix3x2F::Identity());dc->Clear(ColorF(0,0.f));
     }
-    void damage(float l,float t,float r,float b) {drawing_ink.add(l,t,r,b);}
+    void damage(float l,float t,float r,float b) {if(layered) drawing_ink.add(l,t,r,b);}
     void damage(D2D1_RECT_F r) {damage(r.left-1.f,r.top-1.f,r.right+1.f,r.bottom+1.f);}
     void end() {
+        if(!layered) try {
+            check(dc->EndDraw());
+            // No DIB, staging Map or ULW on the world/minimap path. D2D uses
+            // physical pixel units with floating-point geometry on this buffer.
+            if(opacity!=published_opacity || tree_dirty) {
+                check(opacity_group->SetOpacity(opacity/255.f));tree_dirty=true;
+            }
+            check(chain->Present(0,0));
+            check(composition->Commit());tree_dirty=false;published_opacity=opacity;
+            if(!shown){
+                if(!SetWindowPos(window,HWND_TOPMOST,x,y,w,h,SWP_NOACTIVATE|SWP_SHOWWINDOW))
+                    throw std::runtime_error("cannot show passive composition visual");
+                shown=true;
+            }
+            return;
+        } catch(const std::exception &) {
+            // No old pixels or proxy survive external renderer recovery. Retry
+            // via the pre-existing publishing path ONLY after fresh WDA checks.
+            prefer_compat();throw;
+        }
         check(dc->EndDraw());
-        if(!layered) {check(chain->Present(0,0));return;}
         // Preserve D2D draw order, but transfer only bounded current ink.
         // Areas which carried old ink and are now empty are cleared in RAM.
         // Deliberately publish synchronously: never queue an older viewport
@@ -790,15 +825,13 @@ struct RoiPreview::Impl {
         }
         const std::array<Rect,3> boxes{layout.map,layout.prompt,layout.loot};
         static constexpr const wchar_t *names[]{L"小地图",L"交互提示",L"拾取提示"};
-        bool changed=false;
         for(std::size_t i=0;i<boxes.size();++i) {
             const auto &b=boxes[i];
             auto &l=layers[i];
             if(l.place(dev,origin.x+b.x,origin.y+b.y,b.w,b.h)) {
-                l.calibrate(dev,names[i]);changed=true;
+                l.calibrate(dev,names[i]);
             }
         }
-        if(changed) check(dev.comp->Commit());
         return true;
     }
 };
@@ -810,10 +843,11 @@ bool RoiPreview::show(HWND game,Layout layout){return impl_->show(game,layout);}
 struct Overlay::Impl {
     const Route &route;
     Device dev;
-    // All live guidance surfaces share real layered click-through and are
-    // positively excludable from screen capture. The compact HUD stays split
-    // into its tiny surfaces; the paused/preview UI can still use DComp.
-    Layer path{true},compass{true},card{true},board{true},world{true};
+    // High-rate visuals are disabled, no-activate DComp HWNDs. Compact
+    // layered chrome and the explicitly shaped input proxy remain separate.
+    Layer path{false},compass{true},card{true},board{true},world{false};
+    WorldPinMotion pin_motion{};
+    bool pins_ready{};
     // Input lives on a distinct shaped HWND: HTTRANSPARENT alone does not
     // guarantee cross-process pass-through for nonzero-alpha decorative pixels.
     struct HitBox {float l,t,r,b;HudAction action;bool operator==(const HitBox&) const=default;};
@@ -869,7 +903,7 @@ struct Overlay::Impl {
         for(auto it=boxes.rbegin();it!=boxes.rend();++it)
             if(x>=it->l && x<it->r && y>=it->t && y<it->b) return button==Press::hover || button==Press::left || button==Press::alt_left?it->action:HudAction{};
         for(auto &r:active_masks) if(x>=r.left && y>=r.top && x<r.right && y<r.bottom) return {};
-        if(last.world.valid() && !last.world_held && !last.pin_pass && !external_drag && last.world.contains(x,y)) {
+        if(pins_ready && !external_drag && last.world.contains(x,y)) {
             auto intent=pin_intent(button);if(intent==PinIntent::ignore)return {};
             auto a=hit_route_pin(pins,float(x),float(y),intent==PinIntent::navigate,hit_radius);
             if(a.kind!=HudActionKind::none && intent==PinIntent::inspect) a.kind=HudActionKind::inspect_pin;
@@ -898,7 +932,8 @@ struct Overlay::Impl {
             auto pin=std::find_if(visible_pins.begin(),visible_pins.end(),[&](const auto &p){
                 return p.part==a.part && p.index==a.index && p.official_id==a.official_id;
             });
-            if(pin==visible_pins.end() || !last.world.valid() || last.world_held || last.pin_pass) return {};
+            if(pin==visible_pins.end() || !pins_ready || external_drag) return {};
+            c.world_epoch=last.measured_world.epoch;
             c.projected=true;c.pin_x=pin->x;c.pin_y=pin->y;
         }
         return c;
@@ -1051,7 +1086,7 @@ struct Overlay::Impl {
         else if(v.world.valid() && !down && !up) external_drag=true;
         const bool plain_drag=held && external_drag;
         const int radius=pin_hit_radius(GetDpiForWindow(v.game)/96.f);
-        auto &markers=v.world.valid() && !v.overview && !v.pin_pass && !v.world_held && !plain_drag?drawn_pins:empty;
+        auto &markers=pins_ready && !v.overview && !plain_drag?drawn_pins:empty;
         if(v.overview) push(board,board_ui,board.w/1060.f,board.h/774.f);
         else if(v.world.valid()) {if(!plain_drag)push(world,world_ui,1,1);}
         else {
@@ -1064,7 +1099,7 @@ struct Overlay::Impl {
             client_width!=rc.right || client_height!=rc.bottom || next!=boxes ||
             markers!=pins;
         static const std::vector<AlphaRect> no_masks;
-        const auto &mask=v.world.valid() && !v.overview?passive_map:no_masks;
+        const auto &mask=!markers.empty()?passive_map:no_masks;
         changed=changed || mask!=active_masks;
         if(!changed) return;
         // Replacing screen-space regions is not an input mode change. Preserve
@@ -1166,7 +1201,7 @@ struct Overlay::Impl {
         auto valid=[&](const ClickStamp &p) {
             if(!p.click.projected) return true;
             auto c=identity(p.a);
-            return c && c->projected && pin_drift_ok(p.click.pin_x,p.click.pin_y,c->pin_x,c->pin_y);
+            return c && c->projected && c->world_epoch==p.click.world_epoch && pin_drift_ok(p.click.pin_x,p.click.pin_y,c->pin_x,c->pin_y);
         };
         if(down && !valid(*down)){down.reset();++diag.drop;}
         if(up && !valid(*up)){up.reset();++diag.drop;}
@@ -1177,7 +1212,7 @@ struct Overlay::Impl {
         auto c=std::exchange(up,std::nullopt);
         if(!allowed || c->generation!=generation) {++diag.drop;return {};}
         auto check=identity(c->a);
-        if(!check || check->revision!=c->click.revision || check->route_key!=c->click.route_key ||
+        if(!check || check->world_epoch!=c->click.world_epoch || check->revision!=c->click.revision || check->route_key!=c->click.route_key ||
            check->official_map!=c->click.official_map || check->official_pin!=c->click.official_pin ||
            check->official_old!=c->click.official_old || check->old_state!=c->click.old_state || check->part!=c->click.part || check->index!=c->click.index || (c->click.projected && (!check->projected || !pin_drift_ok(c->click.pin_x,c->click.pin_y,check->pin_x,check->pin_y)))) {++diag.drop;return {};}
         ++diag.ok;return c->click;
@@ -1207,12 +1242,12 @@ struct Overlay::Impl {
     explicit Impl(const Route &r):route(r){}
     ~Impl(){release();}
     void release() {
-        selected.reset();off();input.reset();hover_thumb.Reset();hover_point=nullptr;
+        pin_motion={};pins_ready=false;selected.reset();off();input.reset();hover_thumb.Reset();hover_point=nullptr;
         thumb.Reset(); thumb_id=-1;loaded=detail=Detail::none;
         for(auto &badge:badges) badge.layout.Reset();
         path.reset(); compass.reset(); card.reset(); board.reset(); world.reset(); dev=Device{}; dirty=true;
     }
-    void hide() { selected.reset();off();path.hide(); compass.hide(); card.hide(); board.hide(); world.hide(); dirty=true; }
+    void hide() { pin_motion={};pins_ready=false;selected.reset();off();path.hide(); compass.hide(); card.hide(); board.hide(); world.hide(); dirty=true; }
     std::vector<MarkerGrid::Marker> world_points;
     std::vector<std::uint8_t> world_cells;
     std::array<const Point*,256> wide_anchors{};
@@ -1317,7 +1352,7 @@ struct Overlay::Impl {
         chain_space.layer=projection.layer;
         int sequences=0;
         auto glyph=[&](XY u,Kind kind,R role,int state,int part,int index,std::string_view id,bool interactive=true,const Waypoint *where=nullptr) {
-            const bool inspectable=interactive && !v.pin_pass;
+            const bool inspectable=interactive && pins_ready;
             const bool hot=inspectable && ((selected && selected->matches(part,index,id)) ||
                 ((hover.kind==HudActionKind::toggle_item_done || hover.kind==HudActionKind::toggle_official_pin_done ||
                   hover.kind==HudActionKind::inspect_pin) && hover.part==part && hover.index==index && hover.official_id==id));
@@ -2343,7 +2378,7 @@ struct Overlay::Impl {
         const bool exclude=!v.allow_capture || v.backend!=Backend::wgc;
         for(auto *l:{&board,&world,&compass,&path,&card}) {
             if(l->require_exclusion!=exclude) dirty=true;
-            if(!l->apply_affinity(exclude)) {hide();return;}
+            if(!l->policy(exclude)) {hide();return;}
         }
         prepare_map_icons(dev); // shared category art in both themes
         if(v.theme==Theme::itto) prepare_sprites(dev);
@@ -2351,6 +2386,8 @@ struct Overlay::Impl {
         const int op=(v.edit_mode || v.overview || v.world.valid())?std::max(v.opacity,92):v.opacity;
         const BYTE alpha=BYTE((op*255+50)/100);
         for(auto *l:{&board,&world,&compass,&path,&card}) l->opacity=alpha;
+        // The moving map and minimap honor the full 60–100% player setting.
+        world.opacity=path.opacity=BYTE((std::clamp(v.opacity,60,100)*255+50)/100);
         dirty=dirty || last.capture_preference!=v.capture_preference || last.show_part_chain!=v.show_part_chain || last.pin_pass!=v.pin_pass || last.hud_scale!=v.hud_scale || last.opacity!=v.opacity ||
               last.collapsed!=v.collapsed || last.near_mark!=v.near_mark;
         float dpi=v.demo?1.f:std::clamp(GetDpiForWindow(v.game)/96.f,1.f,2.5f);dpi*=v.hud_scale/100.f;
@@ -2384,7 +2421,7 @@ struct Overlay::Impl {
             int w=std::max(1,int(1060*scale)),h=std::max(1,int(774*scale));
             bool resized=board.place(dev,p.x+(rc.right-w)/2,p.y+(rc.bottom-h)/2,w,h);
             if(resized || dirty || !last.overview || last.world.valid() || last.part_page!=v.part_page || last.item_page!=v.item_page || last.revision!=v.revision || last.theme!=v.theme) {
-                draw_overview(v);check(dev.comp->Commit());
+                draw_overview(v);
             }
             last=v;dirty=false;return;
         }
@@ -2409,7 +2446,6 @@ struct Overlay::Impl {
                 path.calibrate(dev,L"小地图");
                 compass.calibrate(dev,L"交互提示");
                 card.calibrate(dev,L"拾取提示");
-                check(dev.comp->Commit());
             }
             last=v;dirty=false; thumb_id=-1;thumb.Reset();return;
         }
@@ -2458,7 +2494,7 @@ struct Overlay::Impl {
         if(path_dirty) draw_path(v);
         if(compass_dirty) draw_compass(v,t);
         if(card_dirty) draw_card(v);
-        if(path_dirty || compass_dirty || card_dirty) {check(dev.comp->Commit());last=v;}
+        if(path_dirty || compass_dirty || card_dirty) last=v;
         dirty=false;
     }
 };
@@ -2482,7 +2518,22 @@ OverlayDiag Overlay::diagnostics() const {
 void Overlay::show(const View &v){
     if(v.alt_held) impl_->released_at.reset();
     auto &last=impl_->last;
-    if(impl_->selected && (v.escape || v.pin_pass || v.world_held || v.overview || !v.world.valid() ||
+    const auto now=GetTickCount64();
+    if(v.game!=last.game || v.overview || v.calibrating) impl_->pin_motion={};
+    impl_->pin_motion.observe(v.measured_world,v.world,now);
+    const bool ready=world_pins_interactive(!v.overview && !v.calibrating &&
+        WorldPinMotion::same_space(v.measured_world,v.world),v.pin_pass,v.world_held,false,now,impl_->pin_motion.until);
+    if(ready!=impl_->pins_ready) {
+        impl_->dirty=true;
+        // A pending pin action cannot survive a motion interval; sidebar
+        // presses retain their original down identity and up checks.
+        if(!ready){
+            if(impl_->down && impl_->down->click.projected){impl_->down.reset();++impl_->diag.drop;}
+            if(impl_->up && impl_->up->click.projected){impl_->up.reset();++impl_->diag.drop;}
+        }
+        impl_->pins_ready=ready;
+    }
+    if(impl_->selected && (!ready || v.escape || v.pin_pass || v.world_held || v.overview || !v.world.valid() ||
         !v.game || GetForegroundWindow()!=v.game || v.world.layer!=impl_->selected->layer ||
         last.revision!=v.revision || last.game!=v.game)) dismiss_spot();
     const bool changed=last.world_held!=v.world_held || last.custom!=v.custom || last.navigation_mode!=v.navigation_mode || last.revision!=v.revision || last.current!=v.current || last.game!=v.game ||

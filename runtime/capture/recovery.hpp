@@ -14,7 +14,16 @@ struct CaptureDiagnostic {
 constexpr bool is_clickthrough_hud_overlay(unsigned long styles) noexcept {
     return (styles & 0x80020UL)==0x80020UL; // WS_EX_LAYERED and WS_EX_TRANSPARENT
 }
-constexpr bool safe_overlap(bool own,bool affinity_known,unsigned long affinity,unsigned long styles) noexcept {
+inline constexpr wchar_t passive_composition_class[]=L"TeyvatGuide.PassiveComposition.R20";
+// This additional path is only for our own disabled, transparent DComp HWND.
+// There is no exception for unknown affinity, other owners or an active HWND.
+constexpr bool safe_overlap(bool own,bool affinity_known,unsigned long affinity,unsigned long styles,
+                            bool matching_class=false,unsigned long window_style=0) noexcept {
+    constexpr unsigned long ex=0x00200000UL|0x08000000UL|0x20UL|0x80UL|0x8UL;
+    constexpr unsigned long ws=0x80000000UL|0x08000000UL; // POPUP | DISABLED
+    if(own && (matching_class || (styles&0x00200000UL)))
+        return matching_class && (styles&ex)==ex && !(styles&0x80000UL) &&
+               (window_style&ws)==ws && affinity_known && affinity==0x11;
     return affinity_known && (own ? affinity==0x11 && (styles&0x80000UL)
                                    : affinity==0 && is_clickthrough_hud_overlay(styles));
 }

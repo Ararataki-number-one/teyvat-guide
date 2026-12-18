@@ -93,9 +93,10 @@ public:
     std::uint64_t ready_count() const { // consumer only
         return written_.load(std::memory_order_acquire)-read_.load(std::memory_order_relaxed);
     }
-    const T *begin_read() const {
+    // Lookahead is consumer-only; committed slots remain immutable until release.
+    const T *begin_read(std::uint64_t ahead=0) const {
         auto r=read_.load(std::memory_order_relaxed);
-        return r!=written_.load(std::memory_order_acquire)?&slots_[r%N]:nullptr;
+        return ahead<written_.load(std::memory_order_acquire)-r?&slots_[(r+ahead)%N]:nullptr;
     }
     void release() { read_.fetch_add(1,std::memory_order_release); }
 };

@@ -10,6 +10,8 @@ void check(bool ok,const char *message) {if(!ok) throw std::runtime_error(messag
 void queue_test() {
     Ring<int,3> ring;
     for(int i=0;i<3;++i) {*ring.begin_write()=i;ring.commit();}
+    check(*ring.begin_read(1)==1 && *ring.begin_read(2)==2 && !ring.begin_read(3) &&
+          ring.ready_count()==3,"lookahead must not consume/reserve slots");
     check(!ring.begin_write(),"queue overwrote unread slot");
     for(int i=0;i<3;++i) {check(*ring.begin_read()==i,"bad initial FIFO");ring.release();}
     check(!ring.begin_read(),"queue not empty");

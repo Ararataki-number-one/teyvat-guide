@@ -1,0 +1,24 @@
+{
+  "r20": {
+    "frames": 531,
+    "lost": 0,
+    "cold_failed": 0,
+    "mean_ms": 0.8200603370998116,
+    "p50_ms": 0.806774,
+    "p95_ms": 0.886966,
+    "max_center_px": 0.9139224870797907,
+    "max_scale_pct": 0.18075779881566723
+  },
+  "speedup_mean": 5.059705491469751,
+  "sample": "3 identical smooth atlas-derived streams, 16 ms timestamps, first 4 local frames excluded",
+  "r20_forced_broad": {
+    "frames": 531,
+    "lost": 0,
+    "cold_failed": 0,
+    "mean_ms": 4.149263790960452,
+    "p50_ms": 4.182466,
+    "p95_ms": 4.76527,
+    "max_center_px": 1.2596971120665728,
+    "max_scale_pct": 0.23426321996642407
+  }
+}
