@@ -1,0 +1,73 @@
+[  5%] Built target gt_detector
+[ 15%] Built target gt_engine
+[ 18%] Built target gt_static
+[ 22%] Built target tg-detector-probe
+[ 25%] Built target gtrack_core
+[ 29%] Built target gt_writer
+[ 31%] Building CXX object CMakeFiles/gt_runtime_storage.dir/runtime/storage/progress.cpp.o
+[ 32%] Building CXX object CMakeFiles/gt_runtime_storage.dir/runtime/storage/catalog.cpp.o
+[ 39%] Built target gtrack-tests
+[ 39%] Built target gmap-build
+[ 43%] Built target gtrack-r1-tests
+[ 46%] Built target gtrack-bench
+[ 50%] Built target gtrack-winter
+[ 51%] Linking CXX static library libgt_runtime_storage.a
+[ 58%] Built target gt_runtime_storage
+[ 60%] Linking CXX executable bin/storage-tests
+[ 62%] Linking CXX executable bin/tg-series-check
+[ 63%] Linking CXX executable bin/groute-check
+[ 65%] Linking CXX executable bin/runtime-tests
+[ 67%] Built target groute-check
+[ 68%] Built target storage-tests
+[ 72%] Linking CXX executable bin/runtime-r1-tests
+[ 72%] Building CXX object CMakeFiles/series-r2-tests.dir/runtime/tests/series_tests.cpp.o
+[ 74%] Built target tg-series-check
+[ 75%] Linking CXX executable bin/runtime-r2-tests
+[ 77%] Built target runtime-r1-tests
+[ 79%] Building CXX object CMakeFiles/runtime-r3-tests.dir/runtime/tests/r3_tests.cpp.o
+[ 81%] Built target runtime-r2-tests
+[ 82%] Building CXX object CMakeFiles/runtime-r4-tests.dir/runtime/tests/r4_tests.cpp.o
+[ 84%] Built target runtime-tests
+[ 86%] Building CXX object CMakeFiles/tg-r4-probe.dir/runtime/tests/catalog_probe.cpp.o
+[ 87%] Linking CXX executable bin/tg-r4-probe
+[ 87%] Built target tg-r4-probe
+[ 89%] Building CXX object CMakeFiles/tg-demo-probe.dir/runtime/tests/demo_probe.cpp.o
+[ 91%] Linking CXX executable bin/tg-demo-probe
+[ 91%] Built target tg-demo-probe
+[ 93%] Building CXX object CMakeFiles/tg-route-bench.dir/runtime/tests/route_bench.cpp.o
+[ 94%] Linking CXX executable bin/series-r2-tests
+[ 94%] Built target series-r2-tests
+[ 96%] Linking CXX executable bin/runtime-r3-tests
+[ 96%] Built target runtime-r3-tests
+[ 98%] Linking CXX executable bin/runtime-r4-tests
+[ 98%] Built target runtime-r4-tests
+[100%] Linking CXX executable bin/tg-route-bench
+[100%] Built target tg-route-bench
+Internal ctest changing into directory: <cloud-build>
+Test project <cloud-build>
+      Start  1: core
+ 1/11 Test  #1: core .............................   Passed    0.23 sec
+      Start  2: core-r1
+ 2/11 Test  #2: core-r1 ..........................   Passed    0.64 sec
+      Start  3: winter-r2
+ 3/11 Test  #3: winter-r2 ........................   Passed    0.62 sec
+      Start  4: storage
+ 4/11 Test  #4: storage ..........................   Passed    0.02 sec
+      Start  5: runtime
+ 5/11 Test  #5: runtime ..........................   Passed    0.08 sec
+      Start  6: runtime-r1
+ 6/11 Test  #6: runtime-r1 .......................   Passed    0.01 sec
+      Start  7: series-r2
+ 7/11 Test  #7: series-r2 ........................   Passed    0.02 sec
+      Start  8: runtime-r2
+ 8/11 Test  #8: runtime-r2 .......................   Passed    0.02 sec
+      Start  9: runtime-r3
+ 9/11 Test  #9: runtime-r3 .......................   Passed    0.04 sec
+      Start 10: runtime-r4
+10/11 Test #10: runtime-r4 .......................   Passed    0.16 sec
+      Start 11: route-index
+11/11 Test #11: route-index ......................   Passed    0.03 sec
+
+100% tests passed, 0 tests failed out of 11
+
+Total Test time (real) =   1.88 sec

@@ -1,0 +1,6 @@
+GMAP v1 7936x4864 layers=1 levels=4 ppm=2 bytes=103068132
+
+real	0m1.509s
+user	0m0.902s
+sys	0m0.554s
+Round R5 native rebuild matches the package bytes exactly.

@@ -1,0 +1,1 @@
+{"synthetic": true, "table_size_bytes": 5069558, "table_rows": 90000, "supported_events": 500, "expected_assignments": 500, "actual_assignments": 500, "load_index_seconds": 1.5499, "assignment_seconds": 0.0378}

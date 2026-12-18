@@ -1,0 +1,271 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "TeyvatGuide series.json v1 (2 MiB maximum on disk)",
+  "description": "IDs are scoped by kind and P. A title is never a coordinate or a completed pickup. Use the CLI for cross-file checks.",
+  "type": "object",
+  "required": [
+    "format_version",
+    "bvid",
+    "title",
+    "parts"
+  ],
+  "properties": {
+    "format_version": {
+      "const": 1
+    },
+    "bvid": {
+      "type": "string",
+      "pattern": "^BV[A-Za-z0-9]{10}$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 2048
+    },
+    "duration": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "map": {
+      "type": "string",
+      "minLength": 6,
+      "maxLength": 255,
+      "pattern": "^[^/\\\\:\\x00-\\x1f]+\\.gmap$"
+    },
+    "default_scale": {
+      "type": "number",
+      "minimum": 0.125,
+      "maximum": 4.63,
+      "description": "Estimated initial live map to minimap pixel ratio. Explicit launch scale takes precedence."
+    },
+    "auto_mark_allowed": {
+      "type": "boolean",
+      "description": "False locks automatic marking off for an unreviewed pack."
+    },
+    "map_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "parts": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 256,
+      "items": {
+        "$ref": "#/$defs/part"
+      }
+    }
+  },
+  "$defs": {
+    "counts": {
+      "type": "object",
+      "propertyNames": {
+        "enum": [
+          "chest",
+          "oculus",
+          "wingdrop",
+          "button",
+          "blueprint",
+          "mora",
+          "spincrystal",
+          "investigate",
+          "other"
+        ]
+      },
+      "additionalProperties": {
+        "type": "integer",
+        "minimum": 0
+      }
+    },
+    "ids": {
+      "type": "object",
+      "propertyNames": {
+        "enum": [
+          "chest",
+          "oculus",
+          "wingdrop",
+          "button",
+          "blueprint",
+          "mora",
+          "spincrystal",
+          "investigate",
+          "other"
+        ]
+      },
+      "additionalProperties": {
+        "type": "array",
+        "minItems": 1,
+        "maxItems": 4096,
+        "uniqueItems": true,
+        "items": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 99999
+        }
+      }
+    },
+    "part": {
+      "type": "object",
+      "required": [
+        "part",
+        "role",
+        "title",
+        "route"
+      ],
+      "properties": {
+        "part": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9999
+        },
+        "role": {
+          "enum": [
+            "main",
+            "summary",
+            "correction"
+          ]
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048
+        },
+        "cid": {
+          "oneOf": [
+            {
+              "type": "integer",
+              "minimum": 1
+            },
+            {
+              "type": "string",
+              "pattern": "^[1-9][0-9]{0,18}$"
+            }
+          ]
+        },
+        "duration": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "status": {
+          "enum": [
+            "metadata_only",
+            "not_selected",
+            "missing",
+            "ambiguous",
+            "failed",
+            "learned"
+          ]
+        },
+        "route": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,95}\\.groute$"
+        },
+        "expected": {
+          "type": "object",
+          "properties": {
+            "counts": {
+              "$ref": "#/$defs/counts"
+            },
+            "ids": {
+              "$ref": "#/$defs/ids"
+            },
+            "achievement_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "quests": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 2048
+              }
+            },
+            "realms": {
+              "type": "array",
+              "items": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 5
+              }
+            }
+          }
+        },
+        "actual": {
+          "type": "object",
+          "properties": {
+            "counts": {
+              "$ref": "#/$defs/counts"
+            },
+            "ids": {
+              "$ref": "#/$defs/ids"
+            },
+            "confirmed_ids": {
+              "$ref": "#/$defs/ids"
+            },
+            "reviewed_points": {
+              "type": "integer",
+              "minimum": 0
+            }
+          }
+        },
+        "reconciliation": {
+          "type": "object",
+          "properties": {
+            "missing": {
+              "$ref": "#/$defs/ids"
+            },
+            "unexpected": {
+              "$ref": "#/$defs/ids"
+            },
+            "duplicates": {
+              "$ref": "#/$defs/ids"
+            },
+            "unverified": {
+              "$ref": "#/$defs/ids"
+            }
+          }
+        }
+      },
+      "if": {
+        "properties": {
+          "route": {
+            "type": "null"
+          }
+        }
+      },
+      "then": {
+        "not": {
+          "anyOf": [
+            {
+              "required": [
+                "actual"
+              ]
+            },
+            {
+              "required": [
+                "reconciliation"
+              ]
+            }
+          ]
+        },
+        "properties": {
+          "status": {
+            "not": {
+              "const": "learned"
+            }
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "status": {
+            "const": "learned"
+          }
+        }
+      }
+    }
+  }
+}

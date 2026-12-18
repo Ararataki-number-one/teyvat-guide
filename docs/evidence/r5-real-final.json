@@ -1,0 +1,180 @@
+[
+  {
+    "map": "patch",
+    "image": "140",
+    "operation": "global",
+    "requested_scale": 1.65,
+    "elapsed_ms": 12.631,
+    "pose": {
+      "x": 503.02169143964943,
+      "y": 625.2310849767213,
+      "layer": 0,
+      "score": 0.8132644736766815,
+      "heading": 26.647006510853828,
+      "status": 2,
+      "scale": 1.65,
+      "rotation": 0.0,
+      "view_yaw": null,
+      "view_yaw_confidence": 0.0
+    },
+    "position_error_px": 0.76922
+  },
+  {
+    "map": "patch",
+    "image": "140",
+    "operation": "seed_local",
+    "requested_scale": 1.65,
+    "elapsed_ms": 2.412,
+    "pose": {
+      "x": 503.02169143964943,
+      "y": 625.2310849767213,
+      "layer": 0,
+      "score": 0.8132644736766815,
+      "heading": 26.647006510853828,
+      "status": 1,
+      "scale": 1.65,
+      "rotation": 0.0,
+      "view_yaw": null,
+      "view_yaw_confidence": 0.0
+    },
+    "position_error_px": 0.76922
+  },
+  {
+    "map": "patch",
+    "image": "184",
+    "operation": "global",
+    "requested_scale": 1.65,
+    "elapsed_ms": 10.795,
+    "pose": {
+      "x": 502.9156118082245,
+      "y": 625.2209571429643,
+      "layer": 0,
+      "score": 0.7809904658794403,
+      "heading": 26.647006510853828,
+      "status": 2,
+      "scale": 1.65,
+      "rotation": 0.0,
+      "view_yaw": null,
+      "view_yaw_confidence": 0.0
+    },
+    "position_error_px": 0.7836
+  },
+  {
+    "map": "patch",
+    "image": "184",
+    "operation": "seed_local",
+    "requested_scale": 1.65,
+    "elapsed_ms": 3.353,
+    "pose": {
+      "x": 502.9156118082245,
+      "y": 625.2209571429643,
+      "layer": 0,
+      "score": 0.7809904658794403,
+      "heading": 26.647006510853828,
+      "status": 1,
+      "scale": 1.65,
+      "rotation": 0.0,
+      "view_yaw": null,
+      "view_yaw_confidence": 0.0
+    },
+    "position_error_px": 0.7836
+  },
+  {
+    "map": "patch",
+    "image": "snow",
+    "operation": "global",
+    "requested_scale": 1.65,
+    "elapsed_ms": 7.381,
+    "pose": null,
+    "position_error_px": null
+  },
+  {
+    "map": "full",
+    "image": "140",
+    "operation": "global",
+    "requested_scale": 1.65,
+    "elapsed_ms": 99.788,
+    "pose": {
+      "x": 503.02169143964943,
+      "y": 4465.231084976721,
+      "layer": 0,
+      "score": 0.8132644736766815,
+      "heading": 26.647006510853828,
+      "status": 2,
+      "scale": 1.65,
+      "rotation": 0.0,
+      "view_yaw": null,
+      "view_yaw_confidence": 0.0
+    },
+    "position_error_px": 0.76922
+  },
+  {
+    "map": "full",
+    "image": "140",
+    "operation": "seed_local",
+    "requested_scale": 1.65,
+    "elapsed_ms": 3.566,
+    "pose": {
+      "x": 503.02169143964943,
+      "y": 4465.231084976721,
+      "layer": 0,
+      "score": 0.8132644736766815,
+      "heading": 26.647006510853828,
+      "status": 1,
+      "scale": 1.65,
+      "rotation": 0.0,
+      "view_yaw": null,
+      "view_yaw_confidence": 0.0
+    },
+    "position_error_px": 0.76922
+  },
+  {
+    "map": "full",
+    "image": "184",
+    "operation": "global",
+    "requested_scale": 1.65,
+    "elapsed_ms": 56.152,
+    "pose": {
+      "x": 502.9156118082245,
+      "y": 4465.220957142964,
+      "layer": 0,
+      "score": 0.7809904658794403,
+      "heading": 26.647006510853828,
+      "status": 2,
+      "scale": 1.65,
+      "rotation": 0.0,
+      "view_yaw": null,
+      "view_yaw_confidence": 0.0
+    },
+    "position_error_px": 0.7836
+  },
+  {
+    "map": "full",
+    "image": "184",
+    "operation": "seed_local",
+    "requested_scale": 1.65,
+    "elapsed_ms": 3.321,
+    "pose": {
+      "x": 502.9156118082245,
+      "y": 4465.220957142964,
+      "layer": 0,
+      "score": 0.7809904658794403,
+      "heading": 26.647006510853828,
+      "status": 1,
+      "scale": 1.65,
+      "rotation": 0.0,
+      "view_yaw": null,
+      "view_yaw_confidence": 0.0
+    },
+    "position_error_px": 0.7836
+  },
+  {
+    "map": "full",
+    "image": "snow",
+    "operation": "global",
+    "requested_scale": 1.65,
+    "elapsed_ms": 36.658,
+    "pose": null,
+    "position_error_px": null
+  }
+]

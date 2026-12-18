@@ -1,0 +1,57 @@
+{
+  "description": "Real live Windows 2560x1600 (16:10) Genshin Impact 7.0 Snezhnaya minimap fixtures captured on user machine.",
+  "display": {
+    "width": 2560,
+    "height": 1600,
+    "aspect": "16:10",
+    "measured_minimap_roi": [
+      83,
+      107,
+      280,
+      280
+    ],
+    "peak_scale": 1.46
+  },
+  "map_patch": {
+    "file": "real_live_patch_1024.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "full_map_offset": [
+      256,
+      3712
+    ],
+    "pixels_per_meter": 2.0
+  },
+  "samples": [
+    {
+      "id": "live_beach_2560x1600",
+      "file": "real_live_beach_240.png",
+      "true_pos_full_map": [
+        508.9,
+        4463.5
+      ],
+      "true_pos_in_patch": [
+        252.9,
+        751.5
+      ],
+      "scale": 1.46,
+      "note": "Dark coastal snow minimap with yellow quest diamond & white waypoint; R6 already locks (score=0.843)."
+    },
+    {
+      "id": "live_snow_glare_2560x1600",
+      "file": "real_live_snow_glare_240.png",
+      "true_pos_full_map": [
+        924.0,
+        4144.0
+      ],
+      "true_pos_in_patch": [
+        668.0,
+        432.0
+      ],
+      "scale": 1.46,
+      "note": "CRITICAL R7 FIX TARGET: Translucent bright-snow/sky glare minimap (median luma=183, pale right-half camera cone veil). R6 failed (LOST) because Query::exposure() required >=60% pixels>=182 and raw gray NCC dropped under additive veil, while local high-pass/edge NCC scores 0.728 at exact (924, 4144)!"
+    }
+  ]
+}

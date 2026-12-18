@@ -1,0 +1,12 @@
+build*/
+__pycache__/
+*.py[cod]
+*.so
+*.a
+*.dll
+*.exe
+*.o
+*.obj
+*.gmap
+*.groute
+.venv/

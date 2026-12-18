@@ -1,0 +1,71 @@
+{
+  "cases": 16,
+  "false_locks": 0,
+  "controls": {
+    "patch:indoor-snow": {
+      "locked": false,
+      "ms": 9.444
+    },
+    "patch:blank-white": {
+      "locked": false,
+      "ms": 2.058
+    },
+    "patch:blank-black": {
+      "locked": false,
+      "ms": 2.141
+    },
+    "patch:flat-varying-snow": {
+      "locked": false,
+      "ms": 5.827
+    },
+    "full:indoor-snow": {
+      "locked": false,
+      "ms": 35.112
+    },
+    "full:blank-white": {
+      "locked": false,
+      "ms": 4.635
+    },
+    "full:blank-black": {
+      "locked": false,
+      "ms": 4.23
+    },
+    "full:flat-varying-snow": {
+      "locked": false,
+      "ms": 22.888
+    },
+    "disjoint-0:140": {
+      "locked": false,
+      "ms": 6.741
+    },
+    "disjoint-0:184": {
+      "locked": false,
+      "ms": 10.562
+    },
+    "disjoint-1:140": {
+      "locked": false,
+      "ms": 6.739
+    },
+    "disjoint-1:184": {
+      "locked": false,
+      "ms": 7.964
+    },
+    "disjoint-2:140": {
+      "locked": false,
+      "ms": 6.494
+    },
+    "disjoint-2:184": {
+      "locked": false,
+      "ms": 8.671
+    },
+    "disjoint-3:140": {
+      "locked": false,
+      "ms": 5.043
+    },
+    "disjoint-3:184": {
+      "locked": false,
+      "ms": 7.395
+    }
+  },
+  "scope": "fixed north, exact source scale 1.65, no prior position"
+}

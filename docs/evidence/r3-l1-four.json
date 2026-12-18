@@ -1,0 +1,1144 @@
+{
+  "suite": "same GCC 14.2 Release 240x240 BGRA benchmark",
+  "frames_per_run": 500,
+  "run_order": [
+    {
+      "cpu": 6,
+      "order": [
+        "R0",
+        "R1",
+        "R2",
+        "R3"
+      ]
+    },
+    {
+      "cpu": 7,
+      "order": [
+        "R0",
+        "R3",
+        "R2",
+        "R1"
+      ]
+    },
+    {
+      "cpu": 8,
+      "order": [
+        "R2",
+        "R3",
+        "R0",
+        "R1"
+      ]
+    },
+    {
+      "cpu": 6,
+      "order": [
+        "R2",
+        "R1",
+        "R0",
+        "R3"
+      ]
+    },
+    {
+      "cpu": 7,
+      "order": [
+        "R0",
+        "R1",
+        "R2",
+        "R3"
+      ]
+    },
+    {
+      "cpu": 8,
+      "order": [
+        "R0",
+        "R3",
+        "R2",
+        "R1"
+      ]
+    }
+  ],
+  "summary": {
+    "R0": {
+      "medians_ms": {
+        "p50": 0.59783,
+        "p95": 1.44495,
+        "p99": 2.07964
+      },
+      "maxima_ms": {
+        "p50": 0.66891,
+        "p95": 1.56192,
+        "p99": 3.02236,
+        "max": 25.17446
+      },
+      "frames": 3000,
+      "misses": 0,
+      "max_error_px": 0.17547
+    },
+    "R1": {
+      "medians_ms": {
+        "p50": 0.180875,
+        "p95": 0.46121,
+        "p99": 0.9535
+      },
+      "maxima_ms": {
+        "p50": 0.32552,
+        "p95": 0.66751,
+        "p99": 1.26402,
+        "max": 19.39357
+      },
+      "frames": 3000,
+      "misses": 0,
+      "max_error_px": 0.17547
+    },
+    "R2": {
+      "medians_ms": {
+        "p50": 0.11631,
+        "p95": 0.352715,
+        "p99": 0.62839
+      },
+      "maxima_ms": {
+        "p50": 0.17843,
+        "p95": 0.48423,
+        "p99": 3.0657,
+        "max": 22.59464
+      },
+      "frames": 3000,
+      "misses": 0,
+      "max_error_px": 0.17547
+    },
+    "R3": {
+      "medians_ms": {
+        "p50": 0.11581,
+        "p95": 0.352985,
+        "p99": 0.691885
+      },
+      "maxima_ms": {
+        "p50": 0.18048,
+        "p95": 0.44977,
+        "p99": 1.2603,
+        "max": 6.47193
+      },
+      "frames": 3000,
+      "misses": 0,
+      "max_error_px": 0.17547
+    }
+  },
+  "runs": {
+    "R0": [
+      {
+        "cpu": 6,
+        "returncode": 0,
+        "metrics": {
+          "header": "synthetic map=1536x1024 layers=1 ROI=240x240 BGRA8 dt=0.125 radius=14 warmup=10 SIMD=avx2 map_open_ms=0.03676 L1_misses=0 L3_misses_or_error_ge_0.5px=0",
+          "loss": {
+            "map": 1536.0,
+            "layers": 1.0,
+            "dt": 0.125,
+            "radius": 14.0,
+            "warmup": 10.0,
+            "map_open_ms": 0.03676,
+            "1_misses": 0.0,
+            "5px": 0.0
+          },
+          "local_processing_ms": {
+            "n": 500.0,
+            "mean": 0.50099,
+            "p50": 0.36107,
+            "p95": 1.14249,
+            "p99": 1.91081,
+            "max": 9.16953
+          },
+          "global_processing_ms": {
+            "n": 20.0,
+            "mean": 17.03781,
+            "p50": 16.76543,
+            "p95": 17.99607,
+            "p99": 19.03706,
+            "max": 19.03706
+          },
+          "local_position_error_px": {
+            "n": 500.0,
+            "mean": 0.08645,
+            "p50": 0.08694,
+            "p95": 0.13616,
+            "p99": 0.14812,
+            "max": 0.17547
+          }
+        },
+        "stdout": "synthetic map=1536x1024 layers=1 ROI=240x240 BGRA8 dt=0.125 radius=14 warmup=10 SIMD=avx2 map_open_ms=0.03676 L1_misses=0 L3_misses_or_error_ge_0.5px=0\nlocal_processing_ms n=500 mean=0.50099 p50=0.36107 p95=1.14249 p99=1.91081 max=9.16953\nglobal_processing_ms n=20 mean=17.03781 p50=16.76543 p95=17.99607 p99=19.03706 max=19.03706\nlocal_position_error_px n=500 mean=0.08645 p50=0.08694 p95=0.13616 p99=0.14812 max=0.17547\n"
+      },
+      {
+        "cpu": 7,
+        "returncode": 0,
+        "metrics": {
+          "header": "synthetic map=1536x1024 layers=1 ROI=240x240 BGRA8 dt=0.125 radius=14 warmup=10 SIMD=avx2 map_open_ms=0.15986 L1_misses=0 L3_misses_or_error_ge_0.5px=0",
+          "loss": {
+            "map": 1536.0,
+            "layers": 1.0,
+            "dt": 0.125,
+            "radius": 14.0,
+            "warmup": 10.0,
+            "map_open_ms": 0.15986,
+            "1_misses": 0.0,
+            "5px": 0.0
+          },
+          "local_processing_ms": {
+            "n": 500.0,
+            "mean": 0.65272,
+            "p50": 0.57356,
+            "p95": 1.40091,
+            "p99": 2.72942,
+            "max": 5.28926
+          },
+          "global_processing_ms": {
+            "n": 20.0,
+            "mean": 20.79258,
+            "p50": 18.7077,
+            "p95": 29.01309,
+            "p99": 39.43133,
+            "max": 39.43133
+          },
+          "local_position_error_px": {
+            "n": 500.0,
+            "mean": 0.08645,
+            "p50": 0.08694,
+            "p95": 0.13616,
+            "p99": 0.14812,
+            "max": 0.17547
+          }
+        },
+        "stdout": "synthetic map=1536x1024 layers=1 ROI=240x240 BGRA8 dt=0.125 radius=14 warmup=10 SIMD=avx2 map_open_ms=0.15986 L1_misses=0 L3_misses_or_error_ge_0.5px=0\nlocal_processing_ms n=500 mean=0.65272 p50=0.57356 p95=1.40091 p99=2.72942 max=5.28926\nglobal_processing_ms n=20 mean=20.79258 p50=18.70770 p95=29.01309 p99=39.43133 max=39.43133\nlocal_position_error_px n=500 mean=0.08645 p50=0.08694 p95=0.13616 p99=0.14812 max=0.17547\n"
+      },
+      {
+        "cpu": 8,
+        "returncode": 0,
+        "metrics": {
+          "header": "synthetic map=1536x1024 layers=1 ROI=240x240 BGRA8 dt=0.125 radius=14 warmup=10 SIMD=avx2 map_open_ms=0.03866 L1_misses=0 L3_misses_or_error_ge_0.5px=0",
+          "loss": {
+            "map": 1536.0,
+            "layers": 1.0,
+            "dt": 0.125,
+            "radius": 14.0,
+            "warmup": 10.0,
+            "map_open_ms": 0.03866,
+            "1_misses": 0.0,
+            "5px": 0.0
+          },
+          "local_processing_ms": {
+            "n": 500.0,
+            "mean": 0.52255,
+            "p50": 0.37156,
+            "p95": 1.24039,
+            "p99": 1.86777,
+            "max": 8.32573
+          },
+          "global_processing_ms": {
+            "n": 20.0,
+            "mean": 17.37455,
+            "p50": 17.24044,
+            "p95": 19.01251,
+            "p99": 19.58232,
+            "max": 19.58232
+          },
+          "local_position_error_px": {
+            "n": 500.0,
+            "mean": 0.08645,
+            "p50": 0.08694,
+            "p95": 0.13616,
+            "p99": 0.14812,
+            "max": 0.17547
+          }
+        },
+        "stdout": "synthetic map=1536x1024 layers=1 ROI=240x240 BGRA8 dt=0.125 radius=14 warmup=10 SIMD=avx2 map_open_ms=0.03866 L1_misses=0 L3_misses_or_error_ge_0.5px=0\nlocal_processing_ms n=500 mean=0.52255 p50=0.37156 p95=1.24039 p99=1.86777 max=8.32573\nglobal_processing_ms n=20 mean=17.37455 p50=17.24044 p95=19.01251 p99=19.58232 max=19.58232\nlocal_position_error_px n=500 mean=0.08645 p50=0.08694 p95=0.13616 p99=0.14812 max=0.17547\n"
+      },
+      {
+        "cpu": 6,
+        "returncode": 0,
+        "metrics": {
+          "header": "synthetic map=1536x1024 layers=1 ROI=240x240 BGRA8 dt=0.125 radius=14 warmup=10 SIMD=avx2 map_open_ms=0.03870 L1_misses=0 L3_misses_or_error_ge_0.5px=0",
+          "loss": {
+            "map": 1536.0,
+            "layers": 1.0,
+            "dt": 0.125,
+            "radius": 14.0,
+            "warmup": 10.0,
+            "map_open_ms": 0.0387,
+            "1_misses": 0.0,
+            "5px": 0.0
+          },
+          "local_processing_ms": {
+            "n": 500.0,
+            "mean": 0.8605,
+            "p50": 0.64223,
+            "p95": 1.56192,
+            "p99": 3.02236,
+            "max": 25.17446
+          },
+          "global_processing_ms": {
+            "n": 20.0,
+            "mean": 22.73881,
+            "p50": 22.49176,
+            "p95": 24.40599,
+            "p99": 24.98891,
+            "max": 24.98891
+          },
+          "local_position_error_px": {
+            "n": 500.0,
+            "mean": 0.08645,
+            "p50": 0.08694,
+            "p95": 0.13616,
+            "p99": 0.14812,
+            "max": 0.17547
+          }
+        },
+        "stdout": "synthetic map=1536x1024 layers=1 ROI=240x240 BGRA8 dt=0.125 radius=14 warmup=10 SIMD=avx2 map_open_ms=0.03870 L1_misses=0 L3_misses_or_error_ge_0.5px=0\nlocal_processing_ms n=500 mean=0.86050 p50=0.64223 p95=1.56192 p99=3.02236 max=25.17446\nglobal_processing_ms n=20 mean=22.73881 p50=22.49176 p95=24.40599 p99=24.98891 max=24.98891\nlocal_position_error_px n=500 mean=0.08645 p50=0.08694 p95=0.13616 p99=0.14812 max=0.17547\n"
+      },
+      {
+        "cpu": 7,
+        "returncode": 0,
+        "metrics": {
+          "header": "synthetic map=1536x1024 layers=1 ROI=240x240 BGRA8 dt=0.125 radius=14 warmup=10 SIMD=avx2 map_open_ms=0.06620 L1_misses=0 L3_misses_or_error_ge_0.5px=0",
+          "loss": {
+            "map": 1536.0,
+            "layers": 1.0,
+            "dt": 0.125,
+            "radius": 14.0,
+            "warmup": 10.0,
+            "map_open_ms": 0.0662,
+            "1_misses": 0.0,
+            "5px": 0.0
+          },
+          "local_processing_ms": {
+            "n": 500.0,
+            "mean": 0.7532,
+            "p50": 0.6221,
+            "p95": 1.48899,
+            "p99": 1.78152,
+            "max": 6.25427
+          },
+          "global_processing_ms": {
+            "n": 20.0,
+            "mean": 23.43936,
+            "p50": 23.75523,
+            "p95": 24.93096,
+            "p99": 25.02114,
+            "max": 25.02114
+          },
+          "local_position_error_px": {
+            "n": 500.0,
+            "mean": 0.08645,
+            "p50": 0.08694,
+            "p95": 0.13616,
+            "p99": 0.14812,
+            "max": 0.17547
+          }
+        },
+        "stdout": "synthetic map=1536x1024 layers=1 ROI=240x240 BGRA8 dt=0.125 radius=14 warmup=10 SIMD=avx2 map_open_ms=0.06620 L1_misses=0 L3_misses_or_error_ge_0.5px=0\nlocal_processing_ms n=500 mean=0.75320 p50=0.62210 p95=1.48899 p99=1.78152 max=6.25427\nglobal_processing_ms n=20 mean=23.43936 p50=23.75523 p95=24.93096 p99=25.02114 max=25.02114\nlocal_position_error_px n=500 mean=0.08645 p50=0.08694 p95=0.13616 p99=0.14812 max=0.17547\n"
+      },
+      {
+        "cpu": 8,
+        "returncode": 0,
+        "metrics": {
+          "header": "synthetic map=1536x1024 layers=1 ROI=240x240 BGRA8 dt=0.125 radius=14 warmup=10 SIMD=avx2 map_open_ms=0.06194 L1_misses=0 L3_misses_or_error_ge_0.5px=0",
+          "loss": {
+            "map": 1536.0,
+            "layers": 1.0,
+            "dt": 0.125,
+            "radius": 14.0,
+            "warmup": 10.0,
+            "map_open_ms": 0.06194,
+            "1_misses": 0.0,
+            "5px": 0.0
+          },
+          "local_processing_ms": {
+            "n": 500.0,
+            "mean": 0.80429,
+            "p50": 0.66891,
+            "p95": 1.5148,
+            "p99": 2.24847,
+            "max": 2.68851
+          },
+          "global_processing_ms": {
+            "n": 20.0,
+            "mean": 20.04068,
+            "p50": 19.38545,
+            "p95": 24.09811,
+            "p99": 24.9353,
+            "max": 24.9353
+          },
+          "local_position_error_px": {
+            "n": 500.0,
+            "mean": 0.08645,
+            "p50": 0.08694,
+            "p95": 0.13616,
+            "p99": 0.14812,
+            "max": 0.17547
+          }
+        },
+        "stdout": "synthetic map=1536x1024 layers=1 ROI=240x240 BGRA8 dt=0.125 radius=14 warmup=10 SIMD=avx2 map_open_ms=0.06194 L1_misses=0 L3_misses_or_error_ge_0.5px=0\nlocal_processing_ms n=500 mean=0.80429 p50=0.66891 p95=1.51480 p99=2.24847 max=2.68851\nglobal_processing_ms n=20 mean=20.04068 p50=19.38545 p95=24.09811 p99=24.93530 max=24.93530\nlocal_position_error_px n=500 mean=0.08645 p50=0.08694 p95=0.13616 p99=0.14812 max=0.17547\n"
+      }
+    ],
+    "R1": [
+      {
+        "cpu": 6,
+        "returncode": 0,
+        "metrics": {
+          "header": "synthetic map=1536x1024 layers=1 ROI=240x240 BGRA8 dt=0.125 radius=14 warmup=10 SIMD=avx2 map_open_ms=0.10735 L1_misses=0 L3_misses_or_error_ge_0.5px=0",
+          "loss": {
+            "map": 1536.0,
+            "layers": 1.0,
+            "dt": 0.125,
+            "radius": 14.0,
+            "warmup": 10.0,
+            "map_open_ms": 0.10735,
+            "1_misses": 0.0,
+            "5px": 0.0
+          },
+          "local_processing_ms": {
+            "n": 500.0,
+            "mean": 0.23492,
+            "p50": 0.179,
+            "p95": 0.47199,
+            "p99": 1.01362,
+            "max": 2.59937
+          },
+          "global_processing_ms": {
+            "n": 20.0,
+            "mean": 4.53285,
+            "p50": 4.31241,
+            "p95": 5.1685,
+            "p99": 6.25574,
+            "max": 6.25574
+          },
+          "local_position_error_px": {
+            "n": 500.0,
+            "mean": 0.08645,
+            "p50": 0.08694,
+            "p95": 0.13616,
+            "p99": 0.14812,
+            "max": 0.17547
+          }
+        },
+        "stdout": "synthetic map=1536x1024 layers=1 ROI=240x240 BGRA8 dt=0.125 radius=14 warmup=10 SIMD=avx2 map_open_ms=0.10735 L1_misses=0 L3_misses_or_error_ge_0.5px=0\nlocal_processing_ms n=500 mean=0.23492 p50=0.17900 p95=0.47199 p99=1.01362 max=2.59937\nglobal_processing_ms n=20 mean=4.53285 p50=4.31241 p95=5.16850 p99=6.25574 max=6.25574\nlocal_position_error_px n=500 mean=0.08645 p50=0.08694 p95=0.13616 p99=0.14812 max=0.17547\n"
+      },
+      {
+        "cpu": 7,
+        "returncode": 0,
+        "metrics": {
+          "header": "synthetic map=1536x1024 layers=1 ROI=240x240 BGRA8 dt=0.125 radius=14 warmup=10 SIMD=avx2 map_open_ms=0.10027 L1_misses=0 L3_misses_or_error_ge_0.5px=0",
+          "loss": {
+            "map": 1536.0,
+            "layers": 1.0,
+            "dt": 0.125,
+            "radius": 14.0,
+            "warmup": 10.0,
+            "map_open_ms": 0.10027,
+            "1_misses": 0.0,
+            "5px": 0.0
+          },
+          "local_processing_ms": {
+            "n": 500.0,
+            "mean": 0.25472,
+            "p50": 0.1946,
+            "p95": 0.49664,
+            "p99": 1.26402,
+            "max": 2.70321
+          },
+          "global_processing_ms": {
+            "n": 20.0,
+            "mean": 4.98079,
+            "p50": 4.63207,
+            "p95": 6.60997,
+            "p99": 7.4967,
+            "max": 7.4967
+          },
+          "local_position_error_px": {
+            "n": 500.0,
+            "mean": 0.08645,
+            "p50": 0.08694,
+            "p95": 0.13616,
+            "p99": 0.14812,
+            "max": 0.17547
+          }
+        },
+        "stdout": "synthetic map=1536x1024 layers=1 ROI=240x240 BGRA8 dt=0.125 radius=14 warmup=10 SIMD=avx2 map_open_ms=0.10027 L1_misses=0 L3_misses_or_error_ge_0.5px=0\nlocal_processing_ms n=500 mean=0.25472 p50=0.19460 p95=0.49664 p99=1.26402 max=2.70321\nglobal_processing_ms n=20 mean=4.98079 p50=4.63207 p95=6.60997 p99=7.49670 max=7.49670\nlocal_position_error_px n=500 mean=0.08645 p50=0.08694 p95=0.13616 p99=0.14812 max=0.17547\n"
+      },
+      {
+        "cpu": 8,
+        "returncode": 0,
+        "metrics": {
+          "header": "synthetic map=1536x1024 layers=1 ROI=240x240 BGRA8 dt=0.125 radius=14 warmup=10 SIMD=avx2 map_open_ms=0.09656 L1_misses=0 L3_misses_or_error_ge_0.5px=0",
+          "loss": {
+            "map": 1536.0,
+            "layers": 1.0,
+            "dt": 0.125,
+            "radius": 14.0,
+            "warmup": 10.0,
+            "map_open_ms": 0.09656,
+            "1_misses": 0.0,
+            "5px": 0.0
+          },
+          "local_processing_ms": {
+            "n": 500.0,
+            "mean": 0.26499,
+            "p50": 0.17803,
+            "p95": 0.44331,
+            "p99": 0.81965,
+            "max": 19.39357
+          },
+          "global_processing_ms": {
+            "n": 20.0,
+            "mean": 4.83593,
+            "p50": 4.55666,
+            "p95": 5.91566,
+            "p99": 7.49792,
+            "max": 7.49792
+          },
+          "local_position_error_px": {
+            "n": 500.0,
+            "mean": 0.08645,
+            "p50": 0.08694,
+            "p95": 0.13616,
+            "p99": 0.14812,
+            "max": 0.17547
+          }
+        },
+        "stdout": "synthetic map=1536x1024 layers=1 ROI=240x240 BGRA8 dt=0.125 radius=14 warmup=10 SIMD=avx2 map_open_ms=0.09656 L1_misses=0 L3_misses_or_error_ge_0.5px=0\nlocal_processing_ms n=500 mean=0.26499 p50=0.17803 p95=0.44331 p99=0.81965 max=19.39357\nglobal_processing_ms n=20 mean=4.83593 p50=4.55666 p95=5.91566 p99=7.49792 max=7.49792\nlocal_position_error_px n=500 mean=0.08645 p50=0.08694 p95=0.13616 p99=0.14812 max=0.17547\n"
+      },
+      {
+        "cpu": 6,
+        "returncode": 0,
+        "metrics": {
+          "header": "synthetic map=1536x1024 layers=1 ROI=240x240 BGRA8 dt=0.125 radius=14 warmup=10 SIMD=avx2 map_open_ms=0.07152 L1_misses=0 L3_misses_or_error_ge_0.5px=0",
+          "loss": {
+            "map": 1536.0,
+            "layers": 1.0,
+            "dt": 0.125,
+            "radius": 14.0,
+            "warmup": 10.0,
+            "map_open_ms": 0.07152,
+            "1_misses": 0.0,
+            "5px": 0.0
+          },
+          "local_processing_ms": {
+            "n": 500.0,
+            "mean": 0.22753,
+            "p50": 0.17937,
+            "p95": 0.44445,
+            "p99": 0.92785,
+            "max": 1.90054
+          },
+          "global_processing_ms": {
+            "n": 20.0,
+            "mean": 5.0239,
+            "p50": 4.6871,
+            "p95": 5.96838,
+            "p99": 6.44221,
+            "max": 6.44221
+          },
+          "local_position_error_px": {
+            "n": 500.0,
+            "mean": 0.08645,
+            "p50": 0.08694,
+            "p95": 0.13616,
+            "p99": 0.14812,
+            "max": 0.17547
+          }
+        },
+        "stdout": "synthetic map=1536x1024 layers=1 ROI=240x240 BGRA8 dt=0.125 radius=14 warmup=10 SIMD=avx2 map_open_ms=0.07152 L1_misses=0 L3_misses_or_error_ge_0.5px=0\nlocal_processing_ms n=500 mean=0.22753 p50=0.17937 p95=0.44445 p99=0.92785 max=1.90054\nglobal_processing_ms n=20 mean=5.02390 p50=4.68710 p95=5.96838 p99=6.44221 max=6.44221\nlocal_position_error_px n=500 mean=0.08645 p50=0.08694 p95=0.13616 p99=0.14812 max=0.17547\n"
+      },
+      {
+        "cpu": 7,
+        "returncode": 0,
+        "metrics": {
+          "header": "synthetic map=1536x1024 layers=1 ROI=240x240 BGRA8 dt=0.125 radius=14 warmup=10 SIMD=avx2 map_open_ms=0.17441 L1_misses=0 L3_misses_or_error_ge_0.5px=0",
+          "loss": {
+            "map": 1536.0,
+            "layers": 1.0,
+            "dt": 0.125,
+            "radius": 14.0,
+            "warmup": 10.0,
+            "map_open_ms": 0.17441,
+            "1_misses": 0.0,
+            "5px": 0.0
+          },
+          "local_processing_ms": {
+            "n": 500.0,
+            "mean": 0.37498,
+            "p50": 0.32552,
+            "p95": 0.66751,
+            "p99": 0.87556,
+            "max": 2.44311
+          },
+          "global_processing_ms": {
+            "n": 20.0,
+            "mean": 6.72496,
+            "p50": 6.40037,
+            "p95": 7.86482,
+            "p99": 7.9797,
+            "max": 7.9797
+          },
+          "local_position_error_px": {
+            "n": 500.0,
+            "mean": 0.08645,
+            "p50": 0.08694,
+            "p95": 0.13616,
+            "p99": 0.14812,
+            "max": 0.17547
+          }
+        },
+        "stdout": "synthetic map=1536x1024 layers=1 ROI=240x240 BGRA8 dt=0.125 radius=14 warmup=10 SIMD=avx2 map_open_ms=0.17441 L1_misses=0 L3_misses_or_error_ge_0.5px=0\nlocal_processing_ms n=500 mean=0.37498 p50=0.32552 p95=0.66751 p99=0.87556 max=2.44311\nglobal_processing_ms n=20 mean=6.72496 p50=6.40037 p95=7.86482 p99=7.97970 max=7.97970\nlocal_position_error_px n=500 mean=0.08645 p50=0.08694 p95=0.13616 p99=0.14812 max=0.17547\n"
+      },
+      {
+        "cpu": 8,
+        "returncode": 0,
+        "metrics": {
+          "header": "synthetic map=1536x1024 layers=1 ROI=240x240 BGRA8 dt=0.125 radius=14 warmup=10 SIMD=avx2 map_open_ms=0.06549 L1_misses=0 L3_misses_or_error_ge_0.5px=0",
+          "loss": {
+            "map": 1536.0,
+            "layers": 1.0,
+            "dt": 0.125,
+            "radius": 14.0,
+            "warmup": 10.0,
+            "map_open_ms": 0.06549,
+            "1_misses": 0.0,
+            "5px": 0.0
+          },
+          "local_processing_ms": {
+            "n": 500.0,
+            "mean": 0.24127,
+            "p50": 0.18238,
+            "p95": 0.45043,
+            "p99": 0.97915,
+            "max": 2.13962
+          },
+          "global_processing_ms": {
+            "n": 20.0,
+            "mean": 5.95594,
+            "p50": 5.60513,
+            "p95": 9.61318,
+            "p99": 9.84887,
+            "max": 9.84887
+          },
+          "local_position_error_px": {
+            "n": 500.0,
+            "mean": 0.08645,
+            "p50": 0.08694,
+            "p95": 0.13616,
+            "p99": 0.14812,
+            "max": 0.17547
+          }
+        },
+        "stdout": "synthetic map=1536x1024 layers=1 ROI=240x240 BGRA8 dt=0.125 radius=14 warmup=10 SIMD=avx2 map_open_ms=0.06549 L1_misses=0 L3_misses_or_error_ge_0.5px=0\nlocal_processing_ms n=500 mean=0.24127 p50=0.18238 p95=0.45043 p99=0.97915 max=2.13962\nglobal_processing_ms n=20 mean=5.95594 p50=5.60513 p95=9.61318 p99=9.84887 max=9.84887\nlocal_position_error_px n=500 mean=0.08645 p50=0.08694 p95=0.13616 p99=0.14812 max=0.17547\n"
+      }
+    ],
+    "R2": [
+      {
+        "cpu": 6,
+        "returncode": 0,
+        "metrics": {
+          "header": "synthetic map=1536x1024 layers=1 ROI=240x240 BGRA8 dt=0.125 radius=14 warmup=10 SIMD=avx2 map_open_ms=0.09150 L1_misses=0 L3_misses_or_error_ge_0.5px=0",
+          "loss": {
+            "map": 1536.0,
+            "layers": 1.0,
+            "dt": 0.125,
+            "radius": 14.0,
+            "warmup": 10.0,
+            "map_open_ms": 0.0915,
+            "1_misses": 0.0,
+            "5px": 0.0
+          },
+          "local_processing_ms": {
+            "n": 500.0,
+            "mean": 0.15004,
+            "p50": 0.11664,
+            "p95": 0.30335,
+            "p99": 0.50727,
+            "max": 1.99447
+          },
+          "global_processing_ms": {
+            "n": 20.0,
+            "mean": 4.56191,
+            "p50": 4.48507,
+            "p95": 5.08935,
+            "p99": 5.51241,
+            "max": 5.51241
+          },
+          "local_position_error_px": {
+            "n": 500.0,
+            "mean": 0.08645,
+            "p50": 0.08694,
+            "p95": 0.13616,
+            "p99": 0.14812,
+            "max": 0.17547
+          }
+        },
+        "stdout": "synthetic map=1536x1024 layers=1 ROI=240x240 BGRA8 dt=0.125 radius=14 warmup=10 SIMD=avx2 map_open_ms=0.09150 L1_misses=0 L3_misses_or_error_ge_0.5px=0\nlocal_processing_ms n=500 mean=0.15004 p50=0.11664 p95=0.30335 p99=0.50727 max=1.99447\nglobal_processing_ms n=20 mean=4.56191 p50=4.48507 p95=5.08935 p99=5.51241 max=5.51241\nlocal_position_error_px n=500 mean=0.08645 p50=0.08694 p95=0.13616 p99=0.14812 max=0.17547\n"
+      },
+      {
+        "cpu": 7,
+        "returncode": 0,
+        "metrics": {
+          "header": "synthetic map=1536x1024 layers=1 ROI=240x240 BGRA8 dt=0.125 radius=14 warmup=10 SIMD=avx2 map_open_ms=0.06666 L1_misses=0 L3_misses_or_error_ge_0.5px=0",
+          "loss": {
+            "map": 1536.0,
+            "layers": 1.0,
+            "dt": 0.125,
+            "radius": 14.0,
+            "warmup": 10.0,
+            "map_open_ms": 0.06666,
+            "1_misses": 0.0,
+            "5px": 0.0
+          },
+          "local_processing_ms": {
+            "n": 500.0,
+            "mean": 0.17531,
+            "p50": 0.11736,
+            "p95": 0.36281,
+            "p99": 1.27427,
+            "max": 2.39502
+          },
+          "global_processing_ms": {
+            "n": 20.0,
+            "mean": 4.5096,
+            "p50": 4.33427,
+            "p95": 5.44367,
+            "p99": 5.48218,
+            "max": 5.48218
+          },
+          "local_position_error_px": {
+            "n": 500.0,
+            "mean": 0.08645,
+            "p50": 0.08694,
+            "p95": 0.13616,
+            "p99": 0.14812,
+            "max": 0.17547
+          }
+        },
+        "stdout": "synthetic map=1536x1024 layers=1 ROI=240x240 BGRA8 dt=0.125 radius=14 warmup=10 SIMD=avx2 map_open_ms=0.06666 L1_misses=0 L3_misses_or_error_ge_0.5px=0\nlocal_processing_ms n=500 mean=0.17531 p50=0.11736 p95=0.36281 p99=1.27427 max=2.39502\nglobal_processing_ms n=20 mean=4.50960 p50=4.33427 p95=5.44367 p99=5.48218 max=5.48218\nlocal_position_error_px n=500 mean=0.08645 p50=0.08694 p95=0.13616 p99=0.14812 max=0.17547\n"
+      },
+      {
+        "cpu": 8,
+        "returncode": 0,
+        "metrics": {
+          "header": "synthetic map=1536x1024 layers=1 ROI=240x240 BGRA8 dt=0.125 radius=14 warmup=10 SIMD=avx2 map_open_ms=0.07144 L1_misses=0 L3_misses_or_error_ge_0.5px=0",
+          "loss": {
+            "map": 1536.0,
+            "layers": 1.0,
+            "dt": 0.125,
+            "radius": 14.0,
+            "warmup": 10.0,
+            "map_open_ms": 0.07144,
+            "1_misses": 0.0,
+            "5px": 0.0
+          },
+          "local_processing_ms": {
+            "n": 500.0,
+            "mean": 0.14846,
+            "p50": 0.11502,
+            "p95": 0.34262,
+            "p99": 0.45562,
+            "max": 1.81604
+          },
+          "global_processing_ms": {
+            "n": 20.0,
+            "mean": 5.35095,
+            "p50": 4.6366,
+            "p95": 9.09545,
+            "p99": 9.42048,
+            "max": 9.42048
+          },
+          "local_position_error_px": {
+            "n": 500.0,
+            "mean": 0.08645,
+            "p50": 0.08694,
+            "p95": 0.13616,
+            "p99": 0.14812,
+            "max": 0.17547
+          }
+        },
+        "stdout": "synthetic map=1536x1024 layers=1 ROI=240x240 BGRA8 dt=0.125 radius=14 warmup=10 SIMD=avx2 map_open_ms=0.07144 L1_misses=0 L3_misses_or_error_ge_0.5px=0\nlocal_processing_ms n=500 mean=0.14846 p50=0.11502 p95=0.34262 p99=0.45562 max=1.81604\nglobal_processing_ms n=20 mean=5.35095 p50=4.63660 p95=9.09545 p99=9.42048 max=9.42048\nlocal_position_error_px n=500 mean=0.08645 p50=0.08694 p95=0.13616 p99=0.14812 max=0.17547\n"
+      },
+      {
+        "cpu": 6,
+        "returncode": 0,
+        "metrics": {
+          "header": "synthetic map=1536x1024 layers=1 ROI=240x240 BGRA8 dt=0.125 radius=14 warmup=10 SIMD=avx2 map_open_ms=0.09548 L1_misses=0 L3_misses_or_error_ge_0.5px=0",
+          "loss": {
+            "map": 1536.0,
+            "layers": 1.0,
+            "dt": 0.125,
+            "radius": 14.0,
+            "warmup": 10.0,
+            "map_open_ms": 0.09548,
+            "1_misses": 0.0,
+            "5px": 0.0
+          },
+          "local_processing_ms": {
+            "n": 500.0,
+            "mean": 0.28225,
+            "p50": 0.11598,
+            "p95": 0.48423,
+            "p99": 3.0657,
+            "max": 22.59464
+          },
+          "global_processing_ms": {
+            "n": 20.0,
+            "mean": 5.25121,
+            "p50": 4.76938,
+            "p95": 7.97838,
+            "p99": 8.28164,
+            "max": 8.28164
+          },
+          "local_position_error_px": {
+            "n": 500.0,
+            "mean": 0.08645,
+            "p50": 0.08694,
+            "p95": 0.13616,
+            "p99": 0.14812,
+            "max": 0.17547
+          }
+        },
+        "stdout": "synthetic map=1536x1024 layers=1 ROI=240x240 BGRA8 dt=0.125 radius=14 warmup=10 SIMD=avx2 map_open_ms=0.09548 L1_misses=0 L3_misses_or_error_ge_0.5px=0\nlocal_processing_ms n=500 mean=0.28225 p50=0.11598 p95=0.48423 p99=3.06570 max=22.59464\nglobal_processing_ms n=20 mean=5.25121 p50=4.76938 p95=7.97838 p99=8.28164 max=8.28164\nlocal_position_error_px n=500 mean=0.08645 p50=0.08694 p95=0.13616 p99=0.14812 max=0.17547\n"
+      },
+      {
+        "cpu": 7,
+        "returncode": 0,
+        "metrics": {
+          "header": "synthetic map=1536x1024 layers=1 ROI=240x240 BGRA8 dt=0.125 radius=14 warmup=10 SIMD=avx2 map_open_ms=0.14523 L1_misses=0 L3_misses_or_error_ge_0.5px=0",
+          "loss": {
+            "map": 1536.0,
+            "layers": 1.0,
+            "dt": 0.125,
+            "radius": 14.0,
+            "warmup": 10.0,
+            "map_open_ms": 0.14523,
+            "1_misses": 0.0,
+            "5px": 0.0
+          },
+          "local_processing_ms": {
+            "n": 500.0,
+            "mean": 0.22258,
+            "p50": 0.17843,
+            "p95": 0.42698,
+            "p99": 0.70173,
+            "max": 0.85975
+          },
+          "global_processing_ms": {
+            "n": 20.0,
+            "mean": 6.71686,
+            "p50": 6.60779,
+            "p95": 7.67159,
+            "p99": 8.51317,
+            "max": 8.51317
+          },
+          "local_position_error_px": {
+            "n": 500.0,
+            "mean": 0.08645,
+            "p50": 0.08694,
+            "p95": 0.13616,
+            "p99": 0.14812,
+            "max": 0.17547
+          }
+        },
+        "stdout": "synthetic map=1536x1024 layers=1 ROI=240x240 BGRA8 dt=0.125 radius=14 warmup=10 SIMD=avx2 map_open_ms=0.14523 L1_misses=0 L3_misses_or_error_ge_0.5px=0\nlocal_processing_ms n=500 mean=0.22258 p50=0.17843 p95=0.42698 p99=0.70173 max=0.85975\nglobal_processing_ms n=20 mean=6.71686 p50=6.60779 p95=7.67159 p99=8.51317 max=8.51317\nlocal_position_error_px n=500 mean=0.08645 p50=0.08694 p95=0.13616 p99=0.14812 max=0.17547\n"
+      },
+      {
+        "cpu": 8,
+        "returncode": 0,
+        "metrics": {
+          "header": "synthetic map=1536x1024 layers=1 ROI=240x240 BGRA8 dt=0.125 radius=14 warmup=10 SIMD=avx2 map_open_ms=0.06211 L1_misses=0 L3_misses_or_error_ge_0.5px=0",
+          "loss": {
+            "map": 1536.0,
+            "layers": 1.0,
+            "dt": 0.125,
+            "radius": 14.0,
+            "warmup": 10.0,
+            "map_open_ms": 0.06211,
+            "1_misses": 0.0,
+            "5px": 0.0
+          },
+          "local_processing_ms": {
+            "n": 500.0,
+            "mean": 0.14261,
+            "p50": 0.10867,
+            "p95": 0.31184,
+            "p99": 0.55505,
+            "max": 0.71958
+          },
+          "global_processing_ms": {
+            "n": 20.0,
+            "mean": 4.58992,
+            "p50": 4.3259,
+            "p95": 5.74113,
+            "p99": 6.25992,
+            "max": 6.25992
+          },
+          "local_position_error_px": {
+            "n": 500.0,
+            "mean": 0.08645,
+            "p50": 0.08694,
+            "p95": 0.13616,
+            "p99": 0.14812,
+            "max": 0.17547
+          }
+        },
+        "stdout": "synthetic map=1536x1024 layers=1 ROI=240x240 BGRA8 dt=0.125 radius=14 warmup=10 SIMD=avx2 map_open_ms=0.06211 L1_misses=0 L3_misses_or_error_ge_0.5px=0\nlocal_processing_ms n=500 mean=0.14261 p50=0.10867 p95=0.31184 p99=0.55505 max=0.71958\nglobal_processing_ms n=20 mean=4.58992 p50=4.32590 p95=5.74113 p99=6.25992 max=6.25992\nlocal_position_error_px n=500 mean=0.08645 p50=0.08694 p95=0.13616 p99=0.14812 max=0.17547\n"
+      }
+    ],
+    "R3": [
+      {
+        "cpu": 6,
+        "returncode": 0,
+        "metrics": {
+          "header": "synthetic map=1536x1024 layers=1 ROI=240x240 BGRA8 dt=0.125 radius=14 warmup=10 SIMD=avx2 map_open_ms=0.08899 L1_misses=0 L3_misses_or_error_ge_0.5px=0",
+          "loss": {
+            "map": 1536.0,
+            "layers": 1.0,
+            "dt": 0.125,
+            "radius": 14.0,
+            "warmup": 10.0,
+            "map_open_ms": 0.08899,
+            "1_misses": 0.0,
+            "5px": 0.0
+          },
+          "local_processing_ms": {
+            "n": 500.0,
+            "mean": 0.17732,
+            "p50": 0.1154,
+            "p95": 0.30392,
+            "p99": 1.2603,
+            "max": 6.36609
+          },
+          "global_processing_ms": {
+            "n": 20.0,
+            "mean": 4.50878,
+            "p50": 4.33139,
+            "p95": 5.51685,
+            "p99": 5.71762,
+            "max": 5.71762
+          },
+          "local_position_error_px": {
+            "n": 500.0,
+            "mean": 0.08645,
+            "p50": 0.08694,
+            "p95": 0.13616,
+            "p99": 0.14812,
+            "max": 0.17547
+          }
+        },
+        "stdout": "synthetic map=1536x1024 layers=1 ROI=240x240 BGRA8 dt=0.125 radius=14 warmup=10 SIMD=avx2 map_open_ms=0.08899 L1_misses=0 L3_misses_or_error_ge_0.5px=0\nlocal_processing_ms n=500 mean=0.17732 p50=0.11540 p95=0.30392 p99=1.26030 max=6.36609\nglobal_processing_ms n=20 mean=4.50878 p50=4.33139 p95=5.51685 p99=5.71762 max=5.71762\nlocal_position_error_px n=500 mean=0.08645 p50=0.08694 p95=0.13616 p99=0.14812 max=0.17547\n"
+      },
+      {
+        "cpu": 7,
+        "returncode": 0,
+        "metrics": {
+          "header": "synthetic map=1536x1024 layers=1 ROI=240x240 BGRA8 dt=0.125 radius=14 warmup=10 SIMD=avx2 map_open_ms=0.34648 L1_misses=0 L3_misses_or_error_ge_0.5px=0",
+          "loss": {
+            "map": 1536.0,
+            "layers": 1.0,
+            "dt": 0.125,
+            "radius": 14.0,
+            "warmup": 10.0,
+            "map_open_ms": 0.34648,
+            "1_misses": 0.0,
+            "5px": 0.0
+          },
+          "local_processing_ms": {
+            "n": 500.0,
+            "mean": 0.16225,
+            "p50": 0.11563,
+            "p95": 0.34603,
+            "p99": 0.58557,
+            "max": 6.47193
+          },
+          "global_processing_ms": {
+            "n": 20.0,
+            "mean": 6.39298,
+            "p50": 5.86204,
+            "p95": 9.89695,
+            "p99": 12.93304,
+            "max": 12.93304
+          },
+          "local_position_error_px": {
+            "n": 500.0,
+            "mean": 0.08645,
+            "p50": 0.08694,
+            "p95": 0.13616,
+            "p99": 0.14812,
+            "max": 0.17547
+          }
+        },
+        "stdout": "synthetic map=1536x1024 layers=1 ROI=240x240 BGRA8 dt=0.125 radius=14 warmup=10 SIMD=avx2 map_open_ms=0.34648 L1_misses=0 L3_misses_or_error_ge_0.5px=0\nlocal_processing_ms n=500 mean=0.16225 p50=0.11563 p95=0.34603 p99=0.58557 max=6.47193\nglobal_processing_ms n=20 mean=6.39298 p50=5.86204 p95=9.89695 p99=12.93304 max=12.93304\nlocal_position_error_px n=500 mean=0.08645 p50=0.08694 p95=0.13616 p99=0.14812 max=0.17547\n"
+      },
+      {
+        "cpu": 8,
+        "returncode": 0,
+        "metrics": {
+          "header": "synthetic map=1536x1024 layers=1 ROI=240x240 BGRA8 dt=0.125 radius=14 warmup=10 SIMD=avx2 map_open_ms=0.08175 L1_misses=0 L3_misses_or_error_ge_0.5px=0",
+          "loss": {
+            "map": 1536.0,
+            "layers": 1.0,
+            "dt": 0.125,
+            "radius": 14.0,
+            "warmup": 10.0,
+            "map_open_ms": 0.08175,
+            "1_misses": 0.0,
+            "5px": 0.0
+          },
+          "local_processing_ms": {
+            "n": 500.0,
+            "mean": 0.15862,
+            "p50": 0.11564,
+            "p95": 0.35994,
+            "p99": 0.71334,
+            "max": 2.3174
+          },
+          "global_processing_ms": {
+            "n": 20.0,
+            "mean": 4.7834,
+            "p50": 4.4059,
+            "p95": 6.33514,
+            "p99": 7.58842,
+            "max": 7.58842
+          },
+          "local_position_error_px": {
+            "n": 500.0,
+            "mean": 0.08645,
+            "p50": 0.08694,
+            "p95": 0.13616,
+            "p99": 0.14812,
+            "max": 0.17547
+          }
+        },
+        "stdout": "synthetic map=1536x1024 layers=1 ROI=240x240 BGRA8 dt=0.125 radius=14 warmup=10 SIMD=avx2 map_open_ms=0.08175 L1_misses=0 L3_misses_or_error_ge_0.5px=0\nlocal_processing_ms n=500 mean=0.15862 p50=0.11564 p95=0.35994 p99=0.71334 max=2.31740\nglobal_processing_ms n=20 mean=4.78340 p50=4.40590 p95=6.33514 p99=7.58842 max=7.58842\nlocal_position_error_px n=500 mean=0.08645 p50=0.08694 p95=0.13616 p99=0.14812 max=0.17547\n"
+      },
+      {
+        "cpu": 6,
+        "returncode": 0,
+        "metrics": {
+          "header": "synthetic map=1536x1024 layers=1 ROI=240x240 BGRA8 dt=0.125 radius=14 warmup=10 SIMD=avx2 map_open_ms=0.10864 L1_misses=0 L3_misses_or_error_ge_0.5px=0",
+          "loss": {
+            "map": 1536.0,
+            "layers": 1.0,
+            "dt": 0.125,
+            "radius": 14.0,
+            "warmup": 10.0,
+            "map_open_ms": 0.10864,
+            "1_misses": 0.0,
+            "5px": 0.0
+          },
+          "local_processing_ms": {
+            "n": 500.0,
+            "mean": 0.21807,
+            "p50": 0.17491,
+            "p95": 0.40538,
+            "p99": 0.66991,
+            "max": 1.23379
+          },
+          "global_processing_ms": {
+            "n": 20.0,
+            "mean": 6.50119,
+            "p50": 6.44435,
+            "p95": 7.30277,
+            "p99": 7.46575,
+            "max": 7.46575
+          },
+          "local_position_error_px": {
+            "n": 500.0,
+            "mean": 0.08645,
+            "p50": 0.08694,
+            "p95": 0.13616,
+            "p99": 0.14812,
+            "max": 0.17547
+          }
+        },
+        "stdout": "synthetic map=1536x1024 layers=1 ROI=240x240 BGRA8 dt=0.125 radius=14 warmup=10 SIMD=avx2 map_open_ms=0.10864 L1_misses=0 L3_misses_or_error_ge_0.5px=0\nlocal_processing_ms n=500 mean=0.21807 p50=0.17491 p95=0.40538 p99=0.66991 max=1.23379\nglobal_processing_ms n=20 mean=6.50119 p50=6.44435 p95=7.30277 p99=7.46575 max=7.46575\nlocal_position_error_px n=500 mean=0.08645 p50=0.08694 p95=0.13616 p99=0.14812 max=0.17547\n"
+      },
+      {
+        "cpu": 7,
+        "returncode": 0,
+        "metrics": {
+          "header": "synthetic map=1536x1024 layers=1 ROI=240x240 BGRA8 dt=0.125 radius=14 warmup=10 SIMD=avx2 map_open_ms=0.17511 L1_misses=0 L3_misses_or_error_ge_0.5px=0",
+          "loss": {
+            "map": 1536.0,
+            "layers": 1.0,
+            "dt": 0.125,
+            "radius": 14.0,
+            "warmup": 10.0,
+            "map_open_ms": 0.17511,
+            "1_misses": 0.0,
+            "5px": 0.0
+          },
+          "local_processing_ms": {
+            "n": 500.0,
+            "mean": 0.23015,
+            "p50": 0.18048,
+            "p95": 0.44977,
+            "p99": 0.71511,
+            "max": 2.46968
+          },
+          "global_processing_ms": {
+            "n": 20.0,
+            "mean": 7.42593,
+            "p50": 7.12643,
+            "p95": 8.78544,
+            "p99": 9.17456,
+            "max": 9.17456
+          },
+          "local_position_error_px": {
+            "n": 500.0,
+            "mean": 0.08645,
+            "p50": 0.08694,
+            "p95": 0.13616,
+            "p99": 0.14812,
+            "max": 0.17547
+          }
+        },
+        "stdout": "synthetic map=1536x1024 layers=1 ROI=240x240 BGRA8 dt=0.125 radius=14 warmup=10 SIMD=avx2 map_open_ms=0.17511 L1_misses=0 L3_misses_or_error_ge_0.5px=0\nlocal_processing_ms n=500 mean=0.23015 p50=0.18048 p95=0.44977 p99=0.71511 max=2.46968\nglobal_processing_ms n=20 mean=7.42593 p50=7.12643 p95=8.78544 p99=9.17456 max=9.17456\nlocal_position_error_px n=500 mean=0.08645 p50=0.08694 p95=0.13616 p99=0.14812 max=0.17547\n"
+      },
+      {
+        "cpu": 8,
+        "returncode": 0,
+        "metrics": {
+          "header": "synthetic map=1536x1024 layers=1 ROI=240x240 BGRA8 dt=0.125 radius=14 warmup=10 SIMD=avx2 map_open_ms=0.13058 L1_misses=0 L3_misses_or_error_ge_0.5px=0",
+          "loss": {
+            "map": 1536.0,
+            "layers": 1.0,
+            "dt": 0.125,
+            "radius": 14.0,
+            "warmup": 10.0,
+            "map_open_ms": 0.13058,
+            "1_misses": 0.0,
+            "5px": 0.0
+          },
+          "local_processing_ms": {
+            "n": 500.0,
+            "mean": 0.16203,
+            "p50": 0.11598,
+            "p95": 0.31505,
+            "p99": 0.67043,
+            "max": 3.4336
+          },
+          "global_processing_ms": {
+            "n": 20.0,
+            "mean": 4.47501,
+            "p50": 4.33546,
+            "p95": 5.33521,
+            "p99": 5.3782,
+            "max": 5.3782
+          },
+          "local_position_error_px": {
+            "n": 500.0,
+            "mean": 0.08645,
+            "p50": 0.08694,
+            "p95": 0.13616,
+            "p99": 0.14812,
+            "max": 0.17547
+          }
+        },
+        "stdout": "synthetic map=1536x1024 layers=1 ROI=240x240 BGRA8 dt=0.125 radius=14 warmup=10 SIMD=avx2 map_open_ms=0.13058 L1_misses=0 L3_misses_or_error_ge_0.5px=0\nlocal_processing_ms n=500 mean=0.16203 p50=0.11598 p95=0.31505 p99=0.67043 max=3.43360\nglobal_processing_ms n=20 mean=4.47501 p50=4.33546 p95=5.33521 p99=5.37820 max=5.37820\nlocal_position_error_px n=500 mean=0.08645 p50=0.08694 p95=0.13616 p99=0.14812 max=0.17547\n"
+      }
+    ]
+  }
+}

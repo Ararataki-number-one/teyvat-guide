@@ -1,0 +1,38 @@
+      Start 17: runtime-r6-v3
+      Start 15: core-r6-mask-parity
+ 1/17 Test #15: core-r6-mask-parity ..............   Passed    1.47 sec
+      Start 14: real_genshin7_calibration_full
+ 2/17 Test #14: real_genshin7_calibration_full ...   Passed    1.40 sec
+      Start  2: core-r1
+ 3/17 Test #17: runtime-r6-v3 ....................   Passed    3.07 sec
+      Start  3: winter-r2
+ 4/17 Test  #2: core-r1 ..........................   Passed    0.55 sec
+      Start 13: real_genshin7_calibration
+ 5/17 Test  #3: winter-r2 ........................   Passed    0.41 sec
+      Start  1: core
+ 6/17 Test  #1: core .............................   Passed    0.24 sec
+      Start 16: runtime-r6
+ 7/17 Test #16: runtime-r6 .......................   Passed    0.09 sec
+      Start  5: runtime
+ 8/17 Test  #5: runtime ..........................   Passed    0.02 sec
+      Start 10: runtime-r4
+ 9/17 Test #10: runtime-r4 .......................   Passed    0.10 sec
+      Start 12: runtime-r5
+10/17 Test #13: real_genshin7_calibration ........   Passed    0.54 sec
+      Start  9: runtime-r3
+11/17 Test #12: runtime-r5 .......................   Passed    0.06 sec
+      Start 11: route-index
+12/17 Test #11: route-index ......................   Passed    0.06 sec
+      Start  7: series-r2
+13/17 Test  #9: runtime-r3 .......................   Passed    0.10 sec
+      Start  6: runtime-r1
+14/17 Test  #7: series-r2 ........................   Passed    0.02 sec
+      Start  4: storage
+15/17 Test  #4: storage ..........................   Passed    0.01 sec
+      Start  8: runtime-r2
+16/17 Test  #6: runtime-r1 .......................   Passed    0.01 sec
+17/17 Test  #8: runtime-r2 .......................   Passed    0.01 sec
+
+100% tests passed, 0 tests failed out of 17
+
+Total Test time (real) =   4.09 sec

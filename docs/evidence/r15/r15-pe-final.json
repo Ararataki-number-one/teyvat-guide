@@ -1,0 +1,144 @@
+{
+  "passed": true,
+  "scope": "Static Windows PE imports/exports; not Windows runtime execution",
+  "native_pe": [
+    {
+      "name": "TeyvatGuide.exe",
+      "compiled_as": "TeyvatGuide.exe",
+      "kind": "GUI",
+      "expected_kind": "GUI",
+      "x64_pe32_plus": true,
+      "direct_imports": [
+        "ADVAPI32.dll",
+        "api-ms-win-core-winrt-l1-1-0.dll",
+        "api-ms-win-core-winrt-string-l1-1-0.dll",
+        "comdlg32.dll",
+        "d2d1.dll",
+        "d3d11.dll",
+        "dcomp.dll",
+        "dwmapi.dll",
+        "DWrite.dll",
+        "dxgi.dll",
+        "GDI32.dll",
+        "KERNEL32.dll",
+        "msvcrt.dll",
+        "ole32.dll",
+        "SHELL32.dll",
+        "USER32.dll",
+        "WINMM.dll"
+      ],
+      "unexpected_imports": [],
+      "abi_exports": null,
+      "size_bytes": 3150962,
+      "sha256": "d6a7d39a9faad4da4cb9dd15ad3a3336143d08c4fbaee864b5b413556125c297",
+      "passed": true,
+      "disallowed_imports": [],
+      "sound_winmm_PlaySoundW": true
+    },
+    {
+      "name": "gtrack_core.dll",
+      "compiled_as": "gtrack_core.dll",
+      "kind": "DLL",
+      "expected_kind": "DLL",
+      "x64_pe32_plus": true,
+      "direct_imports": [
+        "KERNEL32.dll",
+        "msvcrt.dll"
+      ],
+      "unexpected_imports": [],
+      "abi_exports": true,
+      "size_bytes": 1025536,
+      "sha256": "67847b89a5233e0a290977a825cfc112f310ac023595304cd0c45883f6ffbe6c",
+      "passed": true,
+      "disallowed_imports": [],
+      "required_exports": [
+        "gt_abi_version",
+        "gt_bigmap_reset",
+        "gt_bigmap_track",
+        "gt_cancel",
+        "gt_close",
+        "gt_configure",
+        "gt_info",
+        "gt_last_error",
+        "gt_open",
+        "gt_predict",
+        "gt_reset",
+        "gt_seed",
+        "gt_seed_pose",
+        "gt_set_scale_search",
+        "gt_track",
+        "gt_view_yaw"
+      ],
+      "missing_exports": []
+    },
+    {
+      "name": "gmap_build.exe",
+      "compiled_as": "gmap-build.exe",
+      "kind": "CUI",
+      "expected_kind": "CUI",
+      "x64_pe32_plus": true,
+      "direct_imports": [
+        "KERNEL32.dll",
+        "msvcrt.dll"
+      ],
+      "unexpected_imports": [],
+      "abi_exports": null,
+      "size_bytes": 1244938,
+      "sha256": "89caa79a7018f3a290f9ba0a42f50908d141761b279b803c9f5f1bbb55e60730",
+      "passed": true,
+      "disallowed_imports": []
+    },
+    {
+      "name": "groute_check.exe",
+      "compiled_as": "groute-check.exe",
+      "kind": "CUI",
+      "expected_kind": "CUI",
+      "x64_pe32_plus": true,
+      "direct_imports": [
+        "KERNEL32.dll",
+        "msvcrt.dll"
+      ],
+      "unexpected_imports": [],
+      "abi_exports": null,
+      "size_bytes": 1442428,
+      "sha256": "c19b401a5d9abddfdb218eff401d557a70a9e9a05176be521c168b7de4965f33",
+      "passed": true,
+      "disallowed_imports": []
+    },
+    {
+      "name": "series_check.exe",
+      "compiled_as": "tg-series-check.exe",
+      "kind": "CUI",
+      "expected_kind": "CUI",
+      "x64_pe32_plus": true,
+      "direct_imports": [
+        "KERNEL32.dll",
+        "msvcrt.dll"
+      ],
+      "unexpected_imports": [],
+      "abi_exports": null,
+      "size_bytes": 1571452,
+      "sha256": "59c3f2b3564ec493e0edadcdfab7e5b2f2d1d71734194b800304b724f4cf8c0e",
+      "passed": true,
+      "disallowed_imports": []
+    },
+    {
+      "name": "打开荒泷派宝箱助手.exe",
+      "compiled_as": "打开荒泷派宝箱助手.exe",
+      "kind": "GUI",
+      "expected_kind": "GUI",
+      "x64_pe32_plus": true,
+      "direct_imports": [
+        "KERNEL32.dll",
+        "msvcrt.dll",
+        "USER32.dll"
+      ],
+      "unexpected_imports": [],
+      "abi_exports": null,
+      "size_bytes": 229376,
+      "sha256": "559b955ea67312c97d6743aa2deafe40238d74070cab5c467a95c0c36cdbcc42",
+      "passed": true,
+      "disallowed_imports": []
+    }
+  ]
+}

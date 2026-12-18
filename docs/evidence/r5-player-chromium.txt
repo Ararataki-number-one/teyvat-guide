@@ -1,0 +1,4 @@
+Loaded 候选已标 0 / 448 个 
+Desktop and narrow layout passed
+Real list and isolated completion passed; visible WebPs 6
+{"passed": true, "verified_columns": [320, 360, 390, 410, 411, 420, 440, 500, 550, 551, 630, 680, 700, 710, 711, 780, 920, 921, 1024, 1025, 1080, 1150, 1180, 1181, 1280, 1366], "real_data_archives": 28, "candidate_points": 448, "field_verified_routes": 0, "initial_visible_thumbnails": 6, "inventory_items": 26, "marked_for_QA_only": "P03 all + P02 first in temporary native DB; 17/448", "windows_overlay_executed": false, "child": "Linux pipe simulation, actual C++ storage", "stop_signal_requests": 1, "handles_closed": 1, "page_errors": 0, "external_requests": 0}

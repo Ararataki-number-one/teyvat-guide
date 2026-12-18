@@ -1,0 +1,1 @@
+{"passed": true, "scope": "synthetic FFmpeg + native tracker + archive checker", "single_matches": 2, "event_webps_at_event_time": 2, "series_matches": 6, "unused_pins": 3, "preserved_webps": 6, "timestamps": [[3.25, 1.25], [9.25, 7.25], [3.25, 1.25], [9.25, 7.25], [3.25, 1.25], [9.25, 7.25]], "seconds": 8.891}

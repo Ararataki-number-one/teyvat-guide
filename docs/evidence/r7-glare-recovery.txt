@@ -1,0 +1,6 @@
+synthetic base=180 status=2 error=0.271703 score=0.8
+synthetic base=180 status=1 error=0.25666 score=0.755032
+synthetic base=180 status=1 error=0.25666 score=0.755032
+synthetic base=208 status=2 error=0.279943 score=0.76201
+synthetic base=208 status=1 error=0.289522 score=0.741323
+synthetic base=208 status=1 error=0.289522 score=0.741323

@@ -1,0 +1,152 @@
+{
+  "R5": {
+    "core": {
+      "TP": 72,
+      "FP": 0,
+      "TN": 216,
+      "FN": 0,
+      "extra_marks": 0,
+      "recall": 1.0,
+      "false_positive_rate": 0.0,
+      "zero_event_iid_upper95": 0.01377339759046814,
+      "by_kind": {
+        "chest": {
+          "TP": 24,
+          "FP": 0,
+          "TN": 72,
+          "FN": 0
+        },
+        "investigate": {
+          "TP": 24,
+          "FP": 0,
+          "TN": 72,
+          "FN": 0
+        },
+        "oculus": {
+          "TP": 24,
+          "FP": 0,
+          "TN": 72,
+          "FN": 0
+        }
+      }
+    },
+    "additional": {
+      "TP": 120,
+      "FP": 0,
+      "TN": 360,
+      "FN": 0,
+      "extra_marks": 0,
+      "recall": 1.0,
+      "false_positive_rate": 0.0,
+      "zero_event_iid_upper95": 0.008286950875235677,
+      "by_kind": {
+        "wingdrop": {
+          "TP": 24,
+          "FP": 0,
+          "TN": 72,
+          "FN": 0
+        },
+        "button": {
+          "TP": 24,
+          "FP": 0,
+          "TN": 72,
+          "FN": 0
+        },
+        "blueprint": {
+          "TP": 24,
+          "FP": 0,
+          "TN": 72,
+          "FN": 0
+        },
+        "mora": {
+          "TP": 24,
+          "FP": 0,
+          "TN": 72,
+          "FN": 0
+        },
+        "spincrystal": {
+          "TP": 24,
+          "FP": 0,
+          "TN": 72,
+          "FN": 0
+        }
+      }
+    }
+  },
+  "R6": {
+    "core": {
+      "TP": 72,
+      "FP": 0,
+      "TN": 216,
+      "FN": 0,
+      "extra_marks": 0,
+      "recall": 1.0,
+      "false_positive_rate": 0.0,
+      "zero_event_iid_upper95": 0.01377339759046814,
+      "by_kind": {
+        "chest": {
+          "TP": 24,
+          "FP": 0,
+          "TN": 72,
+          "FN": 0
+        },
+        "investigate": {
+          "TP": 24,
+          "FP": 0,
+          "TN": 72,
+          "FN": 0
+        },
+        "oculus": {
+          "TP": 24,
+          "FP": 0,
+          "TN": 72,
+          "FN": 0
+        }
+      }
+    },
+    "additional": {
+      "TP": 120,
+      "FP": 0,
+      "TN": 360,
+      "FN": 0,
+      "extra_marks": 0,
+      "recall": 1.0,
+      "false_positive_rate": 0.0,
+      "zero_event_iid_upper95": 0.008286950875235677,
+      "by_kind": {
+        "wingdrop": {
+          "TP": 24,
+          "FP": 0,
+          "TN": 72,
+          "FN": 0
+        },
+        "button": {
+          "TP": 24,
+          "FP": 0,
+          "TN": 72,
+          "FN": 0
+        },
+        "blueprint": {
+          "TP": 24,
+          "FP": 0,
+          "TN": 72,
+          "FN": 0
+        },
+        "mora": {
+          "TP": 24,
+          "FP": 0,
+          "TN": 72,
+          "FN": 0
+        },
+        "spincrystal": {
+          "TP": 24,
+          "FP": 0,
+          "TN": 72,
+          "FN": 0
+        }
+      }
+    }
+  },
+  "identical_mark_frames": true,
+  "scope": "Frozen R2 synthetic winter suite"
+}

@@ -1,0 +1,1 @@
+Tested: 28 simulated routes/31 titles accepted, missing main metadata/file and demo identity rejected. No game asset tested.

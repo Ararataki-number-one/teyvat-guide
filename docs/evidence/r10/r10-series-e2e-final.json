@@ -1,0 +1,79 @@
+{
+  "scope": "three synthetic parts; no real footage",
+  "manifest_part_count": 3,
+  "parts": [
+    {
+      "part": 1,
+      "route": "P01.groute",
+      "input_codec": "ffv1",
+      "point_labels": [
+        [
+          "chest",
+          22
+        ],
+        [
+          "oculus",
+          23
+        ]
+      ],
+      "waypoints": 10,
+      "thumbnails": 2,
+      "max_position_error_px": 0.02408318915758629,
+      "missing": {},
+      "unexpected": {},
+      "cpp_check": "GROUTE OK map=series-demo.gmap waypoints=10 points=2 thumbnails=2 teleports=0 map_validated=yes"
+    },
+    {
+      "part": 2,
+      "route": "P02.groute",
+      "input_codec": "libx264",
+      "point_labels": [
+        [
+          "chest",
+          42
+        ],
+        [
+          "wingdrop",
+          43
+        ]
+      ],
+      "waypoints": 10,
+      "thumbnails": 2,
+      "max_position_error_px": 0.015297058540762212,
+      "missing": {},
+      "unexpected": {},
+      "cpp_check": "GROUTE OK map=series-demo.gmap waypoints=10 points=2 thumbnails=2 teleports=0 map_validated=yes"
+    },
+    {
+      "part": 3,
+      "route": "P03.groute",
+      "input_codec": "ffv1",
+      "point_labels": [
+        [
+          "chest",
+          62
+        ],
+        [
+          "blueprint",
+          63
+        ]
+      ],
+      "waypoints": 10,
+      "thumbnails": 2,
+      "max_position_error_px": 0.022627416997956982,
+      "missing": {
+        "blueprint": [
+          64
+        ]
+      },
+      "unexpected": {
+        "blueprint": [
+          63
+        ]
+      },
+      "cpp_check": "GROUTE OK map=series-demo.gmap waypoints=10 points=2 thumbnails=2 teleports=0 map_validated=yes"
+    }
+  ],
+  "cpp_series_check": "P1 role=main points=2 waypoints=10\nP2 role=main points=2 waypoints=10\nP3 role=main points=2 waypoints=10\nSERIES OK bvid=BV1xx0000000 parts=3 compiled=3 metadata_only=0 points=6 waypoints=30 thumbnails=6 map_validated=yes",
+  "map_sha256": "af640220000cfe6312d4681758da377024df36c03ab6ad03614fb15199054ac3"
+}

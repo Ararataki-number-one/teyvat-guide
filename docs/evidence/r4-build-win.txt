@@ -1,0 +1,20 @@
+[  8%] Built target gt_detector
+[ 28%] Built target gt_engine
+[ 34%] Built target gtrack_core
+[ 40%] Built target gt_static
+[ 45%] Built target gt_writer
+[ 51%] Built target gmap-build
+[ 54%] Building CXX object CMakeFiles/gt_runtime_storage.dir/runtime/storage/catalog.cpp.obj
+[ 57%] Building CXX object CMakeFiles/gt_runtime_storage.dir/runtime/storage/progress.cpp.obj
+[ 60%] Linking CXX static library libgt_runtime_storage.a
+[ 71%] Built target gt_runtime_storage
+[ 74%] Linking CXX executable bin/groute-check.exe
+[ 77%] Linking CXX executable bin/tg-series-check.exe
+[ 80%] Building CXX object CMakeFiles/TeyvatGuide.dir/runtime/app/main_win.cpp.obj
+[ 82%] Building CXX object CMakeFiles/TeyvatGuide.dir/runtime/app/pipeline_win.cpp.obj
+[ 85%] Built target groute-check
+[ 88%] Building CXX object CMakeFiles/TeyvatGuide.dir/runtime/app/demo_win.cpp.obj
+[ 91%] Built target tg-series-check
+[ 94%] Building CXX object CMakeFiles/TeyvatGuide.dir/runtime/overlay/overlay_win.cpp.obj
+[ 97%] Linking CXX executable bin/TeyvatGuide.exe
+[100%] Built target TeyvatGuide

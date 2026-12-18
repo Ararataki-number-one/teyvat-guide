@@ -1,0 +1,18 @@
+{
+  "source_sha256": "00986fa1e19f2c7acd4bf5bad3193640239b564ae65ac4a2b753ccd7a9a467db",
+  "original_map_icons_unchanged": 9,
+  "frozen_files": 156,
+  "unchanged_files_total": 620,
+  "changed": [
+    "CMakeLists.txt",
+    "runtime/app/display_args.hpp",
+    "runtime/app/main_win.cpp",
+    "runtime/overlay/hud_interaction.hpp",
+    "runtime/overlay/map_pin_art.hpp",
+    "runtime/overlay/overlay.hpp",
+    "runtime/overlay/overlay_win.cpp",
+    "runtime/storage/config.cpp",
+    "runtime/storage/config.hpp"
+  ],
+  "legacy_map_toolbar_and_pin_gesture_byte_identical": true
+}

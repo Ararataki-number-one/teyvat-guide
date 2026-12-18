@@ -1,0 +1,7106 @@
+{
+  "format_version": 1,
+  "bvid": "BV1BMgj6MEz4",
+  "title": "【原神一条龙全收集】至冬7.0(成就数345/冰神瞳140/摩拉120/影生翼滴58)古兽冰原+焰羽谷+永凝冻土+霜殛寒峰+白桦雪藏地/玉帛/原神7.0一条龙",
+  "parts": [
+    {
+      "part": 1,
+      "title": "同步开图主线&家具食谱汇总 神瞳1 摩拉1",
+      "role": "summary",
+      "route": null,
+      "status": "metadata_only",
+      "expected": {
+        "ranges": {
+          "oculus": [
+            1,
+            1
+          ],
+          "mora": [
+            1,
+            1
+          ]
+        },
+        "counts": {
+          "oculus": 1,
+          "mora": 1
+        },
+        "ids": {
+          "oculus": [
+            1
+          ],
+          "mora": [
+            1
+          ]
+        },
+        "quests": [],
+        "realms": [],
+        "label": "同步开图主线&家具食谱汇总"
+      },
+      "cid": 42187883753,
+      "duration": 43
+    },
+    {
+      "part": 2,
+      "title": "巡猎者木屋 共19个(1-19)成就数18 神瞳2-8 纹路精巧的纽扣1-8 枪械蓝图1【雪原上的猎手】【影域的遗留】",
+      "role": "main",
+      "route": "P02.groute",
+      "status": "learned",
+      "expected": {
+        "ranges": {
+          "chest": [
+            1,
+            19
+          ],
+          "oculus": [
+            2,
+            8
+          ],
+          "button": [
+            1,
+            8
+          ],
+          "blueprint": [
+            1,
+            1
+          ]
+        },
+        "counts": {
+          "chest": 19,
+          "oculus": 7,
+          "button": 8,
+          "blueprint": 1
+        },
+        "ids": {
+          "chest": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ],
+          "oculus": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "button": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "blueprint": [
+            1
+          ]
+        },
+        "quests": [
+          "雪原上的猎手",
+          "影域的遗留"
+        ],
+        "realms": [],
+        "label": "巡猎者木屋",
+        "achievement_count": 18
+      },
+      "cid": 40865169765,
+      "duration": 1194,
+      "media": "local",
+      "samples": {
+        "frames": 1194,
+        "tracked": 831,
+        "waypoints": 177,
+        "points": 26
+      },
+      "actual": {
+        "counts": {
+          "chest": 14,
+          "oculus": 6,
+          "mora": 6
+        },
+        "ids": {
+          "chest": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            15
+          ],
+          "oculus": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        "confirmed_ids": {},
+        "reviewed_points": 0
+      },
+      "reconciliation": {
+        "missing": {
+          "chest": [
+            14,
+            16,
+            17,
+            18,
+            19
+          ],
+          "oculus": [
+            8
+          ],
+          "button": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "blueprint": [
+            1
+          ]
+        },
+        "unexpected": {},
+        "duplicates": {},
+        "unverified": {
+          "chest": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ],
+          "oculus": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "button": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "blueprint": [
+            1
+          ]
+        },
+        "unresolved": [
+          {
+            "id": "p02_001",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p02_002",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p02_003",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p02_004",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p02_005",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p02_006",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p02_007",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p02_008",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p02_009",
+            "kind": "mora",
+            "reason": "no_number"
+          },
+          {
+            "id": "p02_010",
+            "kind": "mora",
+            "reason": "no_number"
+          },
+          {
+            "id": "p02_011",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p02_012",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p02_013",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p02_014",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p02_015",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p02_016",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p02_017",
+            "kind": "mora",
+            "reason": "no_number"
+          },
+          {
+            "id": "p02_018",
+            "kind": "mora",
+            "reason": "no_number"
+          },
+          {
+            "id": "p02_019",
+            "kind": "mora",
+            "reason": "no_number"
+          },
+          {
+            "id": "p02_020",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p02_021",
+            "kind": "mora",
+            "reason": "no_number"
+          },
+          {
+            "id": "p02_022",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p02_023",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p02_024",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p02_025",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p02_026",
+            "kind": "chest",
+            "reason": "candidate_only"
+          }
+        ],
+        "count_delta": {
+          "chest": -5,
+          "oculus": -1,
+          "button": -8,
+          "blueprint": -1
+        },
+        "unscoped_counts": {
+          "mora": 6
+        }
+      }
+    },
+    {
+      "part": 3,
+      "title": "凝露镇(1) 共7个(20-26)成就数25 神瞳9-15 影生翼滴1-7 枪械蓝图2 影域1【时常于水波之下】",
+      "role": "main",
+      "route": "P03.groute",
+      "status": "learned",
+      "expected": {
+        "ranges": {
+          "chest": [
+            20,
+            26
+          ],
+          "oculus": [
+            9,
+            15
+          ],
+          "wingdrop": [
+            1,
+            7
+          ],
+          "blueprint": [
+            2,
+            2
+          ]
+        },
+        "counts": {
+          "chest": 7,
+          "oculus": 7,
+          "wingdrop": 7,
+          "blueprint": 1
+        },
+        "ids": {
+          "chest": [
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26
+          ],
+          "oculus": [
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "wingdrop": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "blueprint": [
+            2
+          ]
+        },
+        "quests": [
+          "时常于水波之下"
+        ],
+        "realms": [
+          1
+        ],
+        "label": "凝露镇(1)",
+        "achievement_count": 25
+      },
+      "cid": 40853573523,
+      "duration": 838,
+      "media": "local",
+      "samples": {
+        "frames": 837,
+        "tracked": 595,
+        "waypoints": 97,
+        "points": 16
+      },
+      "actual": {
+        "counts": {
+          "chest": 7,
+          "oculus": 3,
+          "mora": 2,
+          "wingdrop": 4
+        },
+        "ids": {
+          "chest": [
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26
+          ],
+          "oculus": [
+            9,
+            10,
+            11
+          ],
+          "wingdrop": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "confirmed_ids": {},
+        "reviewed_points": 0
+      },
+      "reconciliation": {
+        "missing": {
+          "oculus": [
+            12,
+            13,
+            14,
+            15
+          ],
+          "wingdrop": [
+            5,
+            6,
+            7
+          ],
+          "blueprint": [
+            2
+          ]
+        },
+        "unexpected": {},
+        "duplicates": {},
+        "unverified": {
+          "chest": [
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26
+          ],
+          "oculus": [
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "wingdrop": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "blueprint": [
+            2
+          ]
+        },
+        "unresolved": [
+          {
+            "id": "p03_001",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p03_002",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p03_003",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p03_004",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p03_005",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p03_006",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p03_007",
+            "kind": "mora",
+            "reason": "no_number"
+          },
+          {
+            "id": "p03_008",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p03_009",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p03_010",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p03_011",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p03_012",
+            "kind": "mora",
+            "reason": "no_number"
+          },
+          {
+            "id": "p03_013",
+            "kind": "wingdrop",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p03_014",
+            "kind": "wingdrop",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p03_015",
+            "kind": "wingdrop",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p03_016",
+            "kind": "wingdrop",
+            "reason": "candidate_only"
+          }
+        ],
+        "count_delta": {
+          "chest": 0,
+          "oculus": -4,
+          "wingdrop": -3,
+          "blueprint": -1
+        },
+        "unscoped_counts": {
+          "mora": 2
+        }
+      }
+    },
+    {
+      "part": 4,
+      "title": "凝露镇(2) 共20个(27-46)成就数45 神瞳16-19 纹路精巧的纽扣9-27",
+      "role": "main",
+      "route": "P04.groute",
+      "status": "learned",
+      "expected": {
+        "ranges": {
+          "chest": [
+            27,
+            46
+          ],
+          "oculus": [
+            16,
+            19
+          ],
+          "button": [
+            9,
+            27
+          ]
+        },
+        "counts": {
+          "chest": 20,
+          "oculus": 4,
+          "button": 19
+        },
+        "ids": {
+          "chest": [
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46
+          ],
+          "oculus": [
+            16,
+            17,
+            18,
+            19
+          ],
+          "button": [
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27
+          ]
+        },
+        "quests": [],
+        "realms": [],
+        "label": "凝露镇(2)",
+        "achievement_count": 45
+      },
+      "cid": 40865107333,
+      "duration": 1070,
+      "media": "local",
+      "samples": {
+        "frames": 1070,
+        "tracked": 869,
+        "waypoints": 127,
+        "points": 27
+      },
+      "actual": {
+        "counts": {
+          "chest": 20,
+          "mora": 3,
+          "oculus": 4
+        },
+        "ids": {
+          "chest": [
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46
+          ],
+          "oculus": [
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        "confirmed_ids": {},
+        "reviewed_points": 0
+      },
+      "reconciliation": {
+        "missing": {
+          "button": [
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27
+          ]
+        },
+        "unexpected": {},
+        "duplicates": {},
+        "unverified": {
+          "chest": [
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46
+          ],
+          "oculus": [
+            16,
+            17,
+            18,
+            19
+          ],
+          "button": [
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27
+          ]
+        },
+        "unresolved": [
+          {
+            "id": "p04_001",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p04_002",
+            "kind": "mora",
+            "reason": "no_number"
+          },
+          {
+            "id": "p04_003",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p04_004",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p04_005",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p04_006",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p04_007",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p04_008",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p04_009",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p04_010",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p04_011",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p04_012",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p04_013",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p04_014",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p04_015",
+            "kind": "mora",
+            "reason": "no_number"
+          },
+          {
+            "id": "p04_016",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p04_017",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p04_018",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p04_019",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p04_020",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p04_021",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p04_022",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p04_023",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p04_024",
+            "kind": "mora",
+            "reason": "no_number"
+          },
+          {
+            "id": "p04_025",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p04_026",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p04_027",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          }
+        ],
+        "count_delta": {
+          "chest": 0,
+          "oculus": 0,
+          "button": -19
+        },
+        "unscoped_counts": {
+          "mora": 3
+        }
+      }
+    },
+    {
+      "part": 5,
+      "title": "凝露镇(3) 共20个(47-66)成就数65 神瞳20-23 影生翼滴8-12 纹路精巧的纽扣28-43 枪械蓝图3 影域2",
+      "role": "main",
+      "route": "P05.groute",
+      "status": "learned",
+      "expected": {
+        "ranges": {
+          "chest": [
+            47,
+            66
+          ],
+          "oculus": [
+            20,
+            23
+          ],
+          "wingdrop": [
+            8,
+            12
+          ],
+          "button": [
+            28,
+            43
+          ],
+          "blueprint": [
+            3,
+            3
+          ]
+        },
+        "counts": {
+          "chest": 20,
+          "oculus": 4,
+          "wingdrop": 5,
+          "button": 16,
+          "blueprint": 1
+        },
+        "ids": {
+          "chest": [
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66
+          ],
+          "oculus": [
+            20,
+            21,
+            22,
+            23
+          ],
+          "wingdrop": [
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "button": [
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43
+          ],
+          "blueprint": [
+            3
+          ]
+        },
+        "quests": [],
+        "realms": [
+          2
+        ],
+        "label": "凝露镇(3)",
+        "achievement_count": 65
+      },
+      "cid": 40865696093,
+      "duration": 1103,
+      "media": "local",
+      "samples": {
+        "frames": 1103,
+        "tracked": 923,
+        "waypoints": 85,
+        "points": 35
+      },
+      "actual": {
+        "counts": {
+          "oculus": 4,
+          "chest": 20,
+          "mora": 6,
+          "wingdrop": 4,
+          "spincrystal": 1
+        },
+        "ids": {
+          "oculus": [
+            20,
+            21,
+            22,
+            23
+          ],
+          "chest": [
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66
+          ],
+          "wingdrop": [
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        "confirmed_ids": {},
+        "reviewed_points": 0
+      },
+      "reconciliation": {
+        "missing": {
+          "wingdrop": [
+            12
+          ],
+          "button": [
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43
+          ],
+          "blueprint": [
+            3
+          ]
+        },
+        "unexpected": {},
+        "duplicates": {},
+        "unverified": {
+          "chest": [
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66
+          ],
+          "oculus": [
+            20,
+            21,
+            22,
+            23
+          ],
+          "wingdrop": [
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "button": [
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43
+          ],
+          "blueprint": [
+            3
+          ]
+        },
+        "unresolved": [
+          {
+            "id": "p05_001",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p05_002",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p05_003",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p05_004",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p05_005",
+            "kind": "mora",
+            "reason": "no_number"
+          },
+          {
+            "id": "p05_006",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p05_007",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p05_008",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p05_009",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p05_010",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p05_011",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p05_012",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p05_013",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p05_014",
+            "kind": "mora",
+            "reason": "no_number"
+          },
+          {
+            "id": "p05_015",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p05_016",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p05_017",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p05_018",
+            "kind": "mora",
+            "reason": "no_number"
+          },
+          {
+            "id": "p05_019",
+            "kind": "mora",
+            "reason": "no_number"
+          },
+          {
+            "id": "p05_020",
+            "kind": "mora",
+            "reason": "no_number"
+          },
+          {
+            "id": "p05_021",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p05_022",
+            "kind": "wingdrop",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p05_023",
+            "kind": "wingdrop",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p05_024",
+            "kind": "wingdrop",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p05_025",
+            "kind": "wingdrop",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p05_026",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p05_027",
+            "kind": "mora",
+            "reason": "no_number"
+          },
+          {
+            "id": "p05_028",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p05_029",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p05_030",
+            "kind": "spincrystal",
+            "reason": "no_number"
+          },
+          {
+            "id": "p05_031",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p05_032",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p05_033",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p05_034",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p05_035",
+            "kind": "chest",
+            "reason": "candidate_only"
+          }
+        ],
+        "count_delta": {
+          "chest": 0,
+          "oculus": 0,
+          "wingdrop": -1,
+          "button": -16,
+          "blueprint": -1
+        },
+        "unscoped_counts": {
+          "mora": 6,
+          "spincrystal": 1
+        }
+      }
+    },
+    {
+      "part": 6,
+      "title": "凝露镇(4) 共13个(67-79)成就数78 神瞳24-28 纹路精巧的纽扣44-59",
+      "role": "main",
+      "route": "P06.groute",
+      "status": "learned",
+      "expected": {
+        "ranges": {
+          "chest": [
+            67,
+            79
+          ],
+          "oculus": [
+            24,
+            28
+          ],
+          "button": [
+            44,
+            59
+          ]
+        },
+        "counts": {
+          "chest": 13,
+          "oculus": 5,
+          "button": 16
+        },
+        "ids": {
+          "chest": [
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79
+          ],
+          "oculus": [
+            24,
+            25,
+            26,
+            27,
+            28
+          ],
+          "button": [
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59
+          ]
+        },
+        "quests": [],
+        "realms": [],
+        "label": "凝露镇(4)",
+        "achievement_count": 78
+      },
+      "cid": 40869233541,
+      "duration": 907,
+      "media": "local",
+      "samples": {
+        "frames": 907,
+        "tracked": 755,
+        "waypoints": 90,
+        "points": 23
+      },
+      "actual": {
+        "counts": {
+          "chest": 13,
+          "oculus": 5,
+          "mora": 5
+        },
+        "ids": {
+          "chest": [
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79
+          ],
+          "oculus": [
+            24,
+            25,
+            26,
+            27,
+            28
+          ]
+        },
+        "confirmed_ids": {},
+        "reviewed_points": 0
+      },
+      "reconciliation": {
+        "missing": {
+          "button": [
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59
+          ]
+        },
+        "unexpected": {},
+        "duplicates": {},
+        "unverified": {
+          "chest": [
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79
+          ],
+          "oculus": [
+            24,
+            25,
+            26,
+            27,
+            28
+          ],
+          "button": [
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59
+          ]
+        },
+        "unresolved": [
+          {
+            "id": "p06_001",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p06_002",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p06_003",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p06_004",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p06_005",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p06_006",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p06_007",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p06_008",
+            "kind": "mora",
+            "reason": "no_number"
+          },
+          {
+            "id": "p06_009",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p06_010",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p06_011",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p06_012",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p06_013",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p06_014",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p06_015",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p06_016",
+            "kind": "mora",
+            "reason": "no_number"
+          },
+          {
+            "id": "p06_017",
+            "kind": "mora",
+            "reason": "no_number"
+          },
+          {
+            "id": "p06_018",
+            "kind": "mora",
+            "reason": "no_number"
+          },
+          {
+            "id": "p06_019",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p06_020",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p06_021",
+            "kind": "mora",
+            "reason": "no_number"
+          },
+          {
+            "id": "p06_022",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p06_023",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          }
+        ],
+        "count_delta": {
+          "chest": 0,
+          "oculus": 0,
+          "button": -16
+        },
+        "unscoped_counts": {
+          "mora": 5
+        }
+      }
+    },
+    {
+      "part": 7,
+      "title": "彩冰镇(1) 共9个(80-88)成就数87 神瞳29-31 影生翼滴13-15 枪械蓝图4 影域3【伟大的心锁于纤细之链】",
+      "role": "main",
+      "route": "P07.groute",
+      "status": "learned",
+      "expected": {
+        "ranges": {
+          "chest": [
+            80,
+            88
+          ],
+          "oculus": [
+            29,
+            31
+          ],
+          "wingdrop": [
+            13,
+            15
+          ],
+          "blueprint": [
+            4,
+            4
+          ]
+        },
+        "counts": {
+          "chest": 9,
+          "oculus": 3,
+          "wingdrop": 3,
+          "blueprint": 1
+        },
+        "ids": {
+          "chest": [
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88
+          ],
+          "oculus": [
+            29,
+            30,
+            31
+          ],
+          "wingdrop": [
+            13,
+            14,
+            15
+          ],
+          "blueprint": [
+            4
+          ]
+        },
+        "quests": [
+          "伟大的心锁于纤细之链"
+        ],
+        "realms": [
+          3
+        ],
+        "label": "彩冰镇(1)",
+        "achievement_count": 87
+      },
+      "cid": 40873887991,
+      "duration": 853,
+      "media": "local",
+      "samples": {
+        "frames": 853,
+        "tracked": 729,
+        "waypoints": 73,
+        "points": 25
+      },
+      "actual": {
+        "counts": {
+          "oculus": 3,
+          "chest": 9,
+          "mora": 9,
+          "spincrystal": 1,
+          "wingdrop": 3
+        },
+        "ids": {
+          "oculus": [
+            29,
+            30,
+            31
+          ],
+          "chest": [
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88
+          ],
+          "wingdrop": [
+            13,
+            14,
+            15
+          ]
+        },
+        "confirmed_ids": {},
+        "reviewed_points": 0
+      },
+      "reconciliation": {
+        "missing": {
+          "blueprint": [
+            4
+          ]
+        },
+        "unexpected": {},
+        "duplicates": {},
+        "unverified": {
+          "chest": [
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88
+          ],
+          "oculus": [
+            29,
+            30,
+            31
+          ],
+          "wingdrop": [
+            13,
+            14,
+            15
+          ],
+          "blueprint": [
+            4
+          ]
+        },
+        "unresolved": [
+          {
+            "id": "p07_001",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p07_002",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p07_003",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p07_004",
+            "kind": "mora",
+            "reason": "no_number"
+          },
+          {
+            "id": "p07_005",
+            "kind": "mora",
+            "reason": "no_number"
+          },
+          {
+            "id": "p07_006",
+            "kind": "mora",
+            "reason": "no_number"
+          },
+          {
+            "id": "p07_007",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p07_008",
+            "kind": "mora",
+            "reason": "no_number"
+          },
+          {
+            "id": "p07_009",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p07_010",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p07_011",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p07_012",
+            "kind": "spincrystal",
+            "reason": "no_number"
+          },
+          {
+            "id": "p07_013",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p07_014",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p07_015",
+            "kind": "mora",
+            "reason": "no_number"
+          },
+          {
+            "id": "p07_016",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p07_017",
+            "kind": "mora",
+            "reason": "no_number"
+          },
+          {
+            "id": "p07_018",
+            "kind": "mora",
+            "reason": "no_number"
+          },
+          {
+            "id": "p07_019",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p07_020",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p07_021",
+            "kind": "mora",
+            "reason": "no_number"
+          },
+          {
+            "id": "p07_022",
+            "kind": "mora",
+            "reason": "no_number"
+          },
+          {
+            "id": "p07_023",
+            "kind": "wingdrop",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p07_024",
+            "kind": "wingdrop",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p07_025",
+            "kind": "wingdrop",
+            "reason": "candidate_only"
+          }
+        ],
+        "count_delta": {
+          "chest": 0,
+          "oculus": 0,
+          "wingdrop": 0,
+          "blueprint": -1
+        },
+        "unscoped_counts": {
+          "mora": 9,
+          "spincrystal": 1
+        }
+      }
+    },
+    {
+      "part": 8,
+      "title": "彩冰镇(2) 共9个(89-97)成就数96 神瞳32-38 纹路精巧的纽扣60-64【简单零工】",
+      "role": "main",
+      "route": "P08.groute",
+      "status": "learned",
+      "expected": {
+        "ranges": {
+          "chest": [
+            89,
+            97
+          ],
+          "oculus": [
+            32,
+            38
+          ],
+          "button": [
+            60,
+            64
+          ]
+        },
+        "counts": {
+          "chest": 9,
+          "oculus": 7,
+          "button": 5
+        },
+        "ids": {
+          "chest": [
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97
+          ],
+          "oculus": [
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38
+          ],
+          "button": [
+            60,
+            61,
+            62,
+            63,
+            64
+          ]
+        },
+        "quests": [
+          "简单零工"
+        ],
+        "realms": [],
+        "label": "彩冰镇(2)",
+        "achievement_count": 96
+      },
+      "cid": 40876247395,
+      "duration": 672,
+      "media": "local",
+      "samples": {
+        "frames": 672,
+        "tracked": 201,
+        "waypoints": 30,
+        "points": 18
+      },
+      "actual": {
+        "counts": {
+          "oculus": 5,
+          "chest": 9,
+          "mora": 4
+        },
+        "ids": {
+          "oculus": [
+            32,
+            33,
+            34,
+            35,
+            36
+          ],
+          "chest": [
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97
+          ]
+        },
+        "confirmed_ids": {},
+        "reviewed_points": 0
+      },
+      "reconciliation": {
+        "missing": {
+          "chest": [
+            89
+          ],
+          "oculus": [
+            37,
+            38
+          ],
+          "button": [
+            60,
+            61,
+            62,
+            63,
+            64
+          ]
+        },
+        "unexpected": {},
+        "duplicates": {},
+        "unverified": {
+          "chest": [
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97
+          ],
+          "oculus": [
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38
+          ],
+          "button": [
+            60,
+            61,
+            62,
+            63,
+            64
+          ]
+        },
+        "unresolved": [
+          {
+            "id": "p08_001",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p08_002",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p08_003",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p08_004",
+            "kind": "mora",
+            "reason": "no_number"
+          },
+          {
+            "id": "p08_005",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p08_006",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p08_007",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p08_008",
+            "kind": "mora",
+            "reason": "no_number"
+          },
+          {
+            "id": "p08_009",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p08_010",
+            "kind": "mora",
+            "reason": "no_number"
+          },
+          {
+            "id": "p08_011",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p08_012",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p08_013",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p08_014",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p08_015",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p08_016",
+            "kind": "chest",
+            "reason": "no_number"
+          },
+          {
+            "id": "p08_017",
+            "kind": "mora",
+            "reason": "no_number"
+          },
+          {
+            "id": "p08_018",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          }
+        ],
+        "count_delta": {
+          "chest": 0,
+          "oculus": -2,
+          "button": -5
+        },
+        "unscoped_counts": {
+          "mora": 4
+        }
+      }
+    },
+    {
+      "part": 9,
+      "title": "彩冰镇(3) 共17个(98-114)成就数113 神瞳39-45【为寻一块冰镜的碎片】【如汐歌幽诉之地】【潮自回声】",
+      "role": "main",
+      "route": "P09.groute",
+      "status": "learned",
+      "expected": {
+        "ranges": {
+          "chest": [
+            98,
+            114
+          ],
+          "oculus": [
+            39,
+            45
+          ]
+        },
+        "counts": {
+          "chest": 17,
+          "oculus": 7
+        },
+        "ids": {
+          "chest": [
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "oculus": [
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45
+          ]
+        },
+        "quests": [
+          "为寻一块冰镜的碎片",
+          "如汐歌幽诉之地",
+          "潮自回声"
+        ],
+        "realms": [],
+        "label": "彩冰镇(3)",
+        "achievement_count": 113
+      },
+      "cid": 40877491294,
+      "duration": 1089,
+      "media": "local",
+      "samples": {
+        "frames": 1088,
+        "tracked": 841,
+        "waypoints": 76,
+        "points": 28
+      },
+      "actual": {
+        "counts": {
+          "oculus": 7,
+          "mora": 4,
+          "chest": 17
+        },
+        "ids": {
+          "oculus": [
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45
+          ],
+          "chest": [
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114
+          ]
+        },
+        "confirmed_ids": {},
+        "reviewed_points": 0
+      },
+      "reconciliation": {
+        "missing": {},
+        "unexpected": {},
+        "duplicates": {},
+        "unverified": {
+          "chest": [
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "oculus": [
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45
+          ]
+        },
+        "unresolved": [
+          {
+            "id": "p09_001",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p09_002",
+            "kind": "mora",
+            "reason": "no_number"
+          },
+          {
+            "id": "p09_003",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p09_004",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p09_005",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p09_006",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p09_007",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p09_008",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p09_009",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p09_010",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p09_011",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p09_012",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p09_013",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p09_014",
+            "kind": "mora",
+            "reason": "no_number"
+          },
+          {
+            "id": "p09_015",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p09_016",
+            "kind": "mora",
+            "reason": "no_number"
+          },
+          {
+            "id": "p09_017",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p09_018",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p09_019",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p09_020",
+            "kind": "mora",
+            "reason": "no_number"
+          },
+          {
+            "id": "p09_021",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p09_022",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p09_023",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p09_024",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p09_025",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p09_026",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p09_027",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p09_028",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          }
+        ],
+        "count_delta": {
+          "chest": 0,
+          "oculus": 0
+        },
+        "unscoped_counts": {
+          "mora": 4
+        }
+      }
+    },
+    {
+      "part": 10,
+      "title": "赫斯珀利德斯之馆(1) 共13个(115-127)成就数126 神瞳46-48 纹路精巧的纽扣65-78",
+      "role": "main",
+      "route": "P10.groute",
+      "status": "learned",
+      "expected": {
+        "ranges": {
+          "chest": [
+            115,
+            127
+          ],
+          "oculus": [
+            46,
+            48
+          ],
+          "button": [
+            65,
+            78
+          ]
+        },
+        "counts": {
+          "chest": 13,
+          "oculus": 3,
+          "button": 14
+        },
+        "ids": {
+          "chest": [
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127
+          ],
+          "oculus": [
+            46,
+            47,
+            48
+          ],
+          "button": [
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78
+          ]
+        },
+        "quests": [],
+        "realms": [],
+        "label": "赫斯珀利德斯之馆(1)",
+        "achievement_count": 126
+      },
+      "cid": 40879393392,
+      "duration": 724,
+      "media": "local",
+      "samples": {
+        "frames": 723,
+        "tracked": 364,
+        "waypoints": 65,
+        "points": 11
+      },
+      "actual": {
+        "counts": {
+          "chest": 8,
+          "mora": 2,
+          "oculus": 1
+        },
+        "ids": {
+          "chest": [
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122
+          ],
+          "oculus": [
+            46
+          ]
+        },
+        "confirmed_ids": {},
+        "reviewed_points": 0
+      },
+      "reconciliation": {
+        "missing": {
+          "chest": [
+            123,
+            124,
+            125,
+            126,
+            127
+          ],
+          "oculus": [
+            47,
+            48
+          ],
+          "button": [
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78
+          ]
+        },
+        "unexpected": {},
+        "duplicates": {},
+        "unverified": {
+          "chest": [
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127
+          ],
+          "oculus": [
+            46,
+            47,
+            48
+          ],
+          "button": [
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78
+          ]
+        },
+        "unresolved": [
+          {
+            "id": "p10_001",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p10_002",
+            "kind": "mora",
+            "reason": "no_number"
+          },
+          {
+            "id": "p10_003",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p10_004",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p10_005",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p10_006",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p10_007",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p10_008",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p10_009",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p10_010",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p10_011",
+            "kind": "mora",
+            "reason": "no_number"
+          }
+        ],
+        "count_delta": {
+          "chest": -5,
+          "oculus": -2,
+          "button": -14
+        },
+        "unscoped_counts": {
+          "mora": 2
+        }
+      }
+    },
+    {
+      "part": 11,
+      "title": "赫斯珀利德斯之馆(2) 共15个(128-142)成就数141 神瞳49-51 纹路精巧的纽扣79-83",
+      "role": "main",
+      "route": "P11.groute",
+      "status": "learned",
+      "expected": {
+        "ranges": {
+          "chest": [
+            128,
+            142
+          ],
+          "oculus": [
+            49,
+            51
+          ],
+          "button": [
+            79,
+            83
+          ]
+        },
+        "counts": {
+          "chest": 15,
+          "oculus": 3,
+          "button": 5
+        },
+        "ids": {
+          "chest": [
+            128,
+            129,
+            130,
+            131,
+            132,
+            133,
+            134,
+            135,
+            136,
+            137,
+            138,
+            139,
+            140,
+            141,
+            142
+          ],
+          "oculus": [
+            49,
+            50,
+            51
+          ],
+          "button": [
+            79,
+            80,
+            81,
+            82,
+            83
+          ]
+        },
+        "quests": [],
+        "realms": [],
+        "label": "赫斯珀利德斯之馆(2)",
+        "achievement_count": 141
+      },
+      "cid": 40881753978,
+      "duration": 700,
+      "media": "local",
+      "samples": {
+        "frames": 700,
+        "tracked": 376,
+        "waypoints": 83,
+        "points": 6
+      },
+      "actual": {
+        "counts": {
+          "chest": 5,
+          "oculus": 1
+        },
+        "ids": {
+          "chest": [
+            128,
+            129,
+            130,
+            131,
+            134
+          ],
+          "oculus": [
+            49
+          ]
+        },
+        "confirmed_ids": {},
+        "reviewed_points": 0
+      },
+      "reconciliation": {
+        "missing": {
+          "chest": [
+            132,
+            133,
+            135,
+            136,
+            137,
+            138,
+            139,
+            140,
+            141,
+            142
+          ],
+          "oculus": [
+            50,
+            51
+          ],
+          "button": [
+            79,
+            80,
+            81,
+            82,
+            83
+          ]
+        },
+        "unexpected": {},
+        "duplicates": {},
+        "unverified": {
+          "chest": [
+            128,
+            129,
+            130,
+            131,
+            132,
+            133,
+            134,
+            135,
+            136,
+            137,
+            138,
+            139,
+            140,
+            141,
+            142
+          ],
+          "oculus": [
+            49,
+            50,
+            51
+          ],
+          "button": [
+            79,
+            80,
+            81,
+            82,
+            83
+          ]
+        },
+        "unresolved": [
+          {
+            "id": "p11_001",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p11_002",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p11_003",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p11_004",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p11_005",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p11_006",
+            "kind": "chest",
+            "reason": "candidate_only"
+          }
+        ],
+        "count_delta": {
+          "chest": -10,
+          "oculus": -2,
+          "button": -5
+        },
+        "unscoped_counts": {}
+      }
+    },
+    {
+      "part": 12,
+      "title": "赫斯珀利德斯之馆(3) 共16个(143-158)成就数157 神瞳52-58",
+      "role": "main",
+      "route": "P12.groute",
+      "status": "learned",
+      "expected": {
+        "ranges": {
+          "chest": [
+            143,
+            158
+          ],
+          "oculus": [
+            52,
+            58
+          ]
+        },
+        "counts": {
+          "chest": 16,
+          "oculus": 7
+        },
+        "ids": {
+          "chest": [
+            143,
+            144,
+            145,
+            146,
+            147,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153,
+            154,
+            155,
+            156,
+            157,
+            158
+          ],
+          "oculus": [
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58
+          ]
+        },
+        "quests": [],
+        "realms": [],
+        "label": "赫斯珀利德斯之馆(3)",
+        "achievement_count": 157
+      },
+      "cid": 40889157565,
+      "duration": 822,
+      "media": "local",
+      "samples": {
+        "frames": 821,
+        "tracked": 216,
+        "waypoints": 36,
+        "points": 3
+      },
+      "actual": {
+        "counts": {
+          "chest": 3
+        },
+        "ids": {
+          "chest": [
+            144,
+            146,
+            149
+          ]
+        },
+        "confirmed_ids": {},
+        "reviewed_points": 0
+      },
+      "reconciliation": {
+        "missing": {
+          "chest": [
+            143,
+            145,
+            147,
+            148,
+            150,
+            151,
+            152,
+            153,
+            154,
+            155,
+            156,
+            157,
+            158
+          ],
+          "oculus": [
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58
+          ]
+        },
+        "unexpected": {},
+        "duplicates": {},
+        "unverified": {
+          "chest": [
+            143,
+            144,
+            145,
+            146,
+            147,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153,
+            154,
+            155,
+            156,
+            157,
+            158
+          ],
+          "oculus": [
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58
+          ]
+        },
+        "unresolved": [
+          {
+            "id": "p12_001",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p12_002",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p12_003",
+            "kind": "chest",
+            "reason": "candidate_only"
+          }
+        ],
+        "count_delta": {
+          "chest": -13,
+          "oculus": -7
+        },
+        "unscoped_counts": {}
+      }
+    },
+    {
+      "part": 13,
+      "title": "霜精的村落 共11个(159-169)成就数168 神瞳59-62 纹路精巧的纽扣84-105【小小霜精大大烦恼】",
+      "role": "main",
+      "route": "P13.groute",
+      "status": "learned",
+      "expected": {
+        "ranges": {
+          "chest": [
+            159,
+            169
+          ],
+          "oculus": [
+            59,
+            62
+          ],
+          "button": [
+            84,
+            105
+          ]
+        },
+        "counts": {
+          "chest": 11,
+          "oculus": 4,
+          "button": 22
+        },
+        "ids": {
+          "chest": [
+            159,
+            160,
+            161,
+            162,
+            163,
+            164,
+            165,
+            166,
+            167,
+            168,
+            169
+          ],
+          "oculus": [
+            59,
+            60,
+            61,
+            62
+          ],
+          "button": [
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105
+          ]
+        },
+        "quests": [
+          "小小霜精大大烦恼"
+        ],
+        "realms": [],
+        "label": "霜精的村落",
+        "achievement_count": 168
+      },
+      "cid": 41068200697,
+      "duration": 1151,
+      "media": "local",
+      "samples": {
+        "frames": 1151,
+        "tracked": 592,
+        "waypoints": 114,
+        "points": 9
+      },
+      "actual": {
+        "counts": {
+          "chest": 7,
+          "mora": 1,
+          "oculus": 1
+        },
+        "ids": {
+          "chest": [
+            159,
+            160,
+            161,
+            162,
+            163,
+            165,
+            166
+          ],
+          "oculus": [
+            59
+          ]
+        },
+        "confirmed_ids": {},
+        "reviewed_points": 0
+      },
+      "reconciliation": {
+        "missing": {
+          "chest": [
+            164,
+            167,
+            168,
+            169
+          ],
+          "oculus": [
+            60,
+            61,
+            62
+          ],
+          "button": [
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105
+          ]
+        },
+        "unexpected": {},
+        "duplicates": {},
+        "unverified": {
+          "chest": [
+            159,
+            160,
+            161,
+            162,
+            163,
+            164,
+            165,
+            166,
+            167,
+            168,
+            169
+          ],
+          "oculus": [
+            59,
+            60,
+            61,
+            62
+          ],
+          "button": [
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105
+          ]
+        },
+        "unresolved": [
+          {
+            "id": "p13_001",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p13_002",
+            "kind": "mora",
+            "reason": "no_number"
+          },
+          {
+            "id": "p13_003",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p13_004",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p13_005",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p13_006",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p13_007",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p13_008",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p13_009",
+            "kind": "chest",
+            "reason": "candidate_only"
+          }
+        ],
+        "count_delta": {
+          "chest": -4,
+          "oculus": -3,
+          "button": -22
+        },
+        "unscoped_counts": {
+          "mora": 1
+        }
+      }
+    },
+    {
+      "part": 14,
+      "title": "海屑镇(1) 共13个(170-182)成就数181 神瞳63-64 纹路精巧的纽扣106-115",
+      "role": "main",
+      "route": "P14.groute",
+      "status": "learned",
+      "expected": {
+        "ranges": {
+          "chest": [
+            170,
+            182
+          ],
+          "oculus": [
+            63,
+            64
+          ],
+          "button": [
+            106,
+            115
+          ]
+        },
+        "counts": {
+          "chest": 13,
+          "oculus": 2,
+          "button": 10
+        },
+        "ids": {
+          "chest": [
+            170,
+            171,
+            172,
+            173,
+            174,
+            175,
+            176,
+            177,
+            178,
+            179,
+            180,
+            181,
+            182
+          ],
+          "oculus": [
+            63,
+            64
+          ],
+          "button": [
+            106,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115
+          ]
+        },
+        "quests": [],
+        "realms": [],
+        "label": "海屑镇(1)",
+        "achievement_count": 181
+      },
+      "cid": 41192915894,
+      "duration": 662,
+      "media": "local",
+      "samples": {
+        "frames": 661,
+        "tracked": 567,
+        "waypoints": 62,
+        "points": 19
+      },
+      "actual": {
+        "counts": {
+          "chest": 10,
+          "mora": 6,
+          "oculus": 3
+        },
+        "ids": {
+          "chest": [
+            170,
+            171,
+            172,
+            173,
+            174,
+            175,
+            176,
+            177,
+            178,
+            179
+          ],
+          "oculus": [
+            63,
+            64
+          ]
+        },
+        "confirmed_ids": {},
+        "reviewed_points": 0
+      },
+      "reconciliation": {
+        "missing": {
+          "chest": [
+            180,
+            181,
+            182
+          ],
+          "button": [
+            106,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115
+          ]
+        },
+        "unexpected": {},
+        "duplicates": {},
+        "unverified": {
+          "chest": [
+            170,
+            171,
+            172,
+            173,
+            174,
+            175,
+            176,
+            177,
+            178,
+            179,
+            180,
+            181,
+            182
+          ],
+          "oculus": [
+            63,
+            64
+          ],
+          "button": [
+            106,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115
+          ]
+        },
+        "unresolved": [
+          {
+            "id": "p14_001",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p14_002",
+            "kind": "mora",
+            "reason": "no_number"
+          },
+          {
+            "id": "p14_003",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p14_004",
+            "kind": "mora",
+            "reason": "no_number"
+          },
+          {
+            "id": "p14_005",
+            "kind": "mora",
+            "reason": "no_number"
+          },
+          {
+            "id": "p14_006",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p14_007",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p14_008",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p14_009",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p14_010",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p14_011",
+            "kind": "mora",
+            "reason": "no_number"
+          },
+          {
+            "id": "p14_012",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p14_013",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p14_014",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p14_015",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p14_016",
+            "kind": "oculus",
+            "reason": "no_number"
+          },
+          {
+            "id": "p14_017",
+            "kind": "mora",
+            "reason": "no_number"
+          },
+          {
+            "id": "p14_018",
+            "kind": "mora",
+            "reason": "no_number"
+          },
+          {
+            "id": "p14_019",
+            "kind": "chest",
+            "reason": "candidate_only"
+          }
+        ],
+        "count_delta": {
+          "chest": -3,
+          "oculus": 1,
+          "button": -10
+        },
+        "unscoped_counts": {
+          "mora": 6
+        }
+      }
+    },
+    {
+      "part": 15,
+      "title": "海屑镇(2) 共17个(183-199)成就数198 神瞳65-70 纹路精巧的纽扣116-124【林场雪原】",
+      "role": "main",
+      "route": "P15.groute",
+      "status": "learned",
+      "expected": {
+        "ranges": {
+          "chest": [
+            183,
+            199
+          ],
+          "oculus": [
+            65,
+            70
+          ],
+          "button": [
+            116,
+            124
+          ]
+        },
+        "counts": {
+          "chest": 17,
+          "oculus": 6,
+          "button": 9
+        },
+        "ids": {
+          "chest": [
+            183,
+            184,
+            185,
+            186,
+            187,
+            188,
+            189,
+            190,
+            191,
+            192,
+            193,
+            194,
+            195,
+            196,
+            197,
+            198,
+            199
+          ],
+          "oculus": [
+            65,
+            66,
+            67,
+            68,
+            69,
+            70
+          ],
+          "button": [
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124
+          ]
+        },
+        "quests": [
+          "林场雪原"
+        ],
+        "realms": [],
+        "label": "海屑镇(2)",
+        "achievement_count": 198
+      },
+      "cid": 40889158339,
+      "duration": 708,
+      "media": "local",
+      "samples": {
+        "frames": 707,
+        "tracked": 618,
+        "waypoints": 55,
+        "points": 25
+      },
+      "actual": {
+        "counts": {
+          "chest": 17,
+          "oculus": 6,
+          "mora": 2
+        },
+        "ids": {
+          "chest": [
+            183,
+            184,
+            185,
+            186,
+            187,
+            188,
+            189,
+            190,
+            191,
+            192,
+            193,
+            194,
+            195,
+            196,
+            197,
+            198,
+            199
+          ],
+          "oculus": [
+            65,
+            66,
+            67,
+            68,
+            69,
+            70
+          ]
+        },
+        "confirmed_ids": {},
+        "reviewed_points": 0
+      },
+      "reconciliation": {
+        "missing": {
+          "button": [
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124
+          ]
+        },
+        "unexpected": {},
+        "duplicates": {},
+        "unverified": {
+          "chest": [
+            183,
+            184,
+            185,
+            186,
+            187,
+            188,
+            189,
+            190,
+            191,
+            192,
+            193,
+            194,
+            195,
+            196,
+            197,
+            198,
+            199
+          ],
+          "oculus": [
+            65,
+            66,
+            67,
+            68,
+            69,
+            70
+          ],
+          "button": [
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124
+          ]
+        },
+        "unresolved": [
+          {
+            "id": "p15_001",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p15_002",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p15_003",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p15_004",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p15_005",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p15_006",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p15_007",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p15_008",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p15_009",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p15_010",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p15_011",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p15_012",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p15_013",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p15_014",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p15_015",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p15_016",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p15_017",
+            "kind": "mora",
+            "reason": "no_number"
+          },
+          {
+            "id": "p15_018",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p15_019",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p15_020",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p15_021",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p15_022",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p15_023",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p15_024",
+            "kind": "mora",
+            "reason": "no_number"
+          },
+          {
+            "id": "p15_025",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          }
+        ],
+        "count_delta": {
+          "chest": 0,
+          "oculus": 0,
+          "button": -9
+        },
+        "unscoped_counts": {
+          "mora": 2
+        }
+      }
+    },
+    {
+      "part": 16,
+      "title": "海屑镇(3) 共17个(200-216)成就数215 神瞳71-76 纹路精巧的纽扣125-128【沉船驶过,没有敲钟】【在回环的宁静中】",
+      "role": "main",
+      "route": "P16.groute",
+      "status": "learned",
+      "expected": {
+        "ranges": {
+          "chest": [
+            200,
+            216
+          ],
+          "oculus": [
+            71,
+            76
+          ],
+          "button": [
+            125,
+            128
+          ]
+        },
+        "counts": {
+          "chest": 17,
+          "oculus": 6,
+          "button": 4
+        },
+        "ids": {
+          "chest": [
+            200,
+            201,
+            202,
+            203,
+            204,
+            205,
+            206,
+            207,
+            208,
+            209,
+            210,
+            211,
+            212,
+            213,
+            214,
+            215,
+            216
+          ],
+          "oculus": [
+            71,
+            72,
+            73,
+            74,
+            75,
+            76
+          ],
+          "button": [
+            125,
+            126,
+            127,
+            128
+          ]
+        },
+        "quests": [
+          "沉船驶过,没有敲钟",
+          "在回环的宁静中"
+        ],
+        "realms": [],
+        "label": "海屑镇(3)",
+        "achievement_count": 215
+      },
+      "cid": 40898724037,
+      "duration": 970,
+      "media": "local",
+      "samples": {
+        "frames": 970,
+        "tracked": 471,
+        "waypoints": 69,
+        "points": 11
+      },
+      "actual": {
+        "counts": {
+          "chest": 9,
+          "oculus": 2
+        },
+        "ids": {
+          "chest": [
+            200,
+            201,
+            202,
+            203,
+            204,
+            205,
+            206,
+            207,
+            208
+          ],
+          "oculus": [
+            71,
+            72
+          ]
+        },
+        "confirmed_ids": {},
+        "reviewed_points": 0
+      },
+      "reconciliation": {
+        "missing": {
+          "chest": [
+            209,
+            210,
+            211,
+            212,
+            213,
+            214,
+            215,
+            216
+          ],
+          "oculus": [
+            73,
+            74,
+            75,
+            76
+          ],
+          "button": [
+            125,
+            126,
+            127,
+            128
+          ]
+        },
+        "unexpected": {},
+        "duplicates": {},
+        "unverified": {
+          "chest": [
+            200,
+            201,
+            202,
+            203,
+            204,
+            205,
+            206,
+            207,
+            208,
+            209,
+            210,
+            211,
+            212,
+            213,
+            214,
+            215,
+            216
+          ],
+          "oculus": [
+            71,
+            72,
+            73,
+            74,
+            75,
+            76
+          ],
+          "button": [
+            125,
+            126,
+            127,
+            128
+          ]
+        },
+        "unresolved": [
+          {
+            "id": "p16_001",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p16_002",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p16_003",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p16_004",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p16_005",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p16_006",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p16_007",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p16_008",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p16_009",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p16_010",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p16_011",
+            "kind": "chest",
+            "reason": "candidate_only"
+          }
+        ],
+        "count_delta": {
+          "chest": -8,
+          "oculus": -4,
+          "button": -4
+        },
+        "unscoped_counts": {}
+      }
+    },
+    {
+      "part": 17,
+      "title": "曙光车站(1) 共19个(217-235)成就数234 神瞳77-86 纹路精巧的纽扣129-135",
+      "role": "main",
+      "route": "P17.groute",
+      "status": "learned",
+      "expected": {
+        "ranges": {
+          "chest": [
+            217,
+            235
+          ],
+          "oculus": [
+            77,
+            86
+          ],
+          "button": [
+            129,
+            135
+          ]
+        },
+        "counts": {
+          "chest": 19,
+          "oculus": 10,
+          "button": 7
+        },
+        "ids": {
+          "chest": [
+            217,
+            218,
+            219,
+            220,
+            221,
+            222,
+            223,
+            224,
+            225,
+            226,
+            227,
+            228,
+            229,
+            230,
+            231,
+            232,
+            233,
+            234,
+            235
+          ],
+          "oculus": [
+            77,
+            78,
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86
+          ],
+          "button": [
+            129,
+            130,
+            131,
+            132,
+            133,
+            134,
+            135
+          ]
+        },
+        "quests": [],
+        "realms": [],
+        "label": "曙光车站(1)",
+        "achievement_count": 234
+      },
+      "cid": 40966488550,
+      "duration": 974,
+      "media": "local",
+      "samples": {
+        "frames": 973,
+        "tracked": 634,
+        "waypoints": 96,
+        "points": 27
+      },
+      "actual": {
+        "counts": {
+          "chest": 19,
+          "mora": 4,
+          "oculus": 4
+        },
+        "ids": {
+          "chest": [
+            217,
+            218,
+            219,
+            220,
+            221,
+            222,
+            223,
+            224,
+            225,
+            226,
+            227,
+            228,
+            229,
+            230,
+            231,
+            232,
+            233,
+            234,
+            235
+          ],
+          "oculus": [
+            77,
+            78,
+            79,
+            80
+          ]
+        },
+        "confirmed_ids": {},
+        "reviewed_points": 0
+      },
+      "reconciliation": {
+        "missing": {
+          "oculus": [
+            81,
+            82,
+            83,
+            84,
+            85,
+            86
+          ],
+          "button": [
+            129,
+            130,
+            131,
+            132,
+            133,
+            134,
+            135
+          ]
+        },
+        "unexpected": {},
+        "duplicates": {},
+        "unverified": {
+          "chest": [
+            217,
+            218,
+            219,
+            220,
+            221,
+            222,
+            223,
+            224,
+            225,
+            226,
+            227,
+            228,
+            229,
+            230,
+            231,
+            232,
+            233,
+            234,
+            235
+          ],
+          "oculus": [
+            77,
+            78,
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86
+          ],
+          "button": [
+            129,
+            130,
+            131,
+            132,
+            133,
+            134,
+            135
+          ]
+        },
+        "unresolved": [
+          {
+            "id": "p17_001",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p17_002",
+            "kind": "mora",
+            "reason": "no_number"
+          },
+          {
+            "id": "p17_003",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p17_004",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p17_005",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p17_006",
+            "kind": "mora",
+            "reason": "no_number"
+          },
+          {
+            "id": "p17_007",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p17_008",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p17_009",
+            "kind": "mora",
+            "reason": "no_number"
+          },
+          {
+            "id": "p17_010",
+            "kind": "mora",
+            "reason": "no_number"
+          },
+          {
+            "id": "p17_011",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p17_012",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p17_013",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p17_014",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p17_015",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p17_016",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p17_017",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p17_018",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p17_019",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p17_020",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p17_021",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p17_022",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p17_023",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p17_024",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p17_025",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p17_026",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p17_027",
+            "kind": "chest",
+            "reason": "candidate_only"
+          }
+        ],
+        "count_delta": {
+          "chest": 0,
+          "oculus": -6,
+          "button": -7
+        },
+        "unscoped_counts": {
+          "mora": 4
+        }
+      }
+    },
+    {
+      "part": 18,
+      "title": "曙光车站(2) 共10个(236-245)成就数244 神瞳87-93 影生翼滴16-23 纹路精巧的纽扣136-140 枪械蓝图5 影域4",
+      "role": "main",
+      "route": "P18.groute",
+      "status": "learned",
+      "expected": {
+        "ranges": {
+          "chest": [
+            236,
+            245
+          ],
+          "oculus": [
+            87,
+            93
+          ],
+          "wingdrop": [
+            16,
+            23
+          ],
+          "button": [
+            136,
+            140
+          ],
+          "blueprint": [
+            5,
+            5
+          ]
+        },
+        "counts": {
+          "chest": 10,
+          "oculus": 7,
+          "wingdrop": 8,
+          "button": 5,
+          "blueprint": 1
+        },
+        "ids": {
+          "chest": [
+            236,
+            237,
+            238,
+            239,
+            240,
+            241,
+            242,
+            243,
+            244,
+            245
+          ],
+          "oculus": [
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93
+          ],
+          "wingdrop": [
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23
+          ],
+          "button": [
+            136,
+            137,
+            138,
+            139,
+            140
+          ],
+          "blueprint": [
+            5
+          ]
+        },
+        "quests": [],
+        "realms": [
+          4
+        ],
+        "label": "曙光车站(2)",
+        "achievement_count": 244
+      },
+      "cid": 40902461593,
+      "duration": 789,
+      "media": "local",
+      "samples": {
+        "frames": 788,
+        "tracked": 598,
+        "waypoints": 66,
+        "points": 28
+      },
+      "actual": {
+        "counts": {
+          "chest": 10,
+          "oculus": 6,
+          "mora": 4,
+          "wingdrop": 8
+        },
+        "ids": {
+          "chest": [
+            236,
+            237,
+            238,
+            239,
+            240,
+            241,
+            242,
+            243,
+            244,
+            245
+          ],
+          "oculus": [
+            87,
+            88,
+            89,
+            90,
+            91,
+            92
+          ],
+          "wingdrop": [
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23
+          ]
+        },
+        "confirmed_ids": {},
+        "reviewed_points": 0
+      },
+      "reconciliation": {
+        "missing": {
+          "oculus": [
+            93
+          ],
+          "button": [
+            136,
+            137,
+            138,
+            139,
+            140
+          ],
+          "blueprint": [
+            5
+          ]
+        },
+        "unexpected": {},
+        "duplicates": {},
+        "unverified": {
+          "chest": [
+            236,
+            237,
+            238,
+            239,
+            240,
+            241,
+            242,
+            243,
+            244,
+            245
+          ],
+          "oculus": [
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93
+          ],
+          "wingdrop": [
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23
+          ],
+          "button": [
+            136,
+            137,
+            138,
+            139,
+            140
+          ],
+          "blueprint": [
+            5
+          ]
+        },
+        "unresolved": [
+          {
+            "id": "p18_001",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p18_002",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p18_003",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p18_004",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p18_005",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p18_006",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p18_007",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p18_008",
+            "kind": "mora",
+            "reason": "no_number"
+          },
+          {
+            "id": "p18_009",
+            "kind": "mora",
+            "reason": "no_number"
+          },
+          {
+            "id": "p18_010",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p18_011",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p18_012",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p18_013",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p18_014",
+            "kind": "mora",
+            "reason": "no_number"
+          },
+          {
+            "id": "p18_015",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p18_016",
+            "kind": "mora",
+            "reason": "no_number"
+          },
+          {
+            "id": "p18_017",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p18_018",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p18_019",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p18_020",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p18_021",
+            "kind": "wingdrop",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p18_022",
+            "kind": "wingdrop",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p18_023",
+            "kind": "wingdrop",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p18_024",
+            "kind": "wingdrop",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p18_025",
+            "kind": "wingdrop",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p18_026",
+            "kind": "wingdrop",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p18_027",
+            "kind": "wingdrop",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p18_028",
+            "kind": "wingdrop",
+            "reason": "candidate_only"
+          }
+        ],
+        "count_delta": {
+          "chest": 0,
+          "oculus": -1,
+          "wingdrop": 0,
+          "button": -5,
+          "blueprint": -1
+        },
+        "unscoped_counts": {
+          "mora": 4
+        }
+      }
+    },
+    {
+      "part": 19,
+      "title": "奥古洛夫镇(1) 共9个(246-254)成就数253 神瞳94-96 影生翼滴24-26 枪械蓝图6",
+      "role": "main",
+      "route": "P19.groute",
+      "status": "learned",
+      "expected": {
+        "ranges": {
+          "chest": [
+            246,
+            254
+          ],
+          "oculus": [
+            94,
+            96
+          ],
+          "wingdrop": [
+            24,
+            26
+          ],
+          "blueprint": [
+            6,
+            6
+          ]
+        },
+        "counts": {
+          "chest": 9,
+          "oculus": 3,
+          "wingdrop": 3,
+          "blueprint": 1
+        },
+        "ids": {
+          "chest": [
+            246,
+            247,
+            248,
+            249,
+            250,
+            251,
+            252,
+            253,
+            254
+          ],
+          "oculus": [
+            94,
+            95,
+            96
+          ],
+          "wingdrop": [
+            24,
+            25,
+            26
+          ],
+          "blueprint": [
+            6
+          ]
+        },
+        "quests": [],
+        "realms": [],
+        "label": "奥古洛夫镇(1)",
+        "achievement_count": 253
+      },
+      "cid": 40904166124,
+      "duration": 337,
+      "media": "local",
+      "samples": {
+        "frames": 336,
+        "tracked": 225,
+        "waypoints": 18,
+        "points": 10
+      },
+      "actual": {
+        "counts": {
+          "oculus": 2,
+          "chest": 7,
+          "wingdrop": 1
+        },
+        "ids": {
+          "oculus": [
+            94,
+            95
+          ],
+          "chest": [
+            246,
+            247,
+            248,
+            249,
+            250,
+            251,
+            252
+          ],
+          "wingdrop": [
+            24
+          ]
+        },
+        "confirmed_ids": {},
+        "reviewed_points": 0
+      },
+      "reconciliation": {
+        "missing": {
+          "chest": [
+            253,
+            254
+          ],
+          "oculus": [
+            96
+          ],
+          "wingdrop": [
+            25,
+            26
+          ],
+          "blueprint": [
+            6
+          ]
+        },
+        "unexpected": {},
+        "duplicates": {},
+        "unverified": {
+          "chest": [
+            246,
+            247,
+            248,
+            249,
+            250,
+            251,
+            252,
+            253,
+            254
+          ],
+          "oculus": [
+            94,
+            95,
+            96
+          ],
+          "wingdrop": [
+            24,
+            25,
+            26
+          ],
+          "blueprint": [
+            6
+          ]
+        },
+        "unresolved": [
+          {
+            "id": "p19_001",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p19_002",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p19_003",
+            "kind": "wingdrop",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p19_004",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p19_005",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p19_006",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p19_007",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p19_008",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p19_009",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p19_010",
+            "kind": "chest",
+            "reason": "candidate_only"
+          }
+        ],
+        "count_delta": {
+          "chest": -2,
+          "oculus": -1,
+          "wingdrop": -2,
+          "blueprint": -1
+        },
+        "unscoped_counts": {}
+      }
+    },
+    {
+      "part": 20,
+      "title": "奥古洛夫镇(2) 共16个(255-270)成就数269 神瞳97-100 影生翼滴27-31",
+      "role": "main",
+      "route": "P20.groute",
+      "status": "learned",
+      "expected": {
+        "ranges": {
+          "chest": [
+            255,
+            270
+          ],
+          "oculus": [
+            97,
+            100
+          ],
+          "wingdrop": [
+            27,
+            31
+          ]
+        },
+        "counts": {
+          "chest": 16,
+          "oculus": 4,
+          "wingdrop": 5
+        },
+        "ids": {
+          "chest": [
+            255,
+            256,
+            257,
+            258,
+            259,
+            260,
+            261,
+            262,
+            263,
+            264,
+            265,
+            266,
+            267,
+            268,
+            269,
+            270
+          ],
+          "oculus": [
+            97,
+            98,
+            99,
+            100
+          ],
+          "wingdrop": [
+            27,
+            28,
+            29,
+            30,
+            31
+          ]
+        },
+        "quests": [],
+        "realms": [],
+        "label": "奥古洛夫镇(2)",
+        "achievement_count": 269
+      },
+      "cid": 40905083285,
+      "duration": 671,
+      "media": "local",
+      "samples": {
+        "frames": 671,
+        "tracked": 179,
+        "waypoints": 26,
+        "points": 9
+      },
+      "actual": {
+        "counts": {
+          "wingdrop": 2,
+          "chest": 5,
+          "mora": 1,
+          "oculus": 1
+        },
+        "ids": {
+          "wingdrop": [
+            27,
+            28
+          ],
+          "chest": [
+            255,
+            260,
+            261,
+            262,
+            263
+          ],
+          "oculus": [
+            97
+          ]
+        },
+        "confirmed_ids": {},
+        "reviewed_points": 0
+      },
+      "reconciliation": {
+        "missing": {
+          "chest": [
+            256,
+            257,
+            258,
+            259,
+            264,
+            265,
+            266,
+            267,
+            268,
+            269,
+            270
+          ],
+          "oculus": [
+            98,
+            99,
+            100
+          ],
+          "wingdrop": [
+            29,
+            30,
+            31
+          ]
+        },
+        "unexpected": {},
+        "duplicates": {},
+        "unverified": {
+          "chest": [
+            255,
+            256,
+            257,
+            258,
+            259,
+            260,
+            261,
+            262,
+            263,
+            264,
+            265,
+            266,
+            267,
+            268,
+            269,
+            270
+          ],
+          "oculus": [
+            97,
+            98,
+            99,
+            100
+          ],
+          "wingdrop": [
+            27,
+            28,
+            29,
+            30,
+            31
+          ]
+        },
+        "unresolved": [
+          {
+            "id": "p20_001",
+            "kind": "wingdrop",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p20_002",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p20_003",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p20_004",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p20_005",
+            "kind": "mora",
+            "reason": "no_number"
+          },
+          {
+            "id": "p20_006",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p20_007",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p20_008",
+            "kind": "wingdrop",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p20_009",
+            "kind": "chest",
+            "reason": "candidate_only"
+          }
+        ],
+        "count_delta": {
+          "chest": -11,
+          "oculus": -3,
+          "wingdrop": -3
+        },
+        "unscoped_counts": {
+          "mora": 1
+        }
+      }
+    },
+    {
+      "part": 21,
+      "title": "奥古洛夫镇(3) 共9个(271-279)成就数278 神瞳101-103 影生翼滴32-37",
+      "role": "main",
+      "route": "P21.groute",
+      "status": "learned",
+      "expected": {
+        "ranges": {
+          "chest": [
+            271,
+            279
+          ],
+          "oculus": [
+            101,
+            103
+          ],
+          "wingdrop": [
+            32,
+            37
+          ]
+        },
+        "counts": {
+          "chest": 9,
+          "oculus": 3,
+          "wingdrop": 6
+        },
+        "ids": {
+          "chest": [
+            271,
+            272,
+            273,
+            274,
+            275,
+            276,
+            277,
+            278,
+            279
+          ],
+          "oculus": [
+            101,
+            102,
+            103
+          ],
+          "wingdrop": [
+            32,
+            33,
+            34,
+            35,
+            36,
+            37
+          ]
+        },
+        "quests": [],
+        "realms": [],
+        "label": "奥古洛夫镇(3)",
+        "achievement_count": 278
+      },
+      "cid": 40966489627,
+      "duration": 344,
+      "media": "local",
+      "samples": {
+        "frames": 344,
+        "tracked": 275,
+        "waypoints": 54,
+        "points": 13
+      },
+      "actual": {
+        "counts": {
+          "chest": 8,
+          "oculus": 1,
+          "wingdrop": 4
+        },
+        "ids": {
+          "chest": [
+            271,
+            272,
+            273,
+            274,
+            275,
+            277,
+            278,
+            279
+          ],
+          "oculus": [
+            101
+          ],
+          "wingdrop": [
+            32,
+            33,
+            34,
+            35
+          ]
+        },
+        "confirmed_ids": {},
+        "reviewed_points": 0
+      },
+      "reconciliation": {
+        "missing": {
+          "chest": [
+            276
+          ],
+          "oculus": [
+            102,
+            103
+          ],
+          "wingdrop": [
+            36,
+            37
+          ]
+        },
+        "unexpected": {},
+        "duplicates": {},
+        "unverified": {
+          "chest": [
+            271,
+            272,
+            273,
+            274,
+            275,
+            276,
+            277,
+            278,
+            279
+          ],
+          "oculus": [
+            101,
+            102,
+            103
+          ],
+          "wingdrop": [
+            32,
+            33,
+            34,
+            35,
+            36,
+            37
+          ]
+        },
+        "unresolved": [
+          {
+            "id": "p21_001",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p21_002",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p21_003",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p21_004",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p21_005",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p21_006",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p21_007",
+            "kind": "wingdrop",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p21_008",
+            "kind": "wingdrop",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p21_009",
+            "kind": "wingdrop",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p21_010",
+            "kind": "wingdrop",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p21_011",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p21_012",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p21_013",
+            "kind": "chest",
+            "reason": "candidate_only"
+          }
+        ],
+        "count_delta": {
+          "chest": -1,
+          "oculus": -2,
+          "wingdrop": -2
+        },
+        "unscoped_counts": {}
+      }
+    },
+    {
+      "part": 22,
+      "title": "列车总站 共1个(280)成就数279 神瞳104-106【如迷宫囚禁她的奴仆】【为她所颂轻柔之歌】",
+      "role": "main",
+      "route": "P22.groute",
+      "status": "learned",
+      "expected": {
+        "ranges": {
+          "chest": [
+            280,
+            280
+          ],
+          "oculus": [
+            104,
+            106
+          ]
+        },
+        "counts": {
+          "chest": 1,
+          "oculus": 3
+        },
+        "ids": {
+          "chest": [
+            280
+          ],
+          "oculus": [
+            104,
+            105,
+            106
+          ]
+        },
+        "quests": [
+          "如迷宫囚禁她的奴仆",
+          "为她所颂轻柔之歌"
+        ],
+        "realms": [],
+        "label": "列车总站",
+        "achievement_count": 279
+      },
+      "cid": 40908818292,
+      "duration": 666,
+      "media": "local",
+      "samples": {
+        "frames": 666,
+        "tracked": 489,
+        "waypoints": 107,
+        "points": 4
+      },
+      "actual": {
+        "counts": {
+          "oculus": 2,
+          "mora": 2
+        },
+        "ids": {
+          "oculus": [
+            104,
+            105
+          ]
+        },
+        "confirmed_ids": {},
+        "reviewed_points": 0
+      },
+      "reconciliation": {
+        "missing": {
+          "chest": [
+            280
+          ],
+          "oculus": [
+            106
+          ]
+        },
+        "unexpected": {},
+        "duplicates": {},
+        "unverified": {
+          "chest": [
+            280
+          ],
+          "oculus": [
+            104,
+            105,
+            106
+          ]
+        },
+        "unresolved": [
+          {
+            "id": "p22_001",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p22_002",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p22_003",
+            "kind": "mora",
+            "reason": "no_number"
+          },
+          {
+            "id": "p22_004",
+            "kind": "mora",
+            "reason": "no_number"
+          }
+        ],
+        "count_delta": {
+          "chest": -1,
+          "oculus": -1
+        },
+        "unscoped_counts": {
+          "mora": 2
+        }
+      }
+    },
+    {
+      "part": 23,
+      "title": "至冬堡 共8个(281-288)成就数287 神瞳107-118【未谢幕者】",
+      "role": "main",
+      "route": "P23.groute",
+      "status": "learned",
+      "expected": {
+        "ranges": {
+          "chest": [
+            281,
+            288
+          ],
+          "oculus": [
+            107,
+            118
+          ]
+        },
+        "counts": {
+          "chest": 8,
+          "oculus": 12
+        },
+        "ids": {
+          "chest": [
+            281,
+            282,
+            283,
+            284,
+            285,
+            286,
+            287,
+            288
+          ],
+          "oculus": [
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118
+          ]
+        },
+        "quests": [
+          "未谢幕者"
+        ],
+        "realms": [],
+        "label": "至冬堡",
+        "achievement_count": 287
+      },
+      "cid": 40910782629,
+      "duration": 839,
+      "media": "local",
+      "samples": {
+        "frames": 839,
+        "tracked": 154,
+        "waypoints": 41,
+        "points": 10
+      },
+      "actual": {
+        "counts": {
+          "chest": 6,
+          "oculus": 3,
+          "mora": 1
+        },
+        "ids": {
+          "chest": [
+            282,
+            283,
+            285,
+            287,
+            288
+          ],
+          "oculus": [
+            107,
+            108,
+            109
+          ]
+        },
+        "confirmed_ids": {},
+        "reviewed_points": 0
+      },
+      "reconciliation": {
+        "missing": {
+          "chest": [
+            281,
+            284,
+            286
+          ],
+          "oculus": [
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118
+          ]
+        },
+        "unexpected": {},
+        "duplicates": {},
+        "unverified": {
+          "chest": [
+            281,
+            282,
+            283,
+            284,
+            285,
+            286,
+            287,
+            288
+          ],
+          "oculus": [
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118
+          ]
+        },
+        "unresolved": [
+          {
+            "id": "p23_001",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p23_002",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p23_003",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p23_004",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p23_005",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p23_006",
+            "kind": "chest",
+            "reason": "no_number"
+          },
+          {
+            "id": "p23_007",
+            "kind": "mora",
+            "reason": "no_number"
+          },
+          {
+            "id": "p23_008",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p23_009",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p23_010",
+            "kind": "chest",
+            "reason": "candidate_only"
+          }
+        ],
+        "count_delta": {
+          "chest": -2,
+          "oculus": -9
+        },
+        "unscoped_counts": {
+          "mora": 1
+        }
+      }
+    },
+    {
+      "part": 24,
+      "title": "格鲁波夫 共13个(289-301)成就数300 神瞳119-127 影生翼滴38-43 枪械蓝图7 影域5【一场特殊的选拔】【像一个雪球一样】",
+      "role": "main",
+      "route": "P24.groute",
+      "status": "learned",
+      "expected": {
+        "ranges": {
+          "chest": [
+            289,
+            301
+          ],
+          "oculus": [
+            119,
+            127
+          ],
+          "wingdrop": [
+            38,
+            43
+          ],
+          "blueprint": [
+            7,
+            7
+          ]
+        },
+        "counts": {
+          "chest": 13,
+          "oculus": 9,
+          "wingdrop": 6,
+          "blueprint": 1
+        },
+        "ids": {
+          "chest": [
+            289,
+            290,
+            291,
+            292,
+            293,
+            294,
+            295,
+            296,
+            297,
+            298,
+            299,
+            300,
+            301
+          ],
+          "oculus": [
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127
+          ],
+          "wingdrop": [
+            38,
+            39,
+            40,
+            41,
+            42,
+            43
+          ],
+          "blueprint": [
+            7
+          ]
+        },
+        "quests": [
+          "一场特殊的选拔",
+          "像一个雪球一样"
+        ],
+        "realms": [
+          5
+        ],
+        "label": "格鲁波夫",
+        "achievement_count": 300
+      },
+      "cid": 41027371463,
+      "duration": 1107,
+      "media": "local",
+      "samples": {
+        "frames": 1107,
+        "tracked": 324,
+        "waypoints": 39,
+        "points": 11
+      },
+      "actual": {
+        "counts": {
+          "chest": 8,
+          "mora": 1,
+          "oculus": 1,
+          "wingdrop": 1
+        },
+        "ids": {
+          "chest": [
+            290,
+            292,
+            294,
+            295,
+            297,
+            298,
+            299,
+            301
+          ],
+          "oculus": [
+            119
+          ],
+          "wingdrop": [
+            38
+          ]
+        },
+        "confirmed_ids": {},
+        "reviewed_points": 0
+      },
+      "reconciliation": {
+        "missing": {
+          "chest": [
+            289,
+            291,
+            293,
+            296,
+            300
+          ],
+          "oculus": [
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127
+          ],
+          "wingdrop": [
+            39,
+            40,
+            41,
+            42,
+            43
+          ],
+          "blueprint": [
+            7
+          ]
+        },
+        "unexpected": {},
+        "duplicates": {},
+        "unverified": {
+          "chest": [
+            289,
+            290,
+            291,
+            292,
+            293,
+            294,
+            295,
+            296,
+            297,
+            298,
+            299,
+            300,
+            301
+          ],
+          "oculus": [
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127
+          ],
+          "wingdrop": [
+            38,
+            39,
+            40,
+            41,
+            42,
+            43
+          ],
+          "blueprint": [
+            7
+          ]
+        },
+        "unresolved": [
+          {
+            "id": "p24_001",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p24_002",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p24_003",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p24_004",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p24_005",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p24_006",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p24_007",
+            "kind": "mora",
+            "reason": "no_number"
+          },
+          {
+            "id": "p24_008",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p24_009",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p24_010",
+            "kind": "wingdrop",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p24_011",
+            "kind": "chest",
+            "reason": "candidate_only"
+          }
+        ],
+        "count_delta": {
+          "chest": -5,
+          "oculus": -8,
+          "wingdrop": -5,
+          "blueprint": -1
+        },
+        "unscoped_counts": {
+          "mora": 1
+        }
+      }
+    },
+    {
+      "part": 25,
+      "title": "谒圣山峡 共12个(302-313)成就数312 神瞳128-133",
+      "role": "main",
+      "route": "P25.groute",
+      "status": "learned",
+      "expected": {
+        "ranges": {
+          "chest": [
+            302,
+            313
+          ],
+          "oculus": [
+            128,
+            133
+          ]
+        },
+        "counts": {
+          "chest": 12,
+          "oculus": 6
+        },
+        "ids": {
+          "chest": [
+            302,
+            303,
+            304,
+            305,
+            306,
+            307,
+            308,
+            309,
+            310,
+            311,
+            312,
+            313
+          ],
+          "oculus": [
+            128,
+            129,
+            130,
+            131,
+            132,
+            133
+          ]
+        },
+        "quests": [],
+        "realms": [],
+        "label": "谒圣山峡",
+        "achievement_count": 312
+      },
+      "cid": 40913406463,
+      "duration": 452,
+      "media": "local",
+      "samples": {
+        "frames": 452,
+        "tracked": 392,
+        "waypoints": 43,
+        "points": 26
+      },
+      "actual": {
+        "counts": {
+          "chest": 12,
+          "mora": 8,
+          "oculus": 6
+        },
+        "ids": {
+          "chest": [
+            302,
+            303,
+            304,
+            305,
+            306,
+            307,
+            308,
+            309,
+            310,
+            311,
+            312,
+            313
+          ],
+          "oculus": [
+            128,
+            129,
+            130,
+            131,
+            132,
+            133
+          ]
+        },
+        "confirmed_ids": {},
+        "reviewed_points": 0
+      },
+      "reconciliation": {
+        "missing": {},
+        "unexpected": {},
+        "duplicates": {},
+        "unverified": {
+          "chest": [
+            302,
+            303,
+            304,
+            305,
+            306,
+            307,
+            308,
+            309,
+            310,
+            311,
+            312,
+            313
+          ],
+          "oculus": [
+            128,
+            129,
+            130,
+            131,
+            132,
+            133
+          ]
+        },
+        "unresolved": [
+          {
+            "id": "p25_001",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p25_002",
+            "kind": "mora",
+            "reason": "no_number"
+          },
+          {
+            "id": "p25_003",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p25_004",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p25_005",
+            "kind": "mora",
+            "reason": "no_number"
+          },
+          {
+            "id": "p25_006",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p25_007",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p25_008",
+            "kind": "mora",
+            "reason": "no_number"
+          },
+          {
+            "id": "p25_009",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p25_010",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p25_011",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p25_012",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p25_013",
+            "kind": "mora",
+            "reason": "no_number"
+          },
+          {
+            "id": "p25_014",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p25_015",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p25_016",
+            "kind": "mora",
+            "reason": "no_number"
+          },
+          {
+            "id": "p25_017",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p25_018",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p25_019",
+            "kind": "mora",
+            "reason": "no_number"
+          },
+          {
+            "id": "p25_020",
+            "kind": "mora",
+            "reason": "no_number"
+          },
+          {
+            "id": "p25_021",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p25_022",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p25_023",
+            "kind": "mora",
+            "reason": "no_number"
+          },
+          {
+            "id": "p25_024",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p25_025",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p25_026",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          }
+        ],
+        "count_delta": {
+          "chest": 0,
+          "oculus": 0
+        },
+        "unscoped_counts": {
+          "mora": 8
+        }
+      }
+    },
+    {
+      "part": 26,
+      "title": "白冕宫(1) 共13个(314-326)成就数325 神瞳134-136 影生翼滴44-50 枪械蓝图8",
+      "role": "main",
+      "route": "P26.groute",
+      "status": "learned",
+      "expected": {
+        "ranges": {
+          "chest": [
+            314,
+            326
+          ],
+          "oculus": [
+            134,
+            136
+          ],
+          "wingdrop": [
+            44,
+            50
+          ],
+          "blueprint": [
+            8,
+            8
+          ]
+        },
+        "counts": {
+          "chest": 13,
+          "oculus": 3,
+          "wingdrop": 7,
+          "blueprint": 1
+        },
+        "ids": {
+          "chest": [
+            314,
+            315,
+            316,
+            317,
+            318,
+            319,
+            320,
+            321,
+            322,
+            323,
+            324,
+            325,
+            326
+          ],
+          "oculus": [
+            134,
+            135,
+            136
+          ],
+          "wingdrop": [
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50
+          ],
+          "blueprint": [
+            8
+          ]
+        },
+        "quests": [],
+        "realms": [],
+        "label": "白冕宫(1)",
+        "achievement_count": 325
+      },
+      "cid": 40928610856,
+      "duration": 462,
+      "media": "local",
+      "samples": {
+        "frames": 462,
+        "tracked": 328,
+        "waypoints": 62,
+        "points": 8
+      },
+      "actual": {
+        "counts": {
+          "oculus": 2,
+          "mora": 1,
+          "chest": 3,
+          "wingdrop": 2
+        },
+        "ids": {
+          "oculus": [
+            134,
+            135
+          ],
+          "chest": [
+            314,
+            315,
+            316
+          ],
+          "wingdrop": [
+            44,
+            45
+          ]
+        },
+        "confirmed_ids": {},
+        "reviewed_points": 0
+      },
+      "reconciliation": {
+        "missing": {
+          "chest": [
+            317,
+            318,
+            319,
+            320,
+            321,
+            322,
+            323,
+            324,
+            325,
+            326
+          ],
+          "oculus": [
+            136
+          ],
+          "wingdrop": [
+            46,
+            47,
+            48,
+            49,
+            50
+          ],
+          "blueprint": [
+            8
+          ]
+        },
+        "unexpected": {},
+        "duplicates": {},
+        "unverified": {
+          "chest": [
+            314,
+            315,
+            316,
+            317,
+            318,
+            319,
+            320,
+            321,
+            322,
+            323,
+            324,
+            325,
+            326
+          ],
+          "oculus": [
+            134,
+            135,
+            136
+          ],
+          "wingdrop": [
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50
+          ],
+          "blueprint": [
+            8
+          ]
+        },
+        "unresolved": [
+          {
+            "id": "p26_001",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p26_002",
+            "kind": "mora",
+            "reason": "no_number"
+          },
+          {
+            "id": "p26_003",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p26_004",
+            "kind": "wingdrop",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p26_005",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p26_006",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p26_007",
+            "kind": "wingdrop",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p26_008",
+            "kind": "chest",
+            "reason": "candidate_only"
+          }
+        ],
+        "count_delta": {
+          "chest": -10,
+          "oculus": -1,
+          "wingdrop": -5,
+          "blueprint": -1
+        },
+        "unscoped_counts": {
+          "mora": 1
+        }
+      }
+    },
+    {
+      "part": 27,
+      "title": "白冕宫(2) 共16个(327-342)成就数341 神瞳137-140 影生翼滴51-58 枪械蓝图9",
+      "role": "main",
+      "route": "P27.groute",
+      "status": "learned",
+      "expected": {
+        "ranges": {
+          "chest": [
+            327,
+            342
+          ],
+          "oculus": [
+            137,
+            140
+          ],
+          "wingdrop": [
+            51,
+            58
+          ],
+          "blueprint": [
+            9,
+            9
+          ]
+        },
+        "counts": {
+          "chest": 16,
+          "oculus": 4,
+          "wingdrop": 8,
+          "blueprint": 1
+        },
+        "ids": {
+          "chest": [
+            327,
+            328,
+            329,
+            330,
+            331,
+            332,
+            333,
+            334,
+            335,
+            336,
+            337,
+            338,
+            339,
+            340,
+            341,
+            342
+          ],
+          "oculus": [
+            137,
+            138,
+            139,
+            140
+          ],
+          "wingdrop": [
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58
+          ],
+          "blueprint": [
+            9
+          ]
+        },
+        "quests": [],
+        "realms": [],
+        "label": "白冕宫(2)",
+        "achievement_count": 341
+      },
+      "cid": 40918124932,
+      "duration": 796,
+      "media": "local",
+      "samples": {
+        "frames": 795,
+        "tracked": 446,
+        "waypoints": 106,
+        "points": 14
+      },
+      "actual": {
+        "counts": {
+          "chest": 13,
+          "oculus": 1
+        },
+        "ids": {
+          "chest": [
+            327,
+            328,
+            329,
+            330,
+            331,
+            332,
+            333,
+            334,
+            335,
+            336,
+            337,
+            338,
+            342
+          ],
+          "oculus": [
+            137
+          ]
+        },
+        "confirmed_ids": {},
+        "reviewed_points": 0
+      },
+      "reconciliation": {
+        "missing": {
+          "chest": [
+            339,
+            340,
+            341
+          ],
+          "oculus": [
+            138,
+            139,
+            140
+          ],
+          "wingdrop": [
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58
+          ],
+          "blueprint": [
+            9
+          ]
+        },
+        "unexpected": {},
+        "duplicates": {},
+        "unverified": {
+          "chest": [
+            327,
+            328,
+            329,
+            330,
+            331,
+            332,
+            333,
+            334,
+            335,
+            336,
+            337,
+            338,
+            339,
+            340,
+            341,
+            342
+          ],
+          "oculus": [
+            137,
+            138,
+            139,
+            140
+          ],
+          "wingdrop": [
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58
+          ],
+          "blueprint": [
+            9
+          ]
+        },
+        "unresolved": [
+          {
+            "id": "p27_001",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p27_002",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p27_003",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p27_004",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p27_005",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p27_006",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p27_007",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p27_008",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p27_009",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p27_010",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p27_011",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p27_012",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p27_013",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p27_014",
+            "kind": "chest",
+            "reason": "candidate_only"
+          }
+        ],
+        "count_delta": {
+          "chest": -3,
+          "oculus": -3,
+          "wingdrop": -8,
+          "blueprint": -1
+        },
+        "unscoped_counts": {}
+      }
+    },
+    {
+      "part": 28,
+      "title": "地灵龛 共4个(343-346)成就数345",
+      "role": "main",
+      "route": "P28.groute",
+      "status": "learned",
+      "expected": {
+        "ranges": {
+          "chest": [
+            343,
+            346
+          ]
+        },
+        "counts": {
+          "chest": 4
+        },
+        "ids": {
+          "chest": [
+            343,
+            344,
+            345,
+            346
+          ]
+        },
+        "quests": [],
+        "realms": [],
+        "label": "地灵龛",
+        "achievement_count": 345
+      },
+      "cid": 40918125566,
+      "duration": 236,
+      "media": "local",
+      "samples": {
+        "frames": 236,
+        "tracked": 103,
+        "waypoints": 14,
+        "points": 4
+      },
+      "actual": {
+        "counts": {
+          "chest": 4
+        },
+        "ids": {
+          "chest": [
+            343,
+            344,
+            345,
+            346
+          ]
+        },
+        "confirmed_ids": {},
+        "reviewed_points": 0
+      },
+      "reconciliation": {
+        "missing": {},
+        "unexpected": {},
+        "duplicates": {},
+        "unverified": {
+          "chest": [
+            343,
+            344,
+            345,
+            346
+          ]
+        },
+        "unresolved": [
+          {
+            "id": "p28_001",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p28_002",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p28_003",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p28_004",
+            "kind": "chest",
+            "reason": "candidate_only"
+          }
+        ],
+        "count_delta": {
+          "chest": 0
+        },
+        "unscoped_counts": {}
+      }
+    },
+    {
+      "part": 29,
+      "title": "残香之引后续(算探索度) 3个启圣之尘",
+      "role": "main",
+      "route": "P29.groute",
+      "status": "learned",
+      "expected": {
+        "ranges": {},
+        "counts": {},
+        "ids": {},
+        "quests": [
+          "残香之引后续"
+        ],
+        "realms": [],
+        "label": "残香之引后续",
+        "extra_counts": {
+          "启圣之尘": 3
+        },
+        "counts_toward_exploration": true
+      },
+      "cid": 40918125693,
+      "duration": 168,
+      "media": "local",
+      "samples": {
+        "frames": 168,
+        "tracked": 48,
+        "waypoints": 11,
+        "points": 2
+      },
+      "actual": {
+        "counts": {
+          "chest": 2
+        },
+        "ids": {},
+        "confirmed_ids": {},
+        "reviewed_points": 0
+      },
+      "reconciliation": {
+        "missing": {},
+        "unexpected": {},
+        "duplicates": {},
+        "unverified": {},
+        "unresolved": [
+          {
+            "id": "p29_001",
+            "kind": "chest",
+            "reason": "no_number"
+          },
+          {
+            "id": "p29_002",
+            "kind": "chest",
+            "reason": "no_number"
+          }
+        ],
+        "count_delta": {},
+        "unscoped_counts": {
+          "chest": 2
+        }
+      }
+    },
+    {
+      "part": 30,
+      "title": "神瞳6级多15个+影生翼滴5级多6个",
+      "role": "summary",
+      "route": null,
+      "status": "metadata_only",
+      "expected": {
+        "ranges": {},
+        "counts": {},
+        "ids": {},
+        "quests": [],
+        "realms": [],
+        "level_summary": {
+          "oculus": {
+            "level": 6,
+            "surplus": 15
+          },
+          "wingdrop": {
+            "level": 5,
+            "surplus": 6
+          }
+        }
+      },
+      "cid": 40918451873,
+      "duration": 41
+    },
+    {
+      "part": 31,
+      "title": "罗盘扫不到的宝箱 共36个(前面都带着拿过，仅供查漏补缺)",
+      "role": "correction",
+      "route": null,
+      "status": "metadata_only",
+      "expected": {
+        "ranges": {},
+        "counts": {},
+        "ids": {},
+        "quests": [],
+        "realms": [],
+        "label": "罗盘扫不到的宝箱",
+        "duplicate_counts": {
+          "chest": 36
+        }
+      },
+      "cid": 41107852590,
+      "duration": 1617
+    }
+  ],
+  "expected": {
+    "headline_counts": {
+      "oculus": 140,
+      "wingdrop": 58,
+      "mora": 120,
+      "achievement": 345
+    },
+    "mentioned_without_count": [
+      "spincrystal"
+    ],
+    "numbered_counts": {
+      "oculus": 140,
+      "mora": 1,
+      "chest": 346,
+      "button": 140,
+      "blueprint": 9,
+      "wingdrop": 58
+    },
+    "numbered_bounds": {
+      "oculus": [
+        1,
+        140
+      ],
+      "mora": [
+        1,
+        1
+      ],
+      "chest": [
+        1,
+        346
+      ],
+      "button": [
+        1,
+        140
+      ],
+      "blueprint": [
+        1,
+        9
+      ],
+      "wingdrop": [
+        1,
+        58
+      ]
+    },
+    "numbered_overlaps": {},
+    "unassigned_counts": {
+      "mora": 119
+    },
+    "correction_repeats": {
+      "chest": 36
+    },
+    "realms": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "achievement_count": 345
+  },
+  "evidence": "user_supplied_learned_routes_unreviewed",
+  "author": "你的影月月",
+  "mid": 431073645,
+  "aid": 117083224473713,
+  "pagelist_sha256": "2365ad3e99d1c8246bd80c6b8da90e9f60e05ca3a603a9ece5d6b11d75c1c513",
+  "duration": 23005,
+  "map": "snezhnaya_7_0.gmap",
+  "map_sha256": "98d251e4ba02c3b7ae605e4da00f2bfc20755cea7ebaa52c01652ce3939025db",
+  "default_scale": 1.43,
+  "review_status": "unreviewed",
+  "auto_mark_allowed": false
+}

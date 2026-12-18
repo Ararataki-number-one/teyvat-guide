@@ -1,0 +1,6 @@
+test_temporal_wire_format_only (test_winter.Winter.test_temporal_wire_format_only) ... ok
+
+----------------------------------------------------------------------
+Ran 106 tests in 3.571s
+
+OK

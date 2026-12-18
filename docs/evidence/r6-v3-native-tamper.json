@@ -1,0 +1,26 @@
+{
+  "pinned_sidecar": {
+    "eligible": true,
+    "available": 28,
+    "points": 436,
+    "current": 2,
+    "P29_key": "3d4adfceb3a66b0e08909ef2efd1db9d67818e52fb3fc96b6cc24bc4f0dbec3a",
+    "state_written": false
+  },
+  "P29_hint_changed": {
+    "eligible": false,
+    "available": 28,
+    "points": 436,
+    "current": 2,
+    "P29_key": "9832141cb2ccd9780c01ff7ccba1a302964b9941ee56f13ab0645f8842f4248a",
+    "state_written": false
+  },
+  "P29_hint_changed_via_P02": {
+    "eligible": false,
+    "available": 28,
+    "points": 436,
+    "current": 2,
+    "P29_key": "9832141cb2ccd9780c01ff7ccba1a302964b9941ee56f13ab0645f8842f4248a",
+    "state_written": false
+  }
+}

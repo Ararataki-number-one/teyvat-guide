@@ -1,0 +1,63 @@
+{
+  "metrics": {
+    "TP": 192,
+    "FP": 0,
+    "TN": 576,
+    "FN": 0,
+    "extra_marks": 0,
+    "recall": 1.0,
+    "false_positive_rate": 0.0,
+    "zero_event_iid_upper95": 0.005187422697064403,
+    "by_kind": {
+      "chest": {
+        "TP": 24,
+        "FP": 0,
+        "TN": 72,
+        "FN": 0
+      },
+      "investigate": {
+        "TP": 24,
+        "FP": 0,
+        "TN": 72,
+        "FN": 0
+      },
+      "oculus": {
+        "TP": 24,
+        "FP": 0,
+        "TN": 72,
+        "FN": 0
+      },
+      "wingdrop": {
+        "TP": 24,
+        "FP": 0,
+        "TN": 72,
+        "FN": 0
+      },
+      "button": {
+        "TP": 24,
+        "FP": 0,
+        "TN": 72,
+        "FN": 0
+      },
+      "blueprint": {
+        "TP": 24,
+        "FP": 0,
+        "TN": 72,
+        "FN": 0
+      },
+      "mora": {
+        "TP": 24,
+        "FP": 0,
+        "TN": 72,
+        "FN": 0
+      },
+      "spincrystal": {
+        "TP": 24,
+        "FP": 0,
+        "TN": 72,
+        "FN": 0
+      }
+    }
+  },
+  "errors": []
+}

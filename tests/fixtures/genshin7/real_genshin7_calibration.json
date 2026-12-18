@@ -1,0 +1,37 @@
+{
+  "description": "Real Genshin Impact 7.0 Snezhnaya (BV1BMgj6MEz4 P02) calibration samples against official MiHoYo 2026 Map v2 (P0).",
+  "map_patch": {
+    "file": "real_snezhnaya_patch_1024.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "full_map_offset": [
+      0,
+      3840
+    ],
+    "pixels_per_meter": 2.0
+  },
+  "minimap_sample_75s": {
+    "file_inner140": "minimap_140_p02_75s.png",
+    "file_full184": "minimap_184_p02_75s.png",
+    "true_pos_in_patch": [
+      503.0,
+      626.0
+    ],
+    "true_pos_in_full_map": [
+      503.0,
+      4466.0
+    ],
+    "video_scale_640x360_enlarged": 1.65,
+    "estimated_live_1080p_scale_240x240": 1.43,
+    "observed_real_world_findings": [
+      "Player arrow in real Genshin 7.0 minimap is BRIGHT CYAN (B>200, G>180, R<90), NOT white -> R3 preprocess.cpp heading=None and did not mask cyan arrow.",
+      "Minimap contains bright white 4-point Oculus star and white Teleport Waypoint icon -> R3 dynamic_icon only masked yellow circles, lowering real NCC.",
+      "Official MiHoYo web map contains diagonal peach/orange region boundary lines absent in-game.",
+      "On this verified real frame, inner140 at scale=1.65 scored local=0.6143 (x=502.91, y=4465.50 — <0.5px error!), while global() rejected it due to strict 0.67/0.75 + FAST/BRIEF inliers threshold.",
+      "Real Genshin 7.0 F-interaction chest icon (real_prompt_chest_300x120.png) is CRISP WHITE on dark translucent bar (NOT warm gold!).",
+      "Real Genshin 7.0 chest loot toast (real_loot_chest_300x200.png) shows violet-pink Primogem star, purple EXP bar, light-blue Cryo Sigil (冰之印), and gold Mora coin."
+    ]
+  }
+}

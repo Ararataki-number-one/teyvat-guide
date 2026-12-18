@@ -1,0 +1,5 @@
+Mixed P02 6 real images / 5 covered segments / 27 exact endpoints / 5 legs without in-window samples; series=436; 10000 CPU grid queries only (not GPU): p50_us=0.713 p95_us=1.11 p99_us=1.334 max_examined=66 max_other=33 capped=0 total=117627 warm C++ new=0
+48 DPI/client combinations, single-row strip, left stack, 4 moods and 55m/25m split passed
+default, native launcher save, tray round trip, type check and unrelated keys passed
+startup/remote/cross, fresh layer, anchor latch, corridor, exact temporal cuts, F9/F10/undo passed
+P04/P07 badges, map/layer/realm/distance, skipped, completed, absent, toggle, P change passed

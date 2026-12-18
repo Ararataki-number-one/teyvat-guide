@@ -1,0 +1,427 @@
+{
+  "data": "Procedurally drawn crops. No game assets, synthetic only, NOT event rates.",
+  "task": "Binary prefilter; event decisions require separate native shape, subtype and temporal gates.",
+  "feature_order": [
+    "white",
+    "gold",
+    "dark",
+    "edge_x",
+    "edge_y",
+    "chroma",
+    "bright",
+    "mean_y",
+    "left_ink",
+    "mid_ink",
+    "right_ink",
+    "top_ink",
+    "mid_y_ink",
+    "bottom_ink",
+    "ink_rows",
+    "ink_cols"
+  ],
+  "base_seed": 1459061,
+  "heads": {
+    "interaction": {
+      "partitions": {
+        "train": {
+          "seed": 1459061,
+          "n_per_class": 384,
+          "samples": 4608
+        },
+        "calibration": {
+          "seed": 1459062,
+          "n_per_class": 160,
+          "samples": 1920
+        },
+        "holdout": {
+          "seed": 1459063,
+          "n_per_class": 128,
+          "samples": 1536
+        }
+      },
+      "selected": {
+        "l2": 1.0,
+        "sparse_positive_cost": 8.0,
+        "target_min_recall": 0.945,
+        "calibration_min_recall": 0.95,
+        "calibration_fpr": 0.26
+      },
+      "weights": [
+        -77,
+        -127,
+        -9,
+        -85,
+        98,
+        107,
+        35,
+        -36,
+        54,
+        70,
+        33,
+        -6,
+        -57,
+        29,
+        33,
+        -34
+      ],
+      "bias": -1479,
+      "threshold": -108,
+      "int8_scale": 1782.81440838,
+      "calibration": {
+        "samples": 1920,
+        "by_class": {
+          "chest": {
+            "accept": 156,
+            "reject": 4,
+            "expected_accept": true
+          },
+          "investigate": {
+            "accept": 152,
+            "reject": 8,
+            "expected_accept": true
+          },
+          "wingdrop": {
+            "accept": 156,
+            "reject": 4,
+            "expected_accept": true
+          },
+          "button": {
+            "accept": 159,
+            "reject": 1,
+            "expected_accept": true
+          },
+          "blueprint": {
+            "accept": 158,
+            "reject": 2,
+            "expected_accept": true
+          },
+          "mora": {
+            "accept": 158,
+            "reject": 2,
+            "expected_accept": true
+          },
+          "spincrystal": {
+            "accept": 157,
+            "reject": 3,
+            "expected_accept": true
+          },
+          "flower": {
+            "accept": 27,
+            "reject": 133,
+            "expected_accept": false
+          },
+          "npc": {
+            "accept": 121,
+            "reject": 39,
+            "expected_accept": false
+          },
+          "ore": {
+            "accept": 16,
+            "reject": 144,
+            "expected_accept": false
+          },
+          "bright_noise": {
+            "accept": 29,
+            "reject": 131,
+            "expected_accept": false
+          },
+          "snow_text": {
+            "accept": 15,
+            "reject": 145,
+            "expected_accept": false
+          }
+        },
+        "confusion": {
+          "TP": 1096,
+          "FP": 208,
+          "TN": 592,
+          "FN": 24
+        },
+        "precision": 0.840491,
+        "recall": 0.978571,
+        "float_to_integer_decision_flips": 1
+      },
+      "holdout": {
+        "samples": 1536,
+        "by_class": {
+          "chest": {
+            "accept": 122,
+            "reject": 6,
+            "expected_accept": true
+          },
+          "investigate": {
+            "accept": 117,
+            "reject": 11,
+            "expected_accept": true
+          },
+          "wingdrop": {
+            "accept": 126,
+            "reject": 2,
+            "expected_accept": true
+          },
+          "button": {
+            "accept": 128,
+            "reject": 0,
+            "expected_accept": true
+          },
+          "blueprint": {
+            "accept": 128,
+            "reject": 0,
+            "expected_accept": true
+          },
+          "mora": {
+            "accept": 125,
+            "reject": 3,
+            "expected_accept": true
+          },
+          "spincrystal": {
+            "accept": 124,
+            "reject": 4,
+            "expected_accept": true
+          },
+          "flower": {
+            "accept": 6,
+            "reject": 122,
+            "expected_accept": false
+          },
+          "npc": {
+            "accept": 99,
+            "reject": 29,
+            "expected_accept": false
+          },
+          "ore": {
+            "accept": 33,
+            "reject": 95,
+            "expected_accept": false
+          },
+          "bright_noise": {
+            "accept": 20,
+            "reject": 108,
+            "expected_accept": false
+          },
+          "snow_text": {
+            "accept": 5,
+            "reject": 123,
+            "expected_accept": false
+          }
+        },
+        "confusion": {
+          "TP": 870,
+          "FP": 163,
+          "TN": 477,
+          "FN": 26
+        },
+        "precision": 0.842207,
+        "recall": 0.970982,
+        "float_to_integer_decision_flips": 1
+      }
+    },
+    "loot": {
+      "partitions": {
+        "train": {
+          "seed": 1459161,
+          "n_per_class": 384,
+          "samples": 4992
+        },
+        "calibration": {
+          "seed": 1459162,
+          "n_per_class": 160,
+          "samples": 2080
+        },
+        "holdout": {
+          "seed": 1459163,
+          "n_per_class": 128,
+          "samples": 1664
+        }
+      },
+      "selected": {
+        "l2": 1.0,
+        "sparse_positive_cost": 8.0,
+        "target_min_recall": 0.97,
+        "calibration_min_recall": 0.975,
+        "calibration_fpr": 0.45375
+      },
+      "weights": [
+        49,
+        39,
+        0,
+        4,
+        -3,
+        127,
+        0,
+        3,
+        -5,
+        10,
+        4,
+        -20,
+        -14,
+        -27,
+        -4,
+        -11
+      ],
+      "bias": -273,
+      "threshold": -75,
+      "int8_scale": 260.42446251,
+      "calibration": {
+        "samples": 2080,
+        "by_class": {
+          "chest": {
+            "accept": 160,
+            "reject": 0,
+            "expected_accept": true
+          },
+          "investigate": {
+            "accept": 156,
+            "reject": 4,
+            "expected_accept": true
+          },
+          "oculus": {
+            "accept": 157,
+            "reject": 3,
+            "expected_accept": true
+          },
+          "wingdrop": {
+            "accept": 159,
+            "reject": 1,
+            "expected_accept": true
+          },
+          "button": {
+            "accept": 158,
+            "reject": 2,
+            "expected_accept": true
+          },
+          "blueprint": {
+            "accept": 157,
+            "reject": 3,
+            "expected_accept": true
+          },
+          "mora": {
+            "accept": 159,
+            "reject": 1,
+            "expected_accept": true
+          },
+          "spincrystal": {
+            "accept": 158,
+            "reject": 2,
+            "expected_accept": true
+          },
+          "flower": {
+            "accept": 154,
+            "reject": 6,
+            "expected_accept": false
+          },
+          "npc": {
+            "accept": 19,
+            "reject": 141,
+            "expected_accept": false
+          },
+          "ore": {
+            "accept": 93,
+            "reject": 67,
+            "expected_accept": false
+          },
+          "bright_noise": {
+            "accept": 82,
+            "reject": 78,
+            "expected_accept": false
+          },
+          "snow_text": {
+            "accept": 15,
+            "reject": 145,
+            "expected_accept": false
+          }
+        },
+        "confusion": {
+          "TP": 1264,
+          "FP": 363,
+          "TN": 437,
+          "FN": 16
+        },
+        "precision": 0.77689,
+        "recall": 0.9875,
+        "float_to_integer_decision_flips": 24
+      },
+      "holdout": {
+        "samples": 1664,
+        "by_class": {
+          "chest": {
+            "accept": 126,
+            "reject": 2,
+            "expected_accept": true
+          },
+          "investigate": {
+            "accept": 127,
+            "reject": 1,
+            "expected_accept": true
+          },
+          "oculus": {
+            "accept": 126,
+            "reject": 2,
+            "expected_accept": true
+          },
+          "wingdrop": {
+            "accept": 127,
+            "reject": 1,
+            "expected_accept": true
+          },
+          "button": {
+            "accept": 127,
+            "reject": 1,
+            "expected_accept": true
+          },
+          "blueprint": {
+            "accept": 127,
+            "reject": 1,
+            "expected_accept": true
+          },
+          "mora": {
+            "accept": 125,
+            "reject": 3,
+            "expected_accept": true
+          },
+          "spincrystal": {
+            "accept": 126,
+            "reject": 2,
+            "expected_accept": true
+          },
+          "flower": {
+            "accept": 122,
+            "reject": 6,
+            "expected_accept": false
+          },
+          "npc": {
+            "accept": 20,
+            "reject": 108,
+            "expected_accept": false
+          },
+          "ore": {
+            "accept": 76,
+            "reject": 52,
+            "expected_accept": false
+          },
+          "bright_noise": {
+            "accept": 65,
+            "reject": 63,
+            "expected_accept": false
+          },
+          "snow_text": {
+            "accept": 5,
+            "reject": 123,
+            "expected_accept": false
+          }
+        },
+        "confusion": {
+          "TP": 1011,
+          "FP": 288,
+          "TN": 352,
+          "FN": 13
+        },
+        "precision": 0.778291,
+        "recall": 0.987305,
+        "float_to_integer_decision_flips": 16
+      }
+    }
+  },
+  "fit": "R2 winter L2 logistic; per-class calibration targets then minimum false-acceptance",
+  "model_sha256": "f1ee551d4f178b27ddeff5dd4dbf3853589317025c00b36da1c3d262f6c45d73"
+}

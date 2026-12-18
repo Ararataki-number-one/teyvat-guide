@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "entrypoint": "launcher.py --no-browser",
+  "transport": "capability-bound loopback HTTP",
+  "native": "portable C++ catalog using SQLite WAL",
+  "available_main_parts": 28,
+  "listed_main_parts": 28,
+  "official_total": 725,
+  "category_totals": {
+    "chest": 407,
+    "oculus": 145,
+    "wingdrop": 42,
+    "mora": 113,
+    "spincrystal": 18
+  },
+  "official_seeded": 1,
+  "stale_pin_revision_rejected": true,
+  "wrong_source_revision_rejected": true,
+  "unguarded_reset_rejected": true,
+  "official_completed_after_reset": 0,
+  "p02_completed_unchanged": 27,
+  "all_part_counts_unchanged": true,
+  "route_sql_rows_and_focus_unchanged": true,
+  "foreign_map_row_preserved": true,
+  "disposable_progress": true,
+  "chromium_rendered": false,
+  "win32_executed": false
+}

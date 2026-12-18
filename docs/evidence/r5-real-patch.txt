@@ -1,0 +1,8 @@
+real static crops: white_chest=1 rose=354 violet=687 text_bands=6
+controlled episodes: 1 fresh rose row marked; NPC, one-frame, actual burst, old, missing all vetoed
+patch size=140 configured=1.65000 search=0 status=2 center=503.02169,625.23108 error_px=0.76922 ncc=0.81326 scale=1.65000 heading=26.64701 first_global_ms=10.11151
+patch size=140 configured=1.43000 search=1 status=2 center=503.09820,625.03782 error_px=0.96718 ncc=0.82303 scale=1.65880 heading=26.64701 first_global_ms=14.03935
+patch size=184 configured=1.65000 search=0 status=2 center=502.91561,625.22096 error_px=0.78360 ncc=0.78099 scale=1.65000 heading=26.64701 first_global_ms=8.74873
+patch size=184 configured=1.43000 search=1 status=2 center=503.00354,624.95171 error_px=1.04829 ncc=0.79104 scale=1.65880 heading=26.64701 first_global_ms=19.60838
+patch snow_keep=11548 black/white, mirrored, snow all GT_LOST
+wrong atlas, duplicate layers: all GT_LOST

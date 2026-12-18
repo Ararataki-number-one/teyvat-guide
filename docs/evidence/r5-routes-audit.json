@@ -1,0 +1,61 @@
+{
+  "main_parts_structurally_valid": 28,
+  "user_supplied_video_route_files": 28,
+  "main_parts_confirmed_in_game": 0,
+  "total_candidates": 448,
+  "total_waypoints": 1922,
+  "total_recorded_segments": 251,
+  "reviewed_marker_count": 0,
+  "total_thumbnail_entries": 448,
+  "thumbnail_distinct_bytes": 413,
+  "atlas_sha256": "98d251e4ba02c3b7ae605e4da00f2bfc20755cea7ebaa52c01652ce3939025db",
+  "collection_kinds": {
+    "chest": 265,
+    "oculus": 80,
+    "mora": 72,
+    "wingdrop": 29,
+    "spincrystal": 2
+  },
+  "title_counts_by_kind": {
+    "chest": 346,
+    "oculus": 139,
+    "button": 140,
+    "blueprint": 9,
+    "wingdrop": 58
+  },
+  "P02_75s_supplied_anchor": {
+    "xy": [
+      503.0,
+      4466.0
+    ],
+    "bracketing_waypoints": [
+      {
+        "x": 3064.0,
+        "y": 1170.0,
+        "layer": 0,
+        "segment": 0,
+        "t": 74.0
+      },
+      {
+        "x": 3066.0,
+        "y": 1158.0,
+        "layer": 0,
+        "segment": 0,
+        "t": 76.0
+      }
+    ],
+    "distance_of_waypoints_px": [
+      4174.007307133039,
+      4184.714207684917
+    ]
+  },
+  "p02_chests": {
+    "observed_candidates": 14,
+    "expected_by_title": 19
+  },
+  "p12_chests": {
+    "observed_candidates": 3,
+    "expected_by_title": 16
+  },
+  "note": "Files passed decoding, coordinates/bounds and hash checks. That does not confirm event-level alignment or complete collection coverage. Thumbnail bytes repeated across some observations are not alone proof of bad coordinates."
+}

@@ -1,0 +1,438 @@
+{
+  "data": "Synthetic only; no live game claims. Regression cases are not held-out sensitivity.",
+  "model_sha256": "92d8f05a0e5616c9c2d11b38a1ea3c59ba5a7b7d6c01cc45e0149878fe9e6fcb",
+  "built_in_checked": true,
+  "golden": 25,
+  "regression": {
+    "confusion": {
+      "TP": 24,
+      "FP": 0,
+      "TN": 92,
+      "FN": 0
+    },
+    "by_class": {
+      "chest": {
+        "TP": 8,
+        "FP": 0,
+        "TN": 36,
+        "FN": 0
+      },
+      "oculus": {
+        "TP": 8,
+        "FP": 0,
+        "TN": 20,
+        "FN": 0
+      },
+      "investigate": {
+        "TP": 8,
+        "FP": 0,
+        "TN": 36,
+        "FN": 0
+      }
+    },
+    "mismatches": []
+  },
+  "stress": {
+    "interaction": {
+      "V1": {
+        "confusion": {
+          "TP": 147,
+          "FP": 25,
+          "TN": 487,
+          "FN": 109
+        },
+        "classes": {
+          "chest": {
+            "accept": 128,
+            "reject": 0
+          },
+          "investigate": {
+            "accept": 19,
+            "reject": 109
+          },
+          "flower": {
+            "accept": 0,
+            "reject": 128
+          },
+          "ore": {
+            "accept": 0,
+            "reject": 128
+          },
+          "npc": {
+            "accept": 22,
+            "reject": 106
+          },
+          "bright_noise": {
+            "accept": 3,
+            "reject": 125
+          }
+        }
+      },
+      "V2": {
+        "confusion": {
+          "TP": 207,
+          "FP": 57,
+          "TN": 455,
+          "FN": 49
+        },
+        "classes": {
+          "chest": {
+            "accept": 128,
+            "reject": 0
+          },
+          "investigate": {
+            "accept": 79,
+            "reject": 49
+          },
+          "flower": {
+            "accept": 6,
+            "reject": 122
+          },
+          "ore": {
+            "accept": 0,
+            "reject": 128
+          },
+          "npc": {
+            "accept": 43,
+            "reject": 85
+          },
+          "bright_noise": {
+            "accept": 8,
+            "reject": 120
+          }
+        }
+      }
+    },
+    "loot": {
+      "V1": {
+        "confusion": {
+          "TP": 191,
+          "FP": 20,
+          "TN": 492,
+          "FN": 193
+        },
+        "classes": {
+          "chest": {
+            "accept": 97,
+            "reject": 31
+          },
+          "oculus": {
+            "accept": 34,
+            "reject": 94
+          },
+          "investigate": {
+            "accept": 60,
+            "reject": 68
+          },
+          "flower": {
+            "accept": 18,
+            "reject": 110
+          },
+          "ore": {
+            "accept": 0,
+            "reject": 128
+          },
+          "npc": {
+            "accept": 0,
+            "reject": 128
+          },
+          "bright_noise": {
+            "accept": 2,
+            "reject": 126
+          }
+        }
+      },
+      "V2": {
+        "confusion": {
+          "TP": 199,
+          "FP": 27,
+          "TN": 485,
+          "FN": 185
+        },
+        "classes": {
+          "chest": {
+            "accept": 98,
+            "reject": 30
+          },
+          "oculus": {
+            "accept": 44,
+            "reject": 84
+          },
+          "investigate": {
+            "accept": 57,
+            "reject": 71
+          },
+          "flower": {
+            "accept": 21,
+            "reject": 107
+          },
+          "ore": {
+            "accept": 0,
+            "reject": 128
+          },
+          "npc": {
+            "accept": 0,
+            "reject": 128
+          },
+          "bright_noise": {
+            "accept": 6,
+            "reject": 122
+          }
+        }
+      }
+    }
+  },
+  "mixed": {
+    "interaction": {
+      "V1": {
+        "confusion": {
+          "TP": 262,
+          "FP": 16,
+          "TN": 752,
+          "FN": 122
+        },
+        "classes": {
+          "chest": {
+            "accept": 192,
+            "reject": 0
+          },
+          "investigate": {
+            "accept": 70,
+            "reject": 122
+          },
+          "flower": {
+            "accept": 0,
+            "reject": 192
+          },
+          "ore": {
+            "accept": 0,
+            "reject": 192
+          },
+          "npc": {
+            "accept": 15,
+            "reject": 177
+          },
+          "bright_noise": {
+            "accept": 1,
+            "reject": 191
+          }
+        }
+      },
+      "V2": {
+        "confusion": {
+          "TP": 313,
+          "FP": 94,
+          "TN": 674,
+          "FN": 71
+        },
+        "classes": {
+          "chest": {
+            "accept": 192,
+            "reject": 0
+          },
+          "investigate": {
+            "accept": 121,
+            "reject": 71
+          },
+          "flower": {
+            "accept": 15,
+            "reject": 177
+          },
+          "ore": {
+            "accept": 0,
+            "reject": 192
+          },
+          "npc": {
+            "accept": 65,
+            "reject": 127
+          },
+          "bright_noise": {
+            "accept": 14,
+            "reject": 178
+          }
+        }
+      }
+    },
+    "loot": {
+      "V1": {
+        "confusion": {
+          "TP": 301,
+          "FP": 35,
+          "TN": 733,
+          "FN": 275
+        },
+        "classes": {
+          "chest": {
+            "accept": 141,
+            "reject": 51
+          },
+          "oculus": {
+            "accept": 57,
+            "reject": 135
+          },
+          "investigate": {
+            "accept": 103,
+            "reject": 89
+          },
+          "flower": {
+            "accept": 33,
+            "reject": 159
+          },
+          "ore": {
+            "accept": 0,
+            "reject": 192
+          },
+          "npc": {
+            "accept": 1,
+            "reject": 191
+          },
+          "bright_noise": {
+            "accept": 1,
+            "reject": 191
+          }
+        }
+      },
+      "V2": {
+        "confusion": {
+          "TP": 326,
+          "FP": 76,
+          "TN": 692,
+          "FN": 250
+        },
+        "classes": {
+          "chest": {
+            "accept": 150,
+            "reject": 42
+          },
+          "oculus": {
+            "accept": 86,
+            "reject": 106
+          },
+          "investigate": {
+            "accept": 90,
+            "reject": 102
+          },
+          "flower": {
+            "accept": 54,
+            "reject": 138
+          },
+          "ore": {
+            "accept": 4,
+            "reject": 188
+          },
+          "npc": {
+            "accept": 8,
+            "reject": 184
+          },
+          "bright_noise": {
+            "accept": 10,
+            "reject": 182
+          }
+        }
+      }
+    }
+  },
+  "temporal_challenge": {
+    "confusion": {
+      "TP": 23,
+      "FP": 0,
+      "TN": 96,
+      "FN": 49
+    },
+    "by_class": {
+      "chest": {
+        "TP": 13,
+        "FP": 0,
+        "TN": 0,
+        "FN": 11
+      },
+      "oculus": {
+        "TP": 3,
+        "FP": 0,
+        "TN": 0,
+        "FN": 21
+      },
+      "investigate": {
+        "TP": 7,
+        "FP": 0,
+        "TN": 0,
+        "FN": 17
+      },
+      "flower": {
+        "TP": 0,
+        "FP": 0,
+        "TN": 24,
+        "FN": 0
+      },
+      "ore": {
+        "TP": 0,
+        "FP": 0,
+        "TN": 24,
+        "FN": 0
+      },
+      "npc": {
+        "TP": 0,
+        "FP": 0,
+        "TN": 24,
+        "FN": 0
+      },
+      "bright_noise": {
+        "TP": 0,
+        "FP": 0,
+        "TN": 24,
+        "FN": 0
+      }
+    },
+    "mismatches": [
+      "01/chest/challenge",
+      "04/chest/challenge",
+      "05/chest/challenge",
+      "09/chest/challenge",
+      "10/chest/challenge",
+      "15/chest/challenge",
+      "16/chest/challenge",
+      "17/chest/challenge",
+      "20/chest/challenge",
+      "21/chest/challenge",
+      "22/chest/challenge",
+      "00/oculus/challenge",
+      "01/oculus/challenge",
+      "02/oculus/challenge",
+      "03/oculus/challenge",
+      "04/oculus/challenge",
+      "05/oculus/challenge",
+      "06/oculus/challenge",
+      "07/oculus/challenge",
+      "08/oculus/challenge",
+      "09/oculus/challenge",
+      "10/oculus/challenge",
+      "13/oculus/challenge",
+      "14/oculus/challenge",
+      "15/oculus/challenge",
+      "16/oculus/challenge",
+      "17/oculus/challenge",
+      "18/oculus/challenge",
+      "19/oculus/challenge",
+      "20/oculus/challenge",
+      "21/oculus/challenge",
+      "22/oculus/challenge",
+      "01/investigate/challenge",
+      "02/investigate/challenge",
+      "03/investigate/challenge",
+      "04/investigate/challenge",
+      "05/investigate/challenge",
+      "09/investigate/challenge",
+      "11/investigate/challenge",
+      "13/investigate/challenge",
+      "14/investigate/challenge",
+      "16/investigate/challenge",
+      "17/investigate/challenge",
+      "18/investigate/challenge",
+      "19/investigate/challenge",
+      "20/investigate/challenge",
+      "21/investigate/challenge",
+      "22/investigate/challenge",
+      "23/investigate/challenge"
+    ]
+  }
+}

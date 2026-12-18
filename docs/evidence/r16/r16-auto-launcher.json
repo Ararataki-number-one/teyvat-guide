@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "scope": "Linux loopback + shared native policy/persistence, no Windows or game",
+  "geometry": "28 verified V4 route.json files, test archives",
+  "fresh_process_launches": 5,
+  "states": [
+    "off->core",
+    "core->all",
+    "all->off",
+    "off->all",
+    "one changed route => manual-only"
+  ],
+  "unrelated_settings_preserved": true,
+  "progress_db_created": false
+}

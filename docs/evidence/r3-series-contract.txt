@@ -1,0 +1,1 @@
+series contract: validated reference data, 5 invalid-manifest rejections, null metadata accepted

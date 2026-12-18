@@ -1,0 +1,104 @@
+{
+  "artifact": "BV1BMgj6MEz4 P02-P29 supplied candidate routes",
+  "source_manifest_sha256": "06d2cfa62c8a43a0ed55e8f187845962042dedef4b36875d7bc885279a17f9a2",
+  "source_png_sha256": "b9a4f546eb0d5994620ddd6cfbf038c3a000fc0c8addc2a7f0868953a568b8e6",
+  "manifest_changes": {
+    "default_scale": 1.43,
+    "evidence": "user_supplied_learned_routes_unreviewed",
+    "review_status": "unreviewed",
+    "auto_mark_allowed": false
+  },
+  "manifest_sha256": "bde14eb0dc17154b9d484c6ef71077612d6da5031deb7c3425b86bbfc4e5a9de",
+  "atlas_sha256": "98d251e4ba02c3b7ae605e4da00f2bfc20755cea7ebaa52c01652ce3939025db",
+  "atlas_bytes": 103068132,
+  "map_info": [
+    7936,
+    4864,
+    1,
+    2.0
+  ],
+  "metadata_only": [
+    1,
+    30,
+    31
+  ],
+  "validation": {
+    "valid": true,
+    "parts": 31,
+    "verified_routes": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+    ],
+    "map_verified": true
+  },
+  "native": "SERIES OK bvid=BV1BMgj6MEz4 parts=31 compiled=28 metadata_only=3 points=448 waypoints=1922 thumbnails=448 map_validated=yes",
+  "totals": {
+    "segments": 251,
+    "waypoints": 1922,
+    "points": 448,
+    "thumbnails": 448,
+    "reviewed": 0,
+    "outside_segment_time": 48
+  },
+  "distinct_thumbnail_payloads": 413,
+  "actual_candidates": {
+    "chest": 265,
+    "oculus": 80,
+    "mora": 72,
+    "wingdrop": 29,
+    "spincrystal": 2
+  },
+  "main_title_counts": {
+    "chest": 346,
+    "oculus": 139,
+    "button": 140,
+    "blueprint": 9,
+    "wingdrop": 58
+  },
+  "calibration_75s_xy": [
+    503,
+    4466
+  ],
+  "p02_adjacent_samples": [
+    {
+      "second": 74,
+      "x": 3064.0,
+      "y": 1170.0,
+      "distance_px_to_75s_sample": 4174.01
+    },
+    {
+      "second": 76,
+      "x": 3066.0,
+      "y": 1158.0,
+      "distance_px_to_75s_sample": 4184.71
+    }
+  ],
+  "field_verified_routes": 0,
+  "warning": "Structural checks only. P02 coordinates near 75s conflict with calibration. Candidate progress is not completeness, manual review or proof of collection."
+}

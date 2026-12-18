@@ -1,0 +1,1 @@
+PASS Chromium 143.0.7499.0: standalone/embedded, themes + persistence, edit/drag/delete/add/undo, layers, export/drop re-import, CRC rejection, no network, CSP blocks injected script, eight viewport widths; Python {'valid': True, 'map': 'synthetic.gmap', 'waypoints': 10, 'points': 2, 'thumbnails': 2, 'map_verified': True}

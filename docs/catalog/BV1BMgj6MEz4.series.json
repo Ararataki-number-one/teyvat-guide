@@ -1,0 +1,2070 @@
+{
+  "format_version": 1,
+  "bvid": "BV1BMgj6MEz4",
+  "title": "【原神一条龙全收集】至冬7.0(成就数345/冰神瞳140/摩拉120/影生翼滴58)古兽冰原+焰羽谷+永凝冻土+霜殛寒峰+白桦雪藏地/玉帛/原神7.0一条龙",
+  "parts": [
+    {
+      "part": 1,
+      "title": "同步开图主线&家具食谱汇总 神瞳1 摩拉1",
+      "role": "summary",
+      "route": null,
+      "status": "metadata_only",
+      "expected": {
+        "ranges": {
+          "oculus": [
+            1,
+            1
+          ],
+          "mora": [
+            1,
+            1
+          ]
+        },
+        "counts": {
+          "oculus": 1,
+          "mora": 1
+        },
+        "ids": {
+          "oculus": [
+            1
+          ],
+          "mora": [
+            1
+          ]
+        },
+        "quests": [],
+        "realms": [],
+        "label": "同步开图主线&家具食谱汇总"
+      },
+      "cid": 42187883753,
+      "duration": 43
+    },
+    {
+      "part": 2,
+      "title": "巡猎者木屋 共19个(1-19)成就数18 神瞳2-8 纹路精巧的纽扣1-8 枪械蓝图1【雪原上的猎手】【影域的遗留】",
+      "role": "main",
+      "route": null,
+      "status": "metadata_only",
+      "expected": {
+        "ranges": {
+          "chest": [
+            1,
+            19
+          ],
+          "oculus": [
+            2,
+            8
+          ],
+          "button": [
+            1,
+            8
+          ],
+          "blueprint": [
+            1,
+            1
+          ]
+        },
+        "counts": {
+          "chest": 19,
+          "oculus": 7,
+          "button": 8,
+          "blueprint": 1
+        },
+        "ids": {
+          "chest": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ],
+          "oculus": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "button": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "blueprint": [
+            1
+          ]
+        },
+        "quests": [
+          "雪原上的猎手",
+          "影域的遗留"
+        ],
+        "realms": [],
+        "label": "巡猎者木屋",
+        "achievement_count": 18
+      },
+      "cid": 40865169765,
+      "duration": 1194
+    },
+    {
+      "part": 3,
+      "title": "凝露镇(1) 共7个(20-26)成就数25 神瞳9-15 影生翼滴1-7 枪械蓝图2 影域1【时常于水波之下】",
+      "role": "main",
+      "route": null,
+      "status": "metadata_only",
+      "expected": {
+        "ranges": {
+          "chest": [
+            20,
+            26
+          ],
+          "oculus": [
+            9,
+            15
+          ],
+          "wingdrop": [
+            1,
+            7
+          ],
+          "blueprint": [
+            2,
+            2
+          ]
+        },
+        "counts": {
+          "chest": 7,
+          "oculus": 7,
+          "wingdrop": 7,
+          "blueprint": 1
+        },
+        "ids": {
+          "chest": [
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26
+          ],
+          "oculus": [
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "wingdrop": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "blueprint": [
+            2
+          ]
+        },
+        "quests": [
+          "时常于水波之下"
+        ],
+        "realms": [
+          1
+        ],
+        "label": "凝露镇(1)",
+        "achievement_count": 25
+      },
+      "cid": 40853573523,
+      "duration": 838
+    },
+    {
+      "part": 4,
+      "title": "凝露镇(2) 共20个(27-46)成就数45 神瞳16-19 纹路精巧的纽扣9-27",
+      "role": "main",
+      "route": null,
+      "status": "metadata_only",
+      "expected": {
+        "ranges": {
+          "chest": [
+            27,
+            46
+          ],
+          "oculus": [
+            16,
+            19
+          ],
+          "button": [
+            9,
+            27
+          ]
+        },
+        "counts": {
+          "chest": 20,
+          "oculus": 4,
+          "button": 19
+        },
+        "ids": {
+          "chest": [
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46
+          ],
+          "oculus": [
+            16,
+            17,
+            18,
+            19
+          ],
+          "button": [
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27
+          ]
+        },
+        "quests": [],
+        "realms": [],
+        "label": "凝露镇(2)",
+        "achievement_count": 45
+      },
+      "cid": 40865107333,
+      "duration": 1070
+    },
+    {
+      "part": 5,
+      "title": "凝露镇(3) 共20个(47-66)成就数65 神瞳20-23 影生翼滴8-12 纹路精巧的纽扣28-43 枪械蓝图3 影域2",
+      "role": "main",
+      "route": null,
+      "status": "metadata_only",
+      "expected": {
+        "ranges": {
+          "chest": [
+            47,
+            66
+          ],
+          "oculus": [
+            20,
+            23
+          ],
+          "wingdrop": [
+            8,
+            12
+          ],
+          "button": [
+            28,
+            43
+          ],
+          "blueprint": [
+            3,
+            3
+          ]
+        },
+        "counts": {
+          "chest": 20,
+          "oculus": 4,
+          "wingdrop": 5,
+          "button": 16,
+          "blueprint": 1
+        },
+        "ids": {
+          "chest": [
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66
+          ],
+          "oculus": [
+            20,
+            21,
+            22,
+            23
+          ],
+          "wingdrop": [
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "button": [
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43
+          ],
+          "blueprint": [
+            3
+          ]
+        },
+        "quests": [],
+        "realms": [
+          2
+        ],
+        "label": "凝露镇(3)",
+        "achievement_count": 65
+      },
+      "cid": 40865696093,
+      "duration": 1103
+    },
+    {
+      "part": 6,
+      "title": "凝露镇(4) 共13个(67-79)成就数78 神瞳24-28 纹路精巧的纽扣44-59",
+      "role": "main",
+      "route": null,
+      "status": "metadata_only",
+      "expected": {
+        "ranges": {
+          "chest": [
+            67,
+            79
+          ],
+          "oculus": [
+            24,
+            28
+          ],
+          "button": [
+            44,
+            59
+          ]
+        },
+        "counts": {
+          "chest": 13,
+          "oculus": 5,
+          "button": 16
+        },
+        "ids": {
+          "chest": [
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79
+          ],
+          "oculus": [
+            24,
+            25,
+            26,
+            27,
+            28
+          ],
+          "button": [
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59
+          ]
+        },
+        "quests": [],
+        "realms": [],
+        "label": "凝露镇(4)",
+        "achievement_count": 78
+      },
+      "cid": 40869233541,
+      "duration": 907
+    },
+    {
+      "part": 7,
+      "title": "彩冰镇(1) 共9个(80-88)成就数87 神瞳29-31 影生翼滴13-15 枪械蓝图4 影域3【伟大的心锁于纤细之链】",
+      "role": "main",
+      "route": null,
+      "status": "metadata_only",
+      "expected": {
+        "ranges": {
+          "chest": [
+            80,
+            88
+          ],
+          "oculus": [
+            29,
+            31
+          ],
+          "wingdrop": [
+            13,
+            15
+          ],
+          "blueprint": [
+            4,
+            4
+          ]
+        },
+        "counts": {
+          "chest": 9,
+          "oculus": 3,
+          "wingdrop": 3,
+          "blueprint": 1
+        },
+        "ids": {
+          "chest": [
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88
+          ],
+          "oculus": [
+            29,
+            30,
+            31
+          ],
+          "wingdrop": [
+            13,
+            14,
+            15
+          ],
+          "blueprint": [
+            4
+          ]
+        },
+        "quests": [
+          "伟大的心锁于纤细之链"
+        ],
+        "realms": [
+          3
+        ],
+        "label": "彩冰镇(1)",
+        "achievement_count": 87
+      },
+      "cid": 40873887991,
+      "duration": 853
+    },
+    {
+      "part": 8,
+      "title": "彩冰镇(2) 共9个(89-97)成就数96 神瞳32-38 纹路精巧的纽扣60-64【简单零工】",
+      "role": "main",
+      "route": null,
+      "status": "metadata_only",
+      "expected": {
+        "ranges": {
+          "chest": [
+            89,
+            97
+          ],
+          "oculus": [
+            32,
+            38
+          ],
+          "button": [
+            60,
+            64
+          ]
+        },
+        "counts": {
+          "chest": 9,
+          "oculus": 7,
+          "button": 5
+        },
+        "ids": {
+          "chest": [
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97
+          ],
+          "oculus": [
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38
+          ],
+          "button": [
+            60,
+            61,
+            62,
+            63,
+            64
+          ]
+        },
+        "quests": [
+          "简单零工"
+        ],
+        "realms": [],
+        "label": "彩冰镇(2)",
+        "achievement_count": 96
+      },
+      "cid": 40876247395,
+      "duration": 672
+    },
+    {
+      "part": 9,
+      "title": "彩冰镇(3) 共17个(98-114)成就数113 神瞳39-45【为寻一块冰镜的碎片】【如汐歌幽诉之地】【潮自回声】",
+      "role": "main",
+      "route": null,
+      "status": "metadata_only",
+      "expected": {
+        "ranges": {
+          "chest": [
+            98,
+            114
+          ],
+          "oculus": [
+            39,
+            45
+          ]
+        },
+        "counts": {
+          "chest": 17,
+          "oculus": 7
+        },
+        "ids": {
+          "chest": [
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "oculus": [
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45
+          ]
+        },
+        "quests": [
+          "为寻一块冰镜的碎片",
+          "如汐歌幽诉之地",
+          "潮自回声"
+        ],
+        "realms": [],
+        "label": "彩冰镇(3)",
+        "achievement_count": 113
+      },
+      "cid": 40877491294,
+      "duration": 1089
+    },
+    {
+      "part": 10,
+      "title": "赫斯珀利德斯之馆(1) 共13个(115-127)成就数126 神瞳46-48 纹路精巧的纽扣65-78",
+      "role": "main",
+      "route": null,
+      "status": "metadata_only",
+      "expected": {
+        "ranges": {
+          "chest": [
+            115,
+            127
+          ],
+          "oculus": [
+            46,
+            48
+          ],
+          "button": [
+            65,
+            78
+          ]
+        },
+        "counts": {
+          "chest": 13,
+          "oculus": 3,
+          "button": 14
+        },
+        "ids": {
+          "chest": [
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127
+          ],
+          "oculus": [
+            46,
+            47,
+            48
+          ],
+          "button": [
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78
+          ]
+        },
+        "quests": [],
+        "realms": [],
+        "label": "赫斯珀利德斯之馆(1)",
+        "achievement_count": 126
+      },
+      "cid": 40879393392,
+      "duration": 724
+    },
+    {
+      "part": 11,
+      "title": "赫斯珀利德斯之馆(2) 共15个(128-142)成就数141 神瞳49-51 纹路精巧的纽扣79-83",
+      "role": "main",
+      "route": null,
+      "status": "metadata_only",
+      "expected": {
+        "ranges": {
+          "chest": [
+            128,
+            142
+          ],
+          "oculus": [
+            49,
+            51
+          ],
+          "button": [
+            79,
+            83
+          ]
+        },
+        "counts": {
+          "chest": 15,
+          "oculus": 3,
+          "button": 5
+        },
+        "ids": {
+          "chest": [
+            128,
+            129,
+            130,
+            131,
+            132,
+            133,
+            134,
+            135,
+            136,
+            137,
+            138,
+            139,
+            140,
+            141,
+            142
+          ],
+          "oculus": [
+            49,
+            50,
+            51
+          ],
+          "button": [
+            79,
+            80,
+            81,
+            82,
+            83
+          ]
+        },
+        "quests": [],
+        "realms": [],
+        "label": "赫斯珀利德斯之馆(2)",
+        "achievement_count": 141
+      },
+      "cid": 40881753978,
+      "duration": 700
+    },
+    {
+      "part": 12,
+      "title": "赫斯珀利德斯之馆(3) 共16个(143-158)成就数157 神瞳52-58",
+      "role": "main",
+      "route": null,
+      "status": "metadata_only",
+      "expected": {
+        "ranges": {
+          "chest": [
+            143,
+            158
+          ],
+          "oculus": [
+            52,
+            58
+          ]
+        },
+        "counts": {
+          "chest": 16,
+          "oculus": 7
+        },
+        "ids": {
+          "chest": [
+            143,
+            144,
+            145,
+            146,
+            147,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153,
+            154,
+            155,
+            156,
+            157,
+            158
+          ],
+          "oculus": [
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58
+          ]
+        },
+        "quests": [],
+        "realms": [],
+        "label": "赫斯珀利德斯之馆(3)",
+        "achievement_count": 157
+      },
+      "cid": 40889157565,
+      "duration": 822
+    },
+    {
+      "part": 13,
+      "title": "霜精的村落 共11个(159-169)成就数168 神瞳59-62 纹路精巧的纽扣84-105【小小霜精大大烦恼】",
+      "role": "main",
+      "route": null,
+      "status": "metadata_only",
+      "expected": {
+        "ranges": {
+          "chest": [
+            159,
+            169
+          ],
+          "oculus": [
+            59,
+            62
+          ],
+          "button": [
+            84,
+            105
+          ]
+        },
+        "counts": {
+          "chest": 11,
+          "oculus": 4,
+          "button": 22
+        },
+        "ids": {
+          "chest": [
+            159,
+            160,
+            161,
+            162,
+            163,
+            164,
+            165,
+            166,
+            167,
+            168,
+            169
+          ],
+          "oculus": [
+            59,
+            60,
+            61,
+            62
+          ],
+          "button": [
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105
+          ]
+        },
+        "quests": [
+          "小小霜精大大烦恼"
+        ],
+        "realms": [],
+        "label": "霜精的村落",
+        "achievement_count": 168
+      },
+      "cid": 41068200697,
+      "duration": 1151
+    },
+    {
+      "part": 14,
+      "title": "海屑镇(1) 共13个(170-182)成就数181 神瞳63-64 纹路精巧的纽扣106-115",
+      "role": "main",
+      "route": null,
+      "status": "metadata_only",
+      "expected": {
+        "ranges": {
+          "chest": [
+            170,
+            182
+          ],
+          "oculus": [
+            63,
+            64
+          ],
+          "button": [
+            106,
+            115
+          ]
+        },
+        "counts": {
+          "chest": 13,
+          "oculus": 2,
+          "button": 10
+        },
+        "ids": {
+          "chest": [
+            170,
+            171,
+            172,
+            173,
+            174,
+            175,
+            176,
+            177,
+            178,
+            179,
+            180,
+            181,
+            182
+          ],
+          "oculus": [
+            63,
+            64
+          ],
+          "button": [
+            106,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115
+          ]
+        },
+        "quests": [],
+        "realms": [],
+        "label": "海屑镇(1)",
+        "achievement_count": 181
+      },
+      "cid": 41192915894,
+      "duration": 662
+    },
+    {
+      "part": 15,
+      "title": "海屑镇(2) 共17个(183-199)成就数198 神瞳65-70 纹路精巧的纽扣116-124【林场雪原】",
+      "role": "main",
+      "route": null,
+      "status": "metadata_only",
+      "expected": {
+        "ranges": {
+          "chest": [
+            183,
+            199
+          ],
+          "oculus": [
+            65,
+            70
+          ],
+          "button": [
+            116,
+            124
+          ]
+        },
+        "counts": {
+          "chest": 17,
+          "oculus": 6,
+          "button": 9
+        },
+        "ids": {
+          "chest": [
+            183,
+            184,
+            185,
+            186,
+            187,
+            188,
+            189,
+            190,
+            191,
+            192,
+            193,
+            194,
+            195,
+            196,
+            197,
+            198,
+            199
+          ],
+          "oculus": [
+            65,
+            66,
+            67,
+            68,
+            69,
+            70
+          ],
+          "button": [
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124
+          ]
+        },
+        "quests": [
+          "林场雪原"
+        ],
+        "realms": [],
+        "label": "海屑镇(2)",
+        "achievement_count": 198
+      },
+      "cid": 40889158339,
+      "duration": 708
+    },
+    {
+      "part": 16,
+      "title": "海屑镇(3) 共17个(200-216)成就数215 神瞳71-76 纹路精巧的纽扣125-128【沉船驶过,没有敲钟】【在回环的宁静中】",
+      "role": "main",
+      "route": null,
+      "status": "metadata_only",
+      "expected": {
+        "ranges": {
+          "chest": [
+            200,
+            216
+          ],
+          "oculus": [
+            71,
+            76
+          ],
+          "button": [
+            125,
+            128
+          ]
+        },
+        "counts": {
+          "chest": 17,
+          "oculus": 6,
+          "button": 4
+        },
+        "ids": {
+          "chest": [
+            200,
+            201,
+            202,
+            203,
+            204,
+            205,
+            206,
+            207,
+            208,
+            209,
+            210,
+            211,
+            212,
+            213,
+            214,
+            215,
+            216
+          ],
+          "oculus": [
+            71,
+            72,
+            73,
+            74,
+            75,
+            76
+          ],
+          "button": [
+            125,
+            126,
+            127,
+            128
+          ]
+        },
+        "quests": [
+          "沉船驶过,没有敲钟",
+          "在回环的宁静中"
+        ],
+        "realms": [],
+        "label": "海屑镇(3)",
+        "achievement_count": 215
+      },
+      "cid": 40898724037,
+      "duration": 970
+    },
+    {
+      "part": 17,
+      "title": "曙光车站(1) 共19个(217-235)成就数234 神瞳77-86 纹路精巧的纽扣129-135",
+      "role": "main",
+      "route": null,
+      "status": "metadata_only",
+      "expected": {
+        "ranges": {
+          "chest": [
+            217,
+            235
+          ],
+          "oculus": [
+            77,
+            86
+          ],
+          "button": [
+            129,
+            135
+          ]
+        },
+        "counts": {
+          "chest": 19,
+          "oculus": 10,
+          "button": 7
+        },
+        "ids": {
+          "chest": [
+            217,
+            218,
+            219,
+            220,
+            221,
+            222,
+            223,
+            224,
+            225,
+            226,
+            227,
+            228,
+            229,
+            230,
+            231,
+            232,
+            233,
+            234,
+            235
+          ],
+          "oculus": [
+            77,
+            78,
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86
+          ],
+          "button": [
+            129,
+            130,
+            131,
+            132,
+            133,
+            134,
+            135
+          ]
+        },
+        "quests": [],
+        "realms": [],
+        "label": "曙光车站(1)",
+        "achievement_count": 234
+      },
+      "cid": 40966488550,
+      "duration": 974
+    },
+    {
+      "part": 18,
+      "title": "曙光车站(2) 共10个(236-245)成就数244 神瞳87-93 影生翼滴16-23 纹路精巧的纽扣136-140 枪械蓝图5 影域4",
+      "role": "main",
+      "route": null,
+      "status": "metadata_only",
+      "expected": {
+        "ranges": {
+          "chest": [
+            236,
+            245
+          ],
+          "oculus": [
+            87,
+            93
+          ],
+          "wingdrop": [
+            16,
+            23
+          ],
+          "button": [
+            136,
+            140
+          ],
+          "blueprint": [
+            5,
+            5
+          ]
+        },
+        "counts": {
+          "chest": 10,
+          "oculus": 7,
+          "wingdrop": 8,
+          "button": 5,
+          "blueprint": 1
+        },
+        "ids": {
+          "chest": [
+            236,
+            237,
+            238,
+            239,
+            240,
+            241,
+            242,
+            243,
+            244,
+            245
+          ],
+          "oculus": [
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93
+          ],
+          "wingdrop": [
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23
+          ],
+          "button": [
+            136,
+            137,
+            138,
+            139,
+            140
+          ],
+          "blueprint": [
+            5
+          ]
+        },
+        "quests": [],
+        "realms": [
+          4
+        ],
+        "label": "曙光车站(2)",
+        "achievement_count": 244
+      },
+      "cid": 40902461593,
+      "duration": 789
+    },
+    {
+      "part": 19,
+      "title": "奥古洛夫镇(1) 共9个(246-254)成就数253 神瞳94-96 影生翼滴24-26 枪械蓝图6",
+      "role": "main",
+      "route": null,
+      "status": "metadata_only",
+      "expected": {
+        "ranges": {
+          "chest": [
+            246,
+            254
+          ],
+          "oculus": [
+            94,
+            96
+          ],
+          "wingdrop": [
+            24,
+            26
+          ],
+          "blueprint": [
+            6,
+            6
+          ]
+        },
+        "counts": {
+          "chest": 9,
+          "oculus": 3,
+          "wingdrop": 3,
+          "blueprint": 1
+        },
+        "ids": {
+          "chest": [
+            246,
+            247,
+            248,
+            249,
+            250,
+            251,
+            252,
+            253,
+            254
+          ],
+          "oculus": [
+            94,
+            95,
+            96
+          ],
+          "wingdrop": [
+            24,
+            25,
+            26
+          ],
+          "blueprint": [
+            6
+          ]
+        },
+        "quests": [],
+        "realms": [],
+        "label": "奥古洛夫镇(1)",
+        "achievement_count": 253
+      },
+      "cid": 40904166124,
+      "duration": 337
+    },
+    {
+      "part": 20,
+      "title": "奥古洛夫镇(2) 共16个(255-270)成就数269 神瞳97-100 影生翼滴27-31",
+      "role": "main",
+      "route": null,
+      "status": "metadata_only",
+      "expected": {
+        "ranges": {
+          "chest": [
+            255,
+            270
+          ],
+          "oculus": [
+            97,
+            100
+          ],
+          "wingdrop": [
+            27,
+            31
+          ]
+        },
+        "counts": {
+          "chest": 16,
+          "oculus": 4,
+          "wingdrop": 5
+        },
+        "ids": {
+          "chest": [
+            255,
+            256,
+            257,
+            258,
+            259,
+            260,
+            261,
+            262,
+            263,
+            264,
+            265,
+            266,
+            267,
+            268,
+            269,
+            270
+          ],
+          "oculus": [
+            97,
+            98,
+            99,
+            100
+          ],
+          "wingdrop": [
+            27,
+            28,
+            29,
+            30,
+            31
+          ]
+        },
+        "quests": [],
+        "realms": [],
+        "label": "奥古洛夫镇(2)",
+        "achievement_count": 269
+      },
+      "cid": 40905083285,
+      "duration": 671
+    },
+    {
+      "part": 21,
+      "title": "奥古洛夫镇(3) 共9个(271-279)成就数278 神瞳101-103 影生翼滴32-37",
+      "role": "main",
+      "route": null,
+      "status": "metadata_only",
+      "expected": {
+        "ranges": {
+          "chest": [
+            271,
+            279
+          ],
+          "oculus": [
+            101,
+            103
+          ],
+          "wingdrop": [
+            32,
+            37
+          ]
+        },
+        "counts": {
+          "chest": 9,
+          "oculus": 3,
+          "wingdrop": 6
+        },
+        "ids": {
+          "chest": [
+            271,
+            272,
+            273,
+            274,
+            275,
+            276,
+            277,
+            278,
+            279
+          ],
+          "oculus": [
+            101,
+            102,
+            103
+          ],
+          "wingdrop": [
+            32,
+            33,
+            34,
+            35,
+            36,
+            37
+          ]
+        },
+        "quests": [],
+        "realms": [],
+        "label": "奥古洛夫镇(3)",
+        "achievement_count": 278
+      },
+      "cid": 40966489627,
+      "duration": 344
+    },
+    {
+      "part": 22,
+      "title": "列车总站 共1个(280)成就数279 神瞳104-106【如迷宫囚禁她的奴仆】【为她所颂轻柔之歌】",
+      "role": "main",
+      "route": null,
+      "status": "metadata_only",
+      "expected": {
+        "ranges": {
+          "chest": [
+            280,
+            280
+          ],
+          "oculus": [
+            104,
+            106
+          ]
+        },
+        "counts": {
+          "chest": 1,
+          "oculus": 3
+        },
+        "ids": {
+          "chest": [
+            280
+          ],
+          "oculus": [
+            104,
+            105,
+            106
+          ]
+        },
+        "quests": [
+          "如迷宫囚禁她的奴仆",
+          "为她所颂轻柔之歌"
+        ],
+        "realms": [],
+        "label": "列车总站",
+        "achievement_count": 279
+      },
+      "cid": 40908818292,
+      "duration": 666
+    },
+    {
+      "part": 23,
+      "title": "至冬堡 共8个(281-288)成就数287 神瞳107-118【未谢幕者】",
+      "role": "main",
+      "route": null,
+      "status": "metadata_only",
+      "expected": {
+        "ranges": {
+          "chest": [
+            281,
+            288
+          ],
+          "oculus": [
+            107,
+            118
+          ]
+        },
+        "counts": {
+          "chest": 8,
+          "oculus": 12
+        },
+        "ids": {
+          "chest": [
+            281,
+            282,
+            283,
+            284,
+            285,
+            286,
+            287,
+            288
+          ],
+          "oculus": [
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118
+          ]
+        },
+        "quests": [
+          "未谢幕者"
+        ],
+        "realms": [],
+        "label": "至冬堡",
+        "achievement_count": 287
+      },
+      "cid": 40910782629,
+      "duration": 839
+    },
+    {
+      "part": 24,
+      "title": "格鲁波夫 共13个(289-301)成就数300 神瞳119-127 影生翼滴38-43 枪械蓝图7 影域5【一场特殊的选拔】【像一个雪球一样】",
+      "role": "main",
+      "route": null,
+      "status": "metadata_only",
+      "expected": {
+        "ranges": {
+          "chest": [
+            289,
+            301
+          ],
+          "oculus": [
+            119,
+            127
+          ],
+          "wingdrop": [
+            38,
+            43
+          ],
+          "blueprint": [
+            7,
+            7
+          ]
+        },
+        "counts": {
+          "chest": 13,
+          "oculus": 9,
+          "wingdrop": 6,
+          "blueprint": 1
+        },
+        "ids": {
+          "chest": [
+            289,
+            290,
+            291,
+            292,
+            293,
+            294,
+            295,
+            296,
+            297,
+            298,
+            299,
+            300,
+            301
+          ],
+          "oculus": [
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127
+          ],
+          "wingdrop": [
+            38,
+            39,
+            40,
+            41,
+            42,
+            43
+          ],
+          "blueprint": [
+            7
+          ]
+        },
+        "quests": [
+          "一场特殊的选拔",
+          "像一个雪球一样"
+        ],
+        "realms": [
+          5
+        ],
+        "label": "格鲁波夫",
+        "achievement_count": 300
+      },
+      "cid": 41027371463,
+      "duration": 1107
+    },
+    {
+      "part": 25,
+      "title": "谒圣山峡 共12个(302-313)成就数312 神瞳128-133",
+      "role": "main",
+      "route": null,
+      "status": "metadata_only",
+      "expected": {
+        "ranges": {
+          "chest": [
+            302,
+            313
+          ],
+          "oculus": [
+            128,
+            133
+          ]
+        },
+        "counts": {
+          "chest": 12,
+          "oculus": 6
+        },
+        "ids": {
+          "chest": [
+            302,
+            303,
+            304,
+            305,
+            306,
+            307,
+            308,
+            309,
+            310,
+            311,
+            312,
+            313
+          ],
+          "oculus": [
+            128,
+            129,
+            130,
+            131,
+            132,
+            133
+          ]
+        },
+        "quests": [],
+        "realms": [],
+        "label": "谒圣山峡",
+        "achievement_count": 312
+      },
+      "cid": 40913406463,
+      "duration": 452
+    },
+    {
+      "part": 26,
+      "title": "白冕宫(1) 共13个(314-326)成就数325 神瞳134-136 影生翼滴44-50 枪械蓝图8",
+      "role": "main",
+      "route": null,
+      "status": "metadata_only",
+      "expected": {
+        "ranges": {
+          "chest": [
+            314,
+            326
+          ],
+          "oculus": [
+            134,
+            136
+          ],
+          "wingdrop": [
+            44,
+            50
+          ],
+          "blueprint": [
+            8,
+            8
+          ]
+        },
+        "counts": {
+          "chest": 13,
+          "oculus": 3,
+          "wingdrop": 7,
+          "blueprint": 1
+        },
+        "ids": {
+          "chest": [
+            314,
+            315,
+            316,
+            317,
+            318,
+            319,
+            320,
+            321,
+            322,
+            323,
+            324,
+            325,
+            326
+          ],
+          "oculus": [
+            134,
+            135,
+            136
+          ],
+          "wingdrop": [
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50
+          ],
+          "blueprint": [
+            8
+          ]
+        },
+        "quests": [],
+        "realms": [],
+        "label": "白冕宫(1)",
+        "achievement_count": 325
+      },
+      "cid": 40928610856,
+      "duration": 462
+    },
+    {
+      "part": 27,
+      "title": "白冕宫(2) 共16个(327-342)成就数341 神瞳137-140 影生翼滴51-58 枪械蓝图9",
+      "role": "main",
+      "route": null,
+      "status": "metadata_only",
+      "expected": {
+        "ranges": {
+          "chest": [
+            327,
+            342
+          ],
+          "oculus": [
+            137,
+            140
+          ],
+          "wingdrop": [
+            51,
+            58
+          ],
+          "blueprint": [
+            9,
+            9
+          ]
+        },
+        "counts": {
+          "chest": 16,
+          "oculus": 4,
+          "wingdrop": 8,
+          "blueprint": 1
+        },
+        "ids": {
+          "chest": [
+            327,
+            328,
+            329,
+            330,
+            331,
+            332,
+            333,
+            334,
+            335,
+            336,
+            337,
+            338,
+            339,
+            340,
+            341,
+            342
+          ],
+          "oculus": [
+            137,
+            138,
+            139,
+            140
+          ],
+          "wingdrop": [
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58
+          ],
+          "blueprint": [
+            9
+          ]
+        },
+        "quests": [],
+        "realms": [],
+        "label": "白冕宫(2)",
+        "achievement_count": 341
+      },
+      "cid": 40918124932,
+      "duration": 796
+    },
+    {
+      "part": 28,
+      "title": "地灵龛 共4个(343-346)成就数345",
+      "role": "main",
+      "route": null,
+      "status": "metadata_only",
+      "expected": {
+        "ranges": {
+          "chest": [
+            343,
+            346
+          ]
+        },
+        "counts": {
+          "chest": 4
+        },
+        "ids": {
+          "chest": [
+            343,
+            344,
+            345,
+            346
+          ]
+        },
+        "quests": [],
+        "realms": [],
+        "label": "地灵龛",
+        "achievement_count": 345
+      },
+      "cid": 40918125566,
+      "duration": 236
+    },
+    {
+      "part": 29,
+      "title": "残香之引后续(算探索度) 3个启圣之尘",
+      "role": "main",
+      "route": null,
+      "status": "metadata_only",
+      "expected": {
+        "ranges": {},
+        "counts": {},
+        "ids": {},
+        "quests": [
+          "残香之引后续"
+        ],
+        "realms": [],
+        "label": "残香之引后续",
+        "extra_counts": {
+          "启圣之尘": 3
+        },
+        "counts_toward_exploration": true
+      },
+      "cid": 40918125693,
+      "duration": 168
+    },
+    {
+      "part": 30,
+      "title": "神瞳6级多15个+影生翼滴5级多6个",
+      "role": "summary",
+      "route": null,
+      "status": "metadata_only",
+      "expected": {
+        "ranges": {},
+        "counts": {},
+        "ids": {},
+        "quests": [],
+        "realms": [],
+        "level_summary": {
+          "oculus": {
+            "level": 6,
+            "surplus": 15
+          },
+          "wingdrop": {
+            "level": 5,
+            "surplus": 6
+          }
+        }
+      },
+      "cid": 40918451873,
+      "duration": 41
+    },
+    {
+      "part": 31,
+      "title": "罗盘扫不到的宝箱 共36个(前面都带着拿过，仅供查漏补缺)",
+      "role": "correction",
+      "route": null,
+      "status": "metadata_only",
+      "expected": {
+        "ranges": {},
+        "counts": {},
+        "ids": {},
+        "quests": [],
+        "realms": [],
+        "label": "罗盘扫不到的宝箱",
+        "duplicate_counts": {
+          "chest": 36
+        }
+      },
+      "cid": 41107852590,
+      "duration": 1617
+    }
+  ],
+  "expected": {
+    "headline_counts": {
+      "oculus": 140,
+      "wingdrop": 58,
+      "mora": 120,
+      "achievement": 345
+    },
+    "mentioned_without_count": [
+      "spincrystal"
+    ],
+    "numbered_counts": {
+      "oculus": 140,
+      "mora": 1,
+      "chest": 346,
+      "button": 140,
+      "blueprint": 9,
+      "wingdrop": 58
+    },
+    "numbered_bounds": {
+      "oculus": [
+        1,
+        140
+      ],
+      "mora": [
+        1,
+        1
+      ],
+      "chest": [
+        1,
+        346
+      ],
+      "button": [
+        1,
+        140
+      ],
+      "blueprint": [
+        1,
+        9
+      ],
+      "wingdrop": [
+        1,
+        58
+      ]
+    },
+    "numbered_overlaps": {},
+    "unassigned_counts": {
+      "mora": 119
+    },
+    "correction_repeats": {
+      "chest": 36
+    },
+    "realms": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "achievement_count": 345
+  },
+  "evidence": "pagelist_titles_only",
+  "author": "你的影月月",
+  "mid": 431073645,
+  "aid": 117083224473713,
+  "pagelist_sha256": "2365ad3e99d1c8246bd80c6b8da90e9f60e05ca3a603a9ece5d6b11d75c1c513",
+  "duration": 23005
+}

@@ -1,0 +1,7 @@
+P1 L0 center 199,180 acquired score=1
+P1 L1 center 444,271 acquired score=0.999996
+P2 L0 center 219,192 acquired score=0.999998
+P2 L1 center 464,283 acquired score=1
+P3 L0 center 180,201 acquired score=0.999999
+P3 L1 center 425,292 acquired score=1
+Demo content only: 6 global, 30 local; worst local error 0.0484406 px. All three parts, skip/undo/mark, UTF-8 & spaced paths passed. No Windows GUI test.

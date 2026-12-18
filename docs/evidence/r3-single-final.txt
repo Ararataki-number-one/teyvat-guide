@@ -1,0 +1,101 @@
+{
+  "fixture": "synthetic only; not footage from a game or video creator",
+  "python": "3.11.2",
+  "Pillow": "11.3.0",
+  "numpy": "2.2.6",
+  "ffmpeg": "ffmpeg version 7.1.6-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers",
+  "encoding": "FFV1 lossless",
+  "builder": "GMAP v1 640x448 layers=2 levels=4 ppm=1 bytes=1901096",
+  "sha256": {
+    "map": "af640220000cfe6312d4681758da377024df36c03ab6ad03614fb15199054ac3",
+    "route": "c3c1cd056689d34be75d73dc259a878fce214da4318d6afcc6b1143629da6d30",
+    "native": "0615a219da304fc2f8c4284e2c537f1018b05f51015ac3551c41e2fe073701b9"
+  },
+  "position_error_px": {
+    "n": 58,
+    "median": 0.014298,
+    "p95": 0.026493,
+    "max": 0.03061
+  },
+  "events": [
+    {
+      "t": 3.25,
+      "label": 22,
+      "thumbnail_t": 1.25,
+      "kind": "chest",
+      "evidence": [
+        "caption",
+        "counter:+1",
+        "loot:row",
+        "prompt:gone"
+      ]
+    },
+    {
+      "t": 9.25,
+      "label": 23,
+      "thumbnail_t": 7.25,
+      "kind": "oculus",
+      "evidence": [
+        "caption",
+        "counter:+1",
+        "loot:row",
+        "prompt:gone"
+      ]
+    }
+  ],
+  "learn": {
+    "frames": 64,
+    "black": 4,
+    "white": 2,
+    "lost": 0,
+    "weak": 0,
+    "local": 55,
+    "global_hits": 3,
+    "tracked": 58,
+    "segments": 3,
+    "waypoints": 10,
+    "points": 2,
+    "captions": 3,
+    "chapters": 3,
+    "sample_fps": 4,
+    "bytes": 8006,
+    "ffmpeg_mode": "auto",
+    "software_retry": false,
+    "regions": {
+      "minimap": [
+        24,
+        15,
+        120,
+        120
+      ],
+      "counter": [
+        862,
+        67,
+        72,
+        28
+      ],
+      "prompt": [
+        560,
+        252,
+        150,
+        60
+      ],
+      "loot": [
+        28,
+        220,
+        150,
+        100
+      ]
+    },
+    "elapsed_seconds": 1.021
+  },
+  "validate": {
+    "valid": true,
+    "map": "synthetic.gmap",
+    "waypoints": 10,
+    "points": 2,
+    "thumbnails": 2,
+    "map_verified": true
+  },
+  "elapsed_seconds": 3.639
+}

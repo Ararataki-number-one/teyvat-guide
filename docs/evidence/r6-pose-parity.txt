@@ -1,0 +1,6 @@
+R5 and R6, 3000 contiguous ordinary local frames after 10 warm-up samples. All gt_pose, view_yaw and confidence bytes identical.
+216000 ../poses-avx.dat
+216000 ../poses-r5-avx.dat
+432000 total
+256ec015b1698c69b00be8e2213adbac789f413ac2332d86d3241cb3b186bf69  ../poses-avx.dat
+256ec015b1698c69b00be8e2213adbac789f413ac2332d86d3241cb3b186bf69  ../poses-r5-avx.dat

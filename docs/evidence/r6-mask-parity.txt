@@ -1,0 +1,3 @@
+R5 full-mask oracle: 672 frames including warped, grayscale, RGB/BGR/BGRA, cyan threshold, glyph rows, odd strides, 2048px limits
+AVX2 parity: 16,777,216 RGB colors x 3 palettes; 2184 lane/tail tests
+Recenter parity: 108 map moves, gray + edge, clamped borders and jumps

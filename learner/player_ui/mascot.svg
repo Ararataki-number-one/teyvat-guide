@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 250">
+ <title>赤金雪山、阿丑与鬼兜虫</title>
+ <defs>
+  <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffe092"/><stop offset="1" stop-color="#f6a03e"/></linearGradient>
+  <linearGradient id="horn" x2="0" y2="1"><stop stop-color="#ffe4a1"/><stop offset=".34" stop-color="#f89037"/><stop offset="1" stop-color="#c63822"/></linearGradient>
+  <linearGradient id="fur" x2="0" y2="1"><stop stop-color="#674039"/><stop offset="1" stop-color="#37202b"/></linearGradient>
+  <linearGradient id="mist"><stop stop-color="white" stop-opacity="0"/><stop offset=".28" stop-color="white"/><stop offset=".88" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity=".3"/></linearGradient>
+  <mask id="m"><path d="M0 0h720v250H0z" fill="url(#mist)"/></mask>
+  <path id="p" d="M0 0q5 15 20 20Q5 25 0 40q-5-15-20-20Q-5 15 0 0" fill="#fffdf0"/>
+  <g id="snow"><path d="M0-16v32M14-8l-28 16m0-16 28 16M-5-12l5 4 5-4M-5 12l5-4 5 4" fill="none" stroke="#fffdf0" stroke-width="2" stroke-linecap="round"/></g>
+  <path id="tree" d="m0 0-6 22h3l-9 19h6l-11 16h14v9h6v-9h14L6 41h6L3 22h3z"/>
+  <g id="cloud" fill="#fff5dc"><path d="M0 18h23a16 16 0 0 1 21-10q17-21 35 0a14 14 0 0 1 22 6h32v5H8z"/><path d="M33 23h55v3H33zM95 23h11v3H95z"/></g>
+ </defs>
+ <g mask="url(#m)">
+  <circle cx="417" cy="136" r="125" fill="url(#sun)"/>
+  <circle cx="417" cy="136" r="135" fill="none" stroke="#efb65a" stroke-width="2"/>
+  <use href="#cloud" transform="translate(126 59) scale(1.3)"/>
+  <use href="#cloud" transform="translate(485 19) scale(.85)"/>
+  <use href="#cloud" transform="translate(238 106) scale(.75)"/>
+  <path d="M0 187 69 160l23 9 73-67 21 19 18-9 39 46 74-38 87 66 134-102 23 18 66-76 28 34 10-5 55 40v155H0z" fill="#f7bf68"/>
+  <path d="m69 160 23 9 73-67 21 19 18-9 39 46-34-28 2 15-26-15-12 5-9-18-20 26-5-7-46 46zm468-75 24 17 66-76 28 34 10-5 55 40v23l-50-43-17 12-26-38-16 38-9-8-30 47z" fill="#fff7dc"/>
+  <path d="M0 214 118 182l44 7 65-33 68 27 60-26 119 31 152-64 94 32v94H0z" fill="#e59445" opacity=".85"/>
+  <g fill="#be622d">
+   <use href="#tree" transform="translate(134 168) scale(.73)"/><use href="#tree" transform="translate(163 148) scale(1.2)"/>
+   <use href="#tree" transform="translate(193 176) scale(.69)"/><use href="#tree" transform="translate(208 149) scale(1.4)"/>
+   <use href="#tree" transform="translate(563 155) scale(.83)"/><use href="#tree" transform="translate(589 122) scale(1.58)"/>
+   <use href="#tree" transform="translate(616 149) scale(1.15)"/><use href="#tree" transform="translate(668 101) scale(1.9)"/>
+  </g>
+  <path d="M0 235q125-51 206-23 49 22 114 3 143-55 240-18 74-44 160-31v84H0z" fill="#fff0c9"/>
+  <path d="M0 250q204-40 254-19 141-27 298-14 61-17 168-21v54z" fill="#d67837"/>
+  <path d="M83 250q118-19 178-6 94-32 154-10 155-13 305-18v34z" fill="#a94728"/>
+  <use href="#snow" transform="translate(275 45) scale(1.25)"/><use href="#snow" transform="translate(102 128) scale(.6)"/>
+  <use href="#snow" transform="translate(541 96) scale(1.04)"/>
+  <use href="#p" transform="translate(562 41) scale(.6)"/><use href="#p" transform="translate(307 86) scale(.47)"/>
+  <use href="#p" transform="translate(184 18) scale(.36)"/><use href="#p" transform="translate(242 129) scale(.6)"/>
+  <use href="#p" transform="translate(603 146) scale(.51)"/>
+ </g>
+ <!-- Loaded saddle, rope and traveling pack. -->
+ <g stroke="#48202a" stroke-linejoin="round" stroke-linecap="round" stroke-width="4.2">
+  <path d="M474 126q34-45 73-12 10 11 0 35 40 12 31 60l-28 23-95-11-21-61z" fill="#98432f"/>
+  <path d="M493 122q24-27 52-8l3 22-42-7z" fill="#ed9746"/>
+  <path d="M542 159q19-41 28-43 5-5 15-1 23 8 14 33l-22 44z" fill="#de6843"/>
+  <path d="m550 146 16-29q16-12 31 10l-25 37z" fill="#e23f26"/>
+  <path d="m561 127 11 3 6 10 9-2 7 6" fill="none" stroke="#ffd569" stroke-width="6"/>
+  <path d="M496 192q33-47 70-24l16 41-13 17h-94" fill="#df7936"/>
+  <path d="m511 147 56 52m-8-41-52 48" stroke="#ffdf87" stroke-width="9" fill="none"/>
+  <path d="M365 169q78-29 144-17 46 7 34 55l-11 16-127 7-55-26z" fill="url(#fur)"/>
+  <path d="M514 198q24-12 28 3l2 18-34 3z" fill="#352034"/>
+  <path d="m520 209 1 10m14-13 1 10" fill="none" stroke="#a47160"/>
+  <path d="M377 172q54 26 122-11l3 24q-41 43-128 16z" fill="#c63724"/>
+  <path d="M365 183q63 39 130-7" fill="none" stroke="#ffbc51" stroke-width="8"/>
+  <path d="M347 176q-16 16-27-2-20 7-7 37 14 25 42 5l14-25z" fill="url(#fur)"/>
+  <path d="M312 195q17 5 26 20l-15 6q-14 0-11-26z" fill="#39202c"/>
+  <circle cx="430" cy="208" r="19" fill="#f5a732"/><path d="M412 208q10-16 22-17l7 6-20 15z" fill="#ffdf80" stroke="none"/>
+  <path d="m421 206 18 1m-10 0 1 18" fill="none"/>
+  <!-- Bold curved red-gold horns, white forelock and cheek markings. -->
+  <path d="M378 81q-41-11-49-58-35 33-7 72 7 12 40 15z" fill="url(#horn)"/>
+  <path d="M333 45q-7 21 17 35" fill="none" stroke="#ffcf69" stroke-width="7"/>
+  <path d="M456 80q41-20 43-64 40 45 4 78-11 12-39 10z" fill="url(#horn)"/>
+  <path d="M503 40q2 26-19 38" fill="none" stroke="#ffcf69" stroke-width="7"/>
+  <path d="M356 101q-35-22-67-2 14 34 62 36m130-39q34-24 59-5-4 36-47 38" fill="#533140"/>
+  <path d="m306 103 39 7-6 13q-13-2-33-20zm219-7q-7 19-33 23l-3-12z" fill="#de7770" stroke="none"/>
+  <path d="M333 128q-5-57 57-66l31-1q68-8 76 56l8 32q-1 26-31 36-28 12-78 8-83 7-63-65z" fill="url(#fur)"/>
+  <path d="M356 94q18-26 41-27l43-3 31 18-20 8q-11 15-26 5-12 7-14 27-21-15-20-27z" fill="#fff1cc"/>
+  <path d="M364 79q13-18 26-21l-8-8q20-6 26 6 1-12 19-20l-3 17q18-9 31-6l-7 12q15 2 22 17-21 9-36 2-5 18-22 17l-15-12q-25 5-33-4z" fill="#fff7e5"/>
+  <path d="M352 113q12-13 29-4m66-4q15-7 25 2" stroke="#fff0bf" stroke-width="7" fill="none"/>
+  <ellipse cx="367" cy="130" rx="10" ry="12" fill="#25171e" stroke="#25171e"/>
+  <ellipse cx="460" cy="126" rx="10" ry="12" fill="#25171e" stroke="#25171e"/>
+  <circle cx="364" cy="126" r="4" fill="white" stroke="none"/><circle cx="457" cy="122" r="4" fill="white" stroke="none"/>
+  <path d="m347 147 12-4m-2 10 11-5m99-6 11 3m-16 2 9 6" fill="none" stroke="#ef8e74"/>
+  <path d="M381 136q29-17 65-3 25 11 13 35-12 22-49 20-46-3-44-28-1-15 15-24z" fill="#ffdfa9"/>
+  <path d="M392 148q-9-2-4 6m46-7q9-3 4 5" stroke="#612f26" fill="none" stroke-width="6"/>
+  <path d="M403 164q12 8 23-1" fill="none"/>
+  <path d="M377 212q25-6 30 17l-43 1q-2-12 13-18zm83-10q26-4 35 21l-43 5q-5-20 8-26z" fill="url(#fur)"/>
+ </g>
+ <!-- Tiny violet stag beetle perched on a red lacquer chest. -->
+ <g stroke="#4b2132" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.5" transform="translate(265 162) rotate(-9)">
+  <path d="M-46 43q-1-18 14-20h61q18 0 18 20v30h-93z" fill="#a43122"/>
+  <path d="M-46 43q-1-18 14-20h61q18 0 18 20z" fill="#df5632"/>
+  <path d="M-36 26h10v47h-10zm62 0h10v47H26zM-9 39H9v14H-9z" fill="#f6b442"/>
+  <path d="M-17-5q-9-16-17-8m19 19-20-1m25 10-20 7M14-4q9-16 17-8M14 7l20-2M9 16l20 7" fill="none"/>
+  <ellipse cy="4" rx="21" ry="22" fill="#84448e"/>
+  <path d="M0 4v21m-18-14 6 1 4 7m26-8-6 1-4 7" fill="none" stroke="#dc9ff7" stroke-width="3"/>
+  <path d="M-19-4q2-12 13-14-10-8-2-23l8 12 9-12q7 15-3 23 14 4 13 15-6 14-19 11-14 2-19-12z" fill="#5d376d"/>
+  <path d="m-12-6 5 2M12-6 7-4" stroke="#ffe19f"/>
+ </g>
+ <path d="M184 248q48-12 90-6 50-22 128-12 30-12 94-8 40-14 82 8 43 0 73 20" fill="#fff1ce"/>
+ <g fill="#f5b959"><ellipse cx="303" cy="244" rx="14" ry="2"/><ellipse cx="509" cy="232" rx="23" ry="3"/><ellipse cx="466" cy="236" rx="6" ry="2"/></g>
+</svg>

@@ -1,0 +1,128 @@
+[
+  {
+    "file": "pin_blueprint.png",
+    "bytes": 5374,
+    "sha256": "834fd366c07ec89120228ef40dce6b3d35989ea532dd3bf911e002af417a0c52",
+    "mode": "RGBA",
+    "width": 64,
+    "height": 64,
+    "alpha_bbox": [
+      4,
+      4,
+      60,
+      60
+    ]
+  },
+  {
+    "file": "pin_button.png",
+    "bytes": 5203,
+    "sha256": "293511322eec2df18718e6837bfd536d381386d658ad9a9b2dc8bdd9085d29a1",
+    "mode": "RGBA",
+    "width": 64,
+    "height": 64,
+    "alpha_bbox": [
+      3,
+      3,
+      61,
+      61
+    ]
+  },
+  {
+    "file": "pin_chest.png",
+    "bytes": 7371,
+    "sha256": "01cf527ef39c49b093d97cc18e955813cf1702daa939b2c406a98ef5954de48d",
+    "mode": "RGBA",
+    "width": 64,
+    "height": 64,
+    "alpha_bbox": [
+      4,
+      6,
+      60,
+      58
+    ]
+  },
+  {
+    "file": "pin_investigate.png",
+    "bytes": 7037,
+    "sha256": "269e65f7994b094cb63e5e8ebfd5b1cdad78efc74e60054c50327adebd0518ab",
+    "mode": "RGBA",
+    "width": 64,
+    "height": 64,
+    "alpha_bbox": [
+      2,
+      2,
+      62,
+      63
+    ]
+  },
+  {
+    "file": "pin_mora.png",
+    "bytes": 7369,
+    "sha256": "5ad9656cdd7daf6a4c08679308c1642c4bc258dbbf31498160537d2767a6cae7",
+    "mode": "RGBA",
+    "width": 64,
+    "height": 64,
+    "alpha_bbox": [
+      4,
+      6,
+      60,
+      58
+    ]
+  },
+  {
+    "file": "pin_oculus.png",
+    "bytes": 5990,
+    "sha256": "68cc2f49a560d26b791627a484afdcc48bac7de2982ccb176440a054e8e3941e",
+    "mode": "RGBA",
+    "width": 64,
+    "height": 64,
+    "alpha_bbox": [
+      4,
+      4,
+      60,
+      60
+    ]
+  },
+  {
+    "file": "pin_spincrystal.png",
+    "bytes": 8194,
+    "sha256": "2f45a452cc1838944a1d4265befafaa4db1b6aefd239120ec2c869ae6756ad6f",
+    "mode": "RGBA",
+    "width": 64,
+    "height": 64,
+    "alpha_bbox": [
+      4,
+      4,
+      60,
+      60
+    ]
+  },
+  {
+    "file": "pin_teleport.png",
+    "bytes": 5994,
+    "sha256": "730e37dc20fcf046d6f5c826877803da94151f0037a8cbfa14e0747ae7e23d82",
+    "mode": "RGBA",
+    "width": 64,
+    "height": 64,
+    "alpha_bbox": [
+      6,
+      4,
+      58,
+      60
+    ]
+  },
+  {
+    "file": "pin_wingdrop.png",
+    "bytes": 6173,
+    "sha256": "6420b42703a2fe5a82a19274f5ef03c9a5f37b2a2eaf218b223aac2d6e7db872",
+    "mode": "RGBA",
+    "width": 64,
+    "height": 64,
+    "alpha_bbox": [
+      4,
+      9,
+      60,
+      55
+    ]
+  }
+]

@@ -1,0 +1,37 @@
+{
+  "atlas_sha256": "98d251e4ba02c3b7ae605e4da00f2bfc20755cea7ebaa52c01652ce3939025db",
+  "grid": [
+    992,
+    608
+  ],
+  "step": 8,
+  "grid_sha256": "042e4ec9ee0782054bd1deb1d775f1da54206b23b01730147ee01a7b5b57d64f",
+  "dry_cells": 237440,
+  "dry_components": 548,
+  "largest_dry_component": 235484,
+  "teleports": {
+    "count": 109,
+    "kinds": {
+      "waypoint": 102,
+      "statue": 7
+    },
+    "sha256": "076bb2811c22fdfaa65c49cec86f01db8fbc770fa3ae244b6f8da6926a6b52cf",
+    "on_components_with_teleport": 109
+  },
+  "pins": {
+    "count": 725,
+    "kinds": {
+      "chest": 407,
+      "mora": 113,
+      "spincrystal": 18,
+      "oculus": 145,
+      "wingdrop": 42
+    },
+    "sha256": "e59011541fd8bcbe2356a9c4006106bcb297f077c745484c777b7b40927c7347",
+    "on_components_with_teleport": 672
+  },
+  "route_inventory": {
+    "parts": 28,
+    "surface_dry": 436
+  }
+}

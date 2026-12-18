@@ -1,0 +1,111 @@
+-- Configuring done (0.0s)
+-- Generating done (0.1s)
+-- Build files have been written to: <cloud-work>
+[  3%] Building CXX object CMakeFiles/gt_engine.dir/core/tracker/preprocess.cpp.o
+[  6%] Built target gt_detector
+[  8%] Building CXX object CMakeFiles/gt_engine.dir/core/tracker/tracker.cpp.o
+[ 11%] Built target tg-detector-probe
+[ 12%] Linking CXX static library libgt_engine.a
+[ 17%] Built target gt_engine
+[ 19%] Building CXX object CMakeFiles/gtrack_core.dir/core/api/gtrack_c_api.cpp.o
+[ 20%] Building CXX object CMakeFiles/gt_static.dir/core/api/gtrack_c_api.cpp.o
+[ 24%] Built target gt_writer
+[ 25%] Linking CXX executable bin/gmap-build
+[ 27%] Built target gmap-build
+[ 29%] Linking CXX shared library bin/libgtrack_core.so
+[ 29%] Built target gtrack_core
+[ 30%] Building CXX object CMakeFiles/gtrack-bench.dir/core/tests/bench.cpp.o
+[ 32%] Building CXX object CMakeFiles/gtrack-tests.dir/core/tests/core_tests.cpp.o
+[ 33%] Linking CXX static library libgt_static.a
+[ 33%] Built target gt_static
+[ 35%] Building CXX object CMakeFiles/gtrack-r1-tests.dir/core/tests/r1_tests.cpp.o
+[ 37%] Linking CXX executable bin/gtrack-bench
+[ 37%] Built target gtrack-bench
+[ 38%] Building CXX object CMakeFiles/gtrack-winter.dir/core/tests/winter.cpp.o
+[ 40%] Linking CXX executable bin/gtrack-winter
+[ 40%] Built target gtrack-winter
+[ 41%] Building CXX object CMakeFiles/gt_runtime_storage.dir/runtime/storage/progress.cpp.o
+[ 43%] Linking CXX executable bin/gtrack-tests
+[ 43%] Built target gtrack-tests
+[ 45%] Building CXX object CMakeFiles/tg-r5-calibration.dir/runtime/tests/r5_calibration.cpp.o
+[ 46%] Linking CXX executable bin/gtrack-r1-tests
+[ 46%] Built target gtrack-r1-tests
+[ 48%] Building CXX object CMakeFiles/gt_runtime_storage.dir/runtime/storage/series.cpp.o
+[ 50%] Building CXX object CMakeFiles/gt_runtime_storage.dir/runtime/storage/vault.cpp.o
+[ 51%] Linking CXX executable bin/tg-r5-calibration
+[ 51%] Built target tg-r5-calibration
+[ 53%] Building CXX object CMakeFiles/gt_runtime_storage.dir/runtime/storage/config.cpp.o
+[ 54%] Building CXX object CMakeFiles/gt_runtime_storage.dir/runtime/storage/catalog.cpp.o
+[ 56%] Linking CXX static library libgt_runtime_storage.a
+[ 58%] Built target gt_runtime_storage
+[ 59%] Linking CXX executable bin/groute-check
+[ 61%] Building CXX object CMakeFiles/storage-tests.dir/runtime/storage/storage_tests.cpp.o
+[ 62%] Building CXX object CMakeFiles/tg-series-check.dir/runtime/storage/series_check.cpp.o
+[ 64%] Built target groute-check
+[ 66%] Building CXX object CMakeFiles/runtime-tests.dir/runtime/tests/runtime_tests.cpp.o
+[ 67%] Linking CXX executable bin/tg-series-check
+[ 67%] Built target tg-series-check
+[ 69%] Building CXX object CMakeFiles/runtime-r1-tests.dir/runtime/tests/r1_tests.cpp.o
+[ 70%] Linking CXX executable bin/runtime-tests
+[ 70%] Built target runtime-tests
+[ 72%] Building CXX object CMakeFiles/series-r2-tests.dir/runtime/tests/series_tests.cpp.o
+[ 74%] Linking CXX executable bin/storage-tests
+[ 74%] Built target storage-tests
+[ 75%] Building CXX object CMakeFiles/runtime-r2-tests.dir/runtime/tests/r2_tests.cpp.o
+[ 77%] Linking CXX executable bin/runtime-r1-tests
+[ 77%] Built target runtime-r1-tests
+[ 79%] Building CXX object CMakeFiles/runtime-r3-tests.dir/runtime/tests/r3_tests.cpp.o
+[ 80%] Linking CXX executable bin/runtime-r2-tests
+[ 80%] Built target runtime-r2-tests
+[ 82%] Building CXX object CMakeFiles/runtime-r4-tests.dir/runtime/tests/r4_tests.cpp.o
+[ 83%] Linking CXX executable bin/series-r2-tests
+[ 83%] Built target series-r2-tests
+[ 85%] Linking CXX executable bin/tg-r4-probe
+[ 87%] Built target tg-r4-probe
+[ 88%] Building CXX object CMakeFiles/tg-demo-probe.dir/runtime/tests/demo_probe.cpp.o
+[ 90%] Linking CXX executable bin/tg-demo-probe
+[ 90%] Built target tg-demo-probe
+[ 91%] Building CXX object CMakeFiles/tg-route-bench.dir/runtime/tests/route_bench.cpp.o
+[ 93%] Linking CXX executable bin/runtime-r3-tests
+[ 93%] Built target runtime-r3-tests
+[ 95%] Building CXX object CMakeFiles/runtime-r5-tests.dir/runtime/tests/r5_tests.cpp.o
+[ 96%] Linking CXX executable bin/tg-route-bench
+[ 96%] Built target tg-route-bench
+[ 98%] Linking CXX executable bin/runtime-r4-tests
+[ 98%] Built target runtime-r4-tests
+[100%] Linking CXX executable bin/runtime-r5-tests
+[100%] Built target runtime-r5-tests
+Internal ctest changing into directory: <cloud-work>
+Test project <cloud-work>
+      Start  1: core
+ 1/14 Test  #1: core .............................   Passed    0.18 sec
+      Start  2: core-r1
+ 2/14 Test  #2: core-r1 ..........................   Passed    0.65 sec
+      Start  3: winter-r2
+ 3/14 Test  #3: winter-r2 ........................   Passed    0.63 sec
+      Start  4: storage
+ 4/14 Test  #4: storage ..........................   Passed    0.01 sec
+      Start  5: runtime
+ 5/14 Test  #5: runtime ..........................   Passed    0.03 sec
+      Start  6: runtime-r1
+ 6/14 Test  #6: runtime-r1 .......................   Passed    0.01 sec
+      Start  7: series-r2
+ 7/14 Test  #7: series-r2 ........................   Passed    0.02 sec
+      Start  8: runtime-r2
+ 8/14 Test  #8: runtime-r2 .......................   Passed    0.01 sec
+      Start  9: runtime-r3
+ 9/14 Test  #9: runtime-r3 .......................   Passed    0.05 sec
+      Start 10: runtime-r4
+10/14 Test #10: runtime-r4 .......................   Passed    0.09 sec
+      Start 11: route-index
+11/14 Test #11: route-index ......................   Passed    0.02 sec
+      Start 12: runtime-r5
+12/14 Test #12: runtime-r5 .......................   Passed    0.06 sec
+      Start 13: real_genshin7_calibration
+13/14 Test #13: real_genshin7_calibration ........   Passed    0.81 sec
+      Start 14: real_genshin7_calibration_full
+14/14 Test #14: real_genshin7_calibration_full ...   Passed    6.84 sec
+
+100% tests passed, 0 tests failed out of 14
+
+Total Test time (real) =   9.40 sec

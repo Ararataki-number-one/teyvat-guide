@@ -1,0 +1,1163 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="itto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-wGL+xNHlZp1gkYMNJR/+W0Z2/rVixZmV5ipyA/9MDvA=' 'sha256-NMqJditKcAHUT4PONkgzIgJ7J3/L4kHF4f/BC2yuUGs='; style-src 'sha256-ZkRUbDp3oDMFOTX3SrmNwz7LOGTl5mV8jEJA6HD/bDs='; img-src blob:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'; worker-src 'none'; media-src 'none'; font-src 'none'">
+<title>荒泷派摸箱工作台 · Itto Edition</title>
+<style>
+:root{
+ color-scheme:dark;
+ --bg:#151316;--surface:#252126;--deep:#1b181c;--border:#514347;--soft:#c5b8b6;--ink:#fff4de;
+ --aqua:#ffd383;--focus:#ffe3a7;--btn:#392718;--active:#4c302d;--act-border:#9a5943;
+ --gold:#ff987f;--danger:#ffa497;--route:#d39a70;--route-alt:#cd98bc;--path-dot:#ffe3ba;
+ --grid:#382e34;--axis:#af9793;--map:#18161b;--done:#ffd979;--banner:#7f2529;
+ --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC",serif;
+}
+:root[data-theme="minimal"]{
+ --bg:#0e1319;--surface:#171e27;--deep:#111821;--border:#354352;--soft:#afbfcd;--ink:#edf4f7;
+ --aqua:#9be6d3;--focus:#93e7ff;--btn:#072822;--active:#1c3940;--act-border:#487c81;
+ --gold:#f1be81;--danger:#ffabab;--route:#81aac8;--route-alt:#b59ddd;--path-dot:#c4dced;
+ --grid:#20303e;--axis:#8ba5ba;--map:#0d161f;--done:#9be6d3;--banner:var(--surface);
+}
+*{box-sizing:border-box}
+body>svg{position:absolute;display:block}
+body{margin:0;background:var(--bg);font:14px/1.55 "Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",system-ui,sans-serif;color:var(--ink)}
+button,input,select,textarea{font:inherit;color:inherit;background:var(--deep);border:1px solid var(--border);border-radius:8px;min-height:39px;padding:7px 12px;outline-offset:3px}
+button{cursor:pointer;white-space:nowrap;font-weight:600}
+button:hover:not(:disabled){border-color:var(--aqua);color:var(--aqua)}
+button:disabled{opacity:.47;cursor:default}
+button.primary{background:var(--aqua);color:var(--btn);border-color:var(--aqua)}
+button.primary:hover:not(:disabled){color:var(--btn);filter:brightness(1.1)}
+.danger{color:var(--danger)}
+input,select,textarea{width:100%;min-width:0}
+textarea{resize:vertical;min-height:62px}
+:focus-visible{outline:2px solid var(--focus);outline-offset:3px}
+[hidden],:root[data-theme="minimal"] .itto,:root[data-theme="itto"] .minimal{display:none!important}
+h1,h2,p{margin:0}
+h1{font-size:clamp(19px,2vw,25px);line-height:1.35;font-weight:700;letter-spacing:.025em}
+h2{font-size:16px;letter-spacing:.025em}
+small,.muted,.tip{color:var(--soft);font-size:12px}
+main,header{max-width:1480px;margin:auto;padding:0 clamp(16px,3vw,44px)}
+.row,.toolbar,.switch,.actions,.pair,.brand,.journey,.mast,.nav,.toolbar>div{display:flex;align-items:center;gap:10px}
+.mast,.nav,.toolbar{justify-content:space-between;flex-wrap:wrap}
+.mast{padding:19px 0 16px}
+.brand{gap:13px}
+.logo{width:60px;height:60px}
+.byline{font-size:11px;letter-spacing:.16em;font-weight:650;display:flex;align-items:center;gap:8px;color:var(--soft)}
+.offline{display:inline-flex;align-items:center;gap:5px;letter-spacing:.04em;font-size:12px;font-weight:500}
+.offline:before{content:"";width:7px;height:7px;background:var(--done);border-radius:50%}
+:root[data-theme="itto"] h1,:root[data-theme="itto"] #empty h2{font-family:var(--serif)}
+.edition{font:italic 500 .68em/1.35 Georgia,serif;color:var(--aqua);letter-spacing:.02em;white-space:nowrap}
+.switch{gap:3px;padding:3px;border:1px solid var(--border);border-radius:10px;background:var(--deep)}
+.switch button{background:transparent;border-color:transparent;min-height:34px;padding:5px 11px;color:var(--soft);font-size:13px}
+.switch button[aria-pressed="true"]{background:var(--active);color:var(--aqua);border-color:var(--act-border)}
+.nav{gap:12px;min-height:68px;border-top:1px solid var(--border);padding:12px 0 15px}
+#feedback{font-size:13px;color:var(--soft);overflow-wrap:anywhere;flex:1;min-width:min(230px,100%)}
+#feedback.error{color:var(--danger)}
+.actions{flex-wrap:wrap;gap:8px}
+.actions button{display:inline-flex;gap:7px;align-items:center;justify-content:center}
+.ic{width:17px;height:17px;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;fill:none}
+#empty{display:grid;grid-template-columns:1.06fr 1fr;align-items:center;min-height:clamp(385px,57vh,650px);padding:clamp(26px,6vw,92px);border:1px solid #8a5145;border-radius:18px;position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(117deg,#271d21 3%,#351f23 54%,#722528)}
+#empty:after{content:"";position:absolute;z-index:-1;inset:10px;border:1px solid #ddae6d4a;pointer-events:none;border-radius:11px}
+#empty:before{content:"";position:absolute;z-index:-1;inset:0 0 0 47%;background:repeating-linear-gradient(128deg,#e475500e 0 22px,transparent 22px 44px);clip-path:polygon(35% 0,100% 0,100% 100%,0 100%)}
+#empty h2{font-size:clamp(25px,3.5vw,48px);line-height:1.31;letter-spacing:.035em;margin:12px 0 18px}
+#empty p{max-width:410px;color:#ebd5cd;line-height:1.9;margin-bottom:26px}
+#empty button{padding:11px 23px}
+#empty small{display:block;margin-top:12px}
+.kicker{display:flex;align-items:center;gap:10px;font-size:12px;font-weight:700;letter-spacing:.21em;color:var(--aqua)}
+.kicker:before{content:"";width:22px;height:1px;background:currentColor}
+.ushi{width:min(100%,408px);justify-self:center}
+:root[data-theme="minimal"] #empty{display:flex;justify-content:center;text-align:center;border-color:var(--border);background:var(--surface)}
+:root[data-theme="minimal"] #empty h2{font-size:27px}
+:root[data-theme="minimal"] #empty p{color:var(--soft)}
+:root[data-theme="minimal"] #empty:before,:root[data-theme="minimal"] #empty:after{display:none}
+#workspace{min-width:0}
+.toolbar{background:var(--surface);border:1px solid var(--border);border-radius:13px;padding:14px 20px;margin-bottom:16px}
+:root[data-theme="itto"] .toolbar{background:linear-gradient(106deg,#6e2828 0%,#482329 48%,#2f2025 95%);border-color:#7c4841}
+.toolbar>div{flex-wrap:wrap;min-width:0}
+.toolbar .sourceBox{flex:1}
+#source,#selected{overflow-wrap:anywhere;min-width:0}
+#source{font-size:18px;max-height:4.8em;overflow:auto}
+#mapName{overflow-wrap:anywhere}
+#counts{font-size:13px}
+#progress{white-space:nowrap;color:var(--done);font-weight:650;font-variant-numeric:tabular-nums}
+.rail{display:block;width:168px;height:32px}
+#beetle{transition:transform .3s ease-out}
+#bar{width:132px;accent-color:var(--aqua)}
+.badge{width:60px;height:55px;flex:none}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(310px,345px);gap:16px;align-items:start}
+.layout>*{min-width:0}
+.card{border:1px solid var(--border);background:var(--surface);border-radius:13px;overflow:hidden}
+.cardhead{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 17px;flex-wrap:wrap}
+.cardhead h2{display:flex;align-items:center;gap:9px}
+:root[data-theme="itto"] .cardhead h2:before{content:"";width:7px;height:7px;background:var(--aqua);transform:rotate(45deg);box-shadow:0 0 0 2px var(--surface),0 0 0 3px var(--act-border);margin:0 4px;flex:none}
+.cardhead select{width:auto;max-width:174px}
+.cardhead .row{flex-wrap:wrap}
+#map{background:var(--map);display:block;width:100%;height:clamp(295px,43vh,545px);touch-action:none;cursor:crosshair}
+.legend{display:flex;gap:16px;align-items:center;flex-wrap:wrap;padding:11px 17px;font-size:12px;color:var(--soft)}
+.dot{display:inline-block;width:9px;height:9px;background:var(--gold);border-radius:50%;margin-right:6px}
+.good{background:var(--done);border-radius:1px;transform:rotate(45deg)}
+.path{background:var(--route);width:18px;height:3px;border-radius:1px}
+#coords{margin-left:auto;font-variant-numeric:tabular-nums}
+#rows{max-height:245px;overflow-y:auto;scrollbar-width:thin;padding:3px 9px 10px;color:var(--soft)}
+#rows button{display:grid;grid-template-columns:76px 80px minmax(0,1fr) 82px;align-items:center;gap:10px;width:100%;text-align:left;border:1px solid transparent;background:transparent;min-height:44px;font-weight:400;color:var(--ink)}
+#rows button.active{background:var(--active);color:var(--aqua);border-color:var(--act-border)}
+#rows button span:nth-child(3){overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+#rows button span:last-child{color:var(--soft);font-size:12px;text-align:right;overflow:hidden;text-overflow:ellipsis}
+#rows button:hover{background:var(--deep)}
+#rows button:focus-visible{outline-offset:-3px}
+#page{font-variant-numeric:tabular-nums}
+.below{margin-top:16px}
+.pill{color:var(--aqua);padding:3px 9px;background:var(--active);border-radius:5px;font-size:12px}
+#form{padding:0 17px 17px;display:grid;gap:10px}
+.pair>*{min-width:0;flex:1}
+#form label{display:grid;gap:5px;font-size:13px;color:var(--soft)}
+#form label>*{color:var(--ink)}
+#photo{width:100%;aspect-ratio:16/9;object-fit:contain;display:block;background:var(--deep);border-radius:8px}
+#signals{font-size:12px;color:var(--soft);overflow-wrap:anywhere}
+#signals:empty{display:none}
+#form .actions .primary{flex:1}
+#picker{flex-wrap:wrap;gap:7px}
+#prev,#next{font:19px/1 sans-serif;width:35px;min-height:35px;padding:0}
+#noSelection{padding:0 17px 20px}
+footer{font-size:12px;color:var(--soft);padding:17px 0 25px;line-height:1.8}
+@media(max-width:1030px){
+ .layout{grid-template-columns:minmax(0,1fr) 302px}
+ main,header{padding-inline:15px}
+ #rows button{grid-template-columns:65px 65px minmax(0,1fr)}
+ #rows button span:last-child{display:none}
+ .cardhead{padding:12px}
+ .toolbar{padding:12px 15px}
+ .rail{width:134px}
+ .edition{display:block}
+}
+@media(max-width:790px){
+ .layout{grid-template-columns:1fr}
+ #map{height:42vh;min-height:240px}
+ #rows{max-height:202px}
+ .mast{padding:14px 0;gap:12px}
+ .nav{padding:10px 0 14px}
+ .nav .actions{order:-1}
+ .nav #feedback{min-width:100%}
+ .toolbar .sourceBox{flex-basis:100%}
+ .toolbar{gap:5px}
+ .cardhead .row{gap:6px}
+ button,select{padding-inline:9px}
+ #empty{grid-template-columns:1fr;padding:25px 30px 36px}
+ .ushi{grid-row:1;width:min(64vw,235px)}
+ #empty h2{margin:6px 0 11px}
+ #empty p{margin-bottom:16px}
+ .logo{width:48px;height:48px}
+ .badge{width:46px;height:46px}
+ .journey{gap:6px}
+ .legend{gap:10px;min-height:50px}
+}
+@media(max-width:425px){
+ main,header{padding-inline:11px}
+ .actions{gap:6px}
+ .actions button{font-size:13px}
+ .actions .ic{display:none}
+ .byline{font-size:10px}
+ .nav .actions,.mast .switch{width:100%}
+ .mast .switch button,.nav .actions button{flex:1}
+ #rows button{grid-template-columns:60px 57px minmax(0,1fr);gap:7px;font-size:13px}
+ .journey{width:100%}
+ .journey #counts{width:100%}
+ .journey .rail{width:min(55vw,205px)}
+ .toolbar .journey{justify-content:space-between}
+ .rail{width:min(36vw,135px)}
+ #empty{padding:24px 25px 32px}
+ .toolbar{padding:10px 12px}
+ .cardhead select{max-width:115px}
+}
+@media(prefers-reduced-motion:reduce){#beetle{transition:none}}
+/* The series panel is independent of the single-file editor. */
+#series{margin-bottom:16px;overflow-wrap:anywhere}
+#seriesTop{padding:15px 17px 12px;display:flex;flex-wrap:wrap;align-items:center;gap:12px;border-bottom:1px solid var(--border)}
+#seriesTop>div:first-child{flex:1;min-width:min(275px,100%)}
+#seriesTitle{font-size:15px}
+#seriesSummary{font-size:13px;margin-top:5px;color:var(--aqua)}
+.shelf{display:grid;grid-template-columns:minmax(180px,27%) 1fr}
+#partGrid{display:grid;align-content:start;gap:4px;max-height:262px;overflow-y:auto;padding:10px;border-right:1px solid var(--border);background:var(--deep)}
+#partGrid button{display:grid;text-align:left;grid-template-columns:32px minmax(0,1fr) auto;gap:6px;align-items:center;min-width:0;font-weight:500;font-size:13px;padding:7px 9px;border:1px solid transparent}
+#partGrid span{overflow:hidden;text-overflow:ellipsis}
+#partGrid button[aria-pressed=true]{background:var(--active);border-color:var(--act-border)}
+#partGrid strong,#audit em{color:var(--aqua);font-style:normal;font-variant-numeric:tabular-nums}
+#audit{padding:14px 18px;min-width:0;max-height:330px;overflow:auto}
+#partTitle{line-height:1.65;font-size:15px}
+#partStatus{font-size:13px;color:var(--soft);margin:4px 0 8px}
+#kindRows{display:grid;gap:6px;grid-template-columns:repeat(auto-fit,minmax(min(148px,100%),1fr));margin:8px 0}
+#kindRows div{border:1px solid var(--border);border-radius:8px;padding:7px 10px;font-size:12px;line-height:1.7}
+#kindRows strong{font-size:13px}
+#kindRows small{display:block}
+#auditNotes{margin:7px 0;font-size:12px}
+#differences{font-size:13px;color:var(--gold)}
+#unresolved{display:flex;align-items:center;gap:5px;flex-wrap:wrap;font-size:12px}
+#unresolved button{min-height:30px;font-weight:500;padding:4px 7px;white-space:normal;text-align:left}
+#unresolved:not(:empty){margin-top:9px}
+#candidates{font-size:12px;color:var(--soft)}
+@media(max-width:790px){
+ .shelf{grid-template-columns:1fr}
+ #partGrid{grid-template-columns:repeat(auto-fit,minmax(min(215px,100%),1fr));max-height:150px;border-right:0;border-bottom:1px solid var(--border)}
+ #audit{padding:12px}
+ #seriesTop{padding:12px}
+ #kindRows{grid-template-columns:repeat(auto-fit,minmax(min(127px,100%),1fr))}
+}
+</style>
+</head>
+<body>
+<!-- Original line art. No fonts, media, scripts or textures fetched by this document. -->
+<svg width="0" height="0" aria-hidden="true" focusable="false" class="itto">
+ <defs>
+  <symbol id="ox" viewBox="0 0 240 218">
+   <g stroke="#2a1922" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <path fill="#efd191" d="M40 80Q10 76 16 29Q32 53 67 43L78 68Z"/>
+    <path fill="#ffd88c" d="M200 80Q230 76 224 29Q208 53 173 43L162 68Z"/>
+    <path fill="#ce4439" d="M32 46Q34 59 28 74L49 79L58 45Z M208 46Q206 59 212 74L191 79L182 45Z"/>
+    <path fill="#473047" d="M56 88Q29 68 8 91Q22 130 57 112 M184 88Q211 68 232 91Q218 130 183 112"/>
+    <path fill="#ea9382" stroke-width="3" d="M50 95Q36 84 19 95Q32 111 50 106 M190 95Q204 84 221 95Q208 111 190 106"/>
+    <path fill="#bc372f" d="M60 162Q119 185 180 162L193 187L148 181L121 209L92 181L48 190Z"/>
+    <path fill="#423346" d="M120 31C62 31 36 74 41 128C44 163 75 185 120 186C165 185 196 163 199 128C204 74 178 31 120 31Z"/>
+    <path fill="#fff0d1" d="M120 47Q94 48 87 63L102 87L92 128L148 128L138 87L153 63Q146 48 120 47Z" stroke="none"/>
+    <path fill="#613f55" d="M87 54Q68 35 89 13L98 30Q108 7 131 9L125 25Q152 11 164 33L148 39Q161 42 155 56L126 52L114 67L103 51Z"/>
+    <path d="M61 95Q72 84 85 94 M155 94Q168 84 179 95" fill="none" stroke="#ffe4b2" stroke-width="6"/>
+    <path d="M78 105V116 M162 105V116" stroke="#fff7e4" stroke-width="8"/>
+    <path d="M56 125L69 128 M184 125L171 128" stroke="#fd9584" stroke-width="8"/>
+    <path d="M120 116C78 112 58 133 68 153C77 176 163 176 172 153C182 133 162 112 120 116Z" fill="#fdb499"/>
+    <path d="M99 135L96 140 M141 135L144 140 M112 149Q120 157 128 149" fill="none"/>
+    <path d="M108 179L120 171L132 179L136 195L104 195Z" fill="#ffce66"/>
+    <path d="M120 195V199" stroke="#ffeab5"/>
+   </g>
+  </symbol>
+ </defs>
+</svg>
+<header>
+ <div class="mast">
+  <div class="brand">
+   <svg class="logo itto" viewBox="0 0 72 72" fill="none" role="img" aria-label="赤角徽章">
+    <path fill="#902d2c" stroke="#e79163" stroke-width="1.5" d="M36 3L63 18V50L36 68L9 50V18Z"/>
+    <path d="M7 8Q18 24 31 21L27 36Q8 33 7 8 M65 8Q54 24 41 21L45 36Q64 33 65 8" fill="#ffd790" stroke="#421b23" stroke-width="2"/>
+    <path d="M18 32L29 38L36 27L43 38L54 32L48 46L36 57L24 46Z" fill="#291b21"/>
+    <path d="M24 38L32 42L30 46L24 42Z M48 38L40 42L42 46L48 42Z" fill="#ffd98d"/>
+    <path d="M29 49L36 53L43 49" stroke="#fff2d9" stroke-width="2"/>
+   </svg>
+   <div>
+    <div class="byline">TEYVATGUIDE <span class="offline">本地离线</span></div>
+    <h1><span class="itto">荒泷派摸箱工作台 <span class="edition">· Itto Edition</span></span><span class="minimal">路线校对</span></h1>
+   </div>
+  </div>
+  <div class="switch" role="group" aria-label="工作台主题">
+   <button id="itto" aria-pressed="true">荒泷一斗萌系</button>
+   <button id="minimal" aria-pressed="false">暗夜极简</button>
+  </div>
+ </div>
+ <div class="nav">
+  <div id="feedback" role="status" aria-live="polite">阿丑已就位！挑一条本地路线，开工吧。</div>
+  <div class="actions">
+   <button id="openSeries">导入系列</button>
+   <button id="open"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 19V5H10L13 8H21V19Z M3 11H21"/></svg>导入路线</button>
+   <button id="undo" disabled title="撤销上一步（Ctrl / ⌘ + Z）"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5L4 10L9 15 M5 10H15A5 5 0 0 1 15 20H10"/></svg>撤销</button>
+   <button id="save" class="primary" disabled title="导出路线（Ctrl / ⌘ + S）"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3V15L7 10 M12 15L17 10 M4 15V20H20V15"/></svg>导出 .groute</button>
+  </div>
+ </div>
+ <input type="file" id="seriesUpload" accept=".json,.groute" aria-label="选择本地清单和路线" multiple hidden>
+ <input type="file" id="partsUpload" accept=".groute" aria-label="选择本地分 P 路线" multiple hidden>
+ <input id="upload" type="file" accept=".groute,.zip" aria-label="选择本地路线包" hidden>
+</header>
+<main>
+ <section class="card" id="series" aria-label="分 P 总览" hidden>
+  <div id="seriesTop">
+   <div>
+    <h2 id="seriesTitle"></h2>
+    <p id="seriesSummary"></p>
+    <small id="seriesScope"></small>
+   </div>
+   <div class="actions">
+    <button id="attachParts">选取分 P 路线</button>
+    <button id="exportSeries">导出清单</button>
+   </div>
+  </div>
+  <div class="shelf">
+   <nav id="partGrid" aria-label="分 P 选择"></nav>
+   <article id="audit">
+    <h2 id="partTitle"></h2>
+    <p id="partStatus"></p>
+    <div id="kindRows"></div>
+    <div id="differences"></div>
+    <p id="auditNotes" class="muted"></p>
+    <div id="unresolved"></div>
+   </article>
+  </div>
+ </section>
+ <section id="empty">
+  <div>
+   <div class="kicker itto">荒泷派 · 路线校对</div>
+   <h2><span class="itto">今天，去哪儿摸箱？</span><span class="minimal">从一条路线开始</span></h2>
+   <p>打开学习器生成的 .groute 路线，查看参考帧、修正标记或补录遗漏点。文件只在本页处理，不会上传。</p>
+   <button id="choose" class="primary">打开本地文件</button>
+   <small>也可拖入 series.json 和分 P 路线。单份路线最大 128 MiB。</small>
+  </div>
+  <svg class="ushi itto" viewBox="0 0 390 342" role="img" aria-label="阿丑，工作台的牛角小助手">
+   <circle cx="195" cy="168" r="143" fill="#a93931" stroke="#c76644" stroke-width="2"/>
+   <circle cx="195" cy="168" r="132" fill="none" stroke="#ffcf89" stroke-width="1.5" stroke-dasharray="17 6 2 6"/>
+   <g fill="none" stroke="#ffcc82" stroke-linecap="round">
+    <path d="M112 63L134 92 M276 63L254 92 M93 115L70 103 M295 115L317 103" stroke-width="5"/>
+    <path d="M9 181H72L103 163 M381 181H318L287 163 M42 196H99 M348 196H291" stroke-width="2"/>
+   </g>
+   <g fill="#ffdf99"><path d="M58 66L63 83L80 88L63 93L58 110L53 93L36 88L53 83Z M338 202L343 217L358 222L343 227L338 242L333 227L318 222L333 217Z M266 29L270 39L280 43L270 47L266 57L262 47L252 43L262 39Z"/></g>
+   <use href="#ox" x="70" y="56" width="250" height="227"/>
+   <path fill="#2a1922" stroke="#f9bc70" stroke-width="2" d="M112 284L132 266H258L279 284L258 302H132Z"/>
+   <text x="195" y="290" fill="#ffd482" letter-spacing="4" font-size="15" font-weight="bold" text-anchor="middle">阿丑在岗</text>
+  </svg>
+ </section>
+ <section id="workspace" hidden>
+  <div class="toolbar">
+   <div class="sourceBox">
+    <svg class="badge itto" viewBox="0 0 240 218" role="img" aria-label="阿丑"><use href="#ox"/></svg>
+    <div><h2 id="source"></h2><span id="mapName" class="muted"></span></div>
+   </div>
+   <div class="journey">
+    <span id="counts" class="muted"></span>
+    <svg class="rail itto" viewBox="0 0 200 34" role="img" aria-label="鬼兜虫校对进度">
+     <path d="M17 17H183" stroke="#70534c" stroke-width="4" stroke-linecap="round"/>
+     <path d="M17 17H183" stroke="#ecd6ad" stroke-width="1.5" stroke-dasharray="1 8"/>
+     <path id="trail" d="M17 17H17" stroke="#ffcf75" stroke-width="4" stroke-linecap="round"/>
+     <g id="beetle" transform="translate(17 17)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-7 -6L-12 -12 M0 -6L0 -14 M6 -6L12 -11 M-7 6L-12 12 M0 6V14 M6 6L12 11" stroke="#ffc56e" stroke-width="2.5"/>
+      <ellipse cx="-2" cy="0" rx="12" ry="9" fill="#ab77df" stroke="#281529" stroke-width="2"/>
+      <path d="M-11 0H4 M0 -8Q6 0 0 8" stroke="#59316d" stroke-width="2"/>
+      <path d="M10 -2L15 -9L15 -2L11 0L15 2L15 9L10 2" fill="#ffe19b" stroke="#ffe19b" stroke-width="1.5"/>
+      <ellipse cx="6" cy="0" rx="4" ry="6" fill="#602d77" stroke="#27172e" stroke-width="1.5"/>
+      <path d="M-8 -4H-5 M-8 4H-5" stroke="#ffeaaa" stroke-width="2"/>
+     </g>
+    </svg>
+    <progress class="minimal" id="bar" max="1" value="0" aria-label="收集点校对进度"></progress>
+    <span id="progress" role="status"></span>
+   </div>
+  </div>
+    <div class="layout">
+      <div>
+        <section class="card">
+          <div class="cardhead"><h2>轨迹与标记</h2><div class="row"><select id="layer" aria-label="选择地图层"></select><button id="fit">适应视图</button><button id="add">＋ 补录点</button></div></div>
+          <canvas id="map" role="img" aria-label="分段轨迹。选择标记，或拖动标记以调整位置。"></canvas>
+          <div class="legend"><span><i class="dot path"></i>分段轨迹</span><span><i class="dot"></i>待核对</span><span><i class="dot good"></i>已核对</span><span id="coords" class="time"></span></div>
+        </section>
+        <section class="card below">
+          <div class="cardhead">
+            <div class="switch" role="group" aria-label="列表类型"><button id="points" aria-pressed="true">收集点</button><button id="waypoints" aria-pressed="false">路径点</button></div>
+            <div class="row" id="picker"><button id="pending" title="选择当前地图层下一个待核对的收集点">下一处待核对</button><button id="prev" aria-label="上一页">‹</button><small id="page"></small><button id="next" aria-label="下一页">›</button></div>
+          </div>
+          <div id="rows" role="group" aria-label="路线点列表"></div>
+        </section>
+      </div>
+      <section class="card">
+        <div class="cardhead"><h2 id="selected">校对详情</h2><span class="pill" id="flag">未选择</span></div>
+        <p id="noSelection" class="muted">从列表或图上选择一点，或点击「补录点」后在图上定位。</p>
+        <form id="form" hidden>
+          <img id="photo" alt="事件前的参考帧" hidden>
+          <div id="signals"></div>
+          <div id="specific"><label>类型<select id="kind"><option value="chest">宝箱</option><option value="oculus">神瞳</option><option value="wingdrop">影生翼滴</option><option value="button">纽扣</option><option value="blueprint">枪械蓝图</option><option value="mora">摩拉堆</option><option value="spincrystal">旋曜玉帛</option><option value="investigate">调查</option><option value="other">其他</option></select></label>
+            <label>收集编号（人工确认，可留空）<input type="number" id="collectionID" min="1" max="99999" step="1" placeholder="不是路线点 ID"></label>
+          </div>
+          <label>区域标记（独立于地图层）<select id="realm">
+            <option value="">未标记</option><option value="unknown">影域，序号待定</option>
+            <option value="1">影域 1</option><option value="2">影域 2</option><option value="3">影域 3</option>
+            <option value="4">影域 4</option><option value="5">影域 5</option>
+          </select></label>
+          <label id="hintBox">提示<textarea id="hint" rows="2" maxlength="2048"></textarea></label>
+          <div class="pair">
+            <label>X 坐标<input type="number" id="x" required step="any" min="-1000000000" max="1000000000"></label>
+            <label>Y 坐标<input type="number" id="y" required step="any" min="-1000000000" max="1000000000"></label>
+          </div>
+          <div class="pair">
+            <label>地图层<input type="number" id="floor" required step="1" min="0" max="2147483647"></label>
+            <label>分段<input type="number" id="segment" required step="1" min="0" max="2147483647"></label>
+          </div>
+          <label>视频时间（秒）<input type="number" id="t" required step="any" min="0" max="1000000000"></label>
+          <div class="actions"><button type="submit" id="apply" class="primary">保存并核对</button><button type="button" id="remove" class="danger">删除</button></div>
+          <p class="tip">表单改动需先保存。拖动标记可微调位置，导出后保留修改；原文件不会被覆盖。</p>
+        </form>
+      </section>
+    </div>
+  </section>
+  <footer>图中单位为原始地图像素，原点在左上；不同分段和地图层之间不会连线。候选来自视觉与字幕线索，请逐项核对。只记录主题偏好，不保存路线副本。</footer>
+</main>
+<template id="linkedPayload"><!--LINKED_BYTES--></template>
+<template id="seriesPayload"><!--SERIES_BYTES--></template>
+<template id="payload"><!--ROUTE_BYTES--></template>
+<script id="codec">
+"use strict";
+const GRoute = (() => {
+ const max = 128 * 1024 * 1024, maxJson = 8 * 1024 * 1024, maxThumb = 512 * 1024;
+ const enc = new TextEncoder(), dec = new TextDecoder('utf-8',{fatal:true});
+ const thumb = /^thumbs\/[A-Za-z0-9_-]{1,64}\.webp$/;
+ const types = ['chest','oculus','wingdrop','button','blueprint','mora','spincrystal','investigate','other'];
+ const check = (yes, why) => { if(!yes) throw Error(why || '路线包格式不正确'); };
+ const number = v => Number.isFinite(v) && Math.abs(v) <= 1e9;
+ const index = v => Number.isInteger(v) && v >= 0 && v <= 2147483647;
+ const crcTable = Uint32Array.from({length:256},(_,x)=>{
+   for(let b=0;b<8;b++) x=(x&1)?(0xedb88320^(x>>>1)):(x>>>1);
+   return x>>>0;
+ });
+ function crc32(bytes){
+   let c=0xffffffff;
+   for(const v of bytes)c=crcTable[(c^v)&255]^(c>>>8);
+   return (c^0xffffffff)>>>0;
+ }
+ function webp(b){
+   if(b.length < 30 || b.length > maxThumb || dec.decode(b.subarray(0,4))!=='RIFF' ||
+      dec.decode(b.subarray(8,12))!=='WEBP') return false;
+   const v = new DataView(b.buffer,b.byteOffset,b.byteLength);
+   if(v.getUint32(4,true)+8!==b.length)return false;
+   const kind=dec.decode(b.subarray(12,16));
+   if(kind==='VP8 ') return (v.getUint16(26,true)&16383)===480 && (v.getUint16(28,true)&16383)===270;
+   if(kind==='VP8L') return (v.getUint32(21,true)&16383)===479 && ((v.getUint32(21,true)>>>14)&16383)===269;
+   if(kind==='VP8X') return !(b[20]&2) && (v.getUint32(24,true)&0xffffff)===479 &&
+      (b[27]|b[28]<<8|b[29]<<16)===269;
+   return false;
+ }
+ function validate(r,images){
+   check(r && r.format_version===1 && typeof r.map==='string' && r.map.length<=255 &&
+          /^[^/\\:\x00-\x1f]+\.gmap$/.test(r.map),'需要 v1 路线和有效地图名');
+   check(!('source' in r)||typeof r.source==='string'||(r.source&&typeof r.source==='object'&&!Array.isArray(r.source)),'来源无效');
+   check(!('title' in r)||typeof r.title==='string','标题无效');
+   check(!('map_sha256' in r)||(typeof r.map_sha256==='string' && /^[a-f0-9]{64}$/.test(r.map_sha256)),'地图摘要无效');
+   check(Array.isArray(r.points)&&r.points.length<=4096 && Array.isArray(r.waypoints)&&
+         r.waypoints.length<=50000&&r.points.length+r.waypoints.length>0,'路线为空或超出点数上限');
+   if('series' in r)check(r.series&&typeof r.series.bvid==='string'&&/^BV[a-zA-Z0-9]{10}$/.test(r.series.bvid)&&
+     index(r.series.part)&&r.series.part>0&&r.series.part<=9999,'系列编号无效');
+   const ids=new Set(),refs=new Set();
+   for(const key of ['points','waypoints'])for(const p of r[key]){
+     check(p&&number(p.x)&&number(p.y)&&index(p.segment)&&index(p.layer)&&number(p.t)&&p.t>=0,'坐标、地图层或时间无效');
+     check(!('realm' in p)||p.realm==='shadow_realm','区域标记无效');
+     check(!('realm_index' in p)||(p.realm==='shadow_realm'&&index(p.realm_index)&&p.realm_index>0&&p.realm_index<=5),'影域编号无效');
+     if(key==='waypoints')continue;
+     check(!('collection_id' in p)||(index(p.collection_id)&&p.collection_id>0&&p.collection_id<=99999),'收集编号无效');
+     check(typeof p.id==='string'&&/^[A-Za-z0-9_-]{1,64}$/.test(p.id)&&!ids.has(p.id),'点编号无效或重复');
+     ids.add(p.id);
+     check(types.includes(p.kind)&&typeof p.hint==='string'&&p.hint.length<=2048&&typeof p.thumbnail==='string','收集点信息不完整');
+     check(!('confidence' in p)||(number(p.confidence)&&p.confidence>=0&&p.confidence<=1),'置信度无效');
+     if(p.thumbnail){
+       check(thumb.test(p.thumbnail)&&images.has(p.thumbnail)&&webp(images.get(p.thumbnail)),'参考帧缺失或不是 480×270 WebP');
+       refs.add(p.thumbnail);
+     }
+   }
+   // Preserve v1 segment-entry images even if a segment only has
+   // waypoints. Re-validate edit-time links rather than silently dropping
+   // an anchor (or allowing an orphan to be exported).
+   if('teleports' in r){
+     check(Array.isArray(r.teleports)&&r.teleports.length<=4096,'传送段列表无效');
+     if(!r.teleports.length)return refs;
+     const starts=new Map(),seen=new Set();
+     for(const key of ['waypoints','points'])for(const p of r[key])
+       if(!starts.has(p.segment))starts.set(p.segment,p.layer);
+     const info=r.map_info;
+     if('map_info' in r)check(info&&index(info.width)&&index(info.height)&&index(info.layers)&&
+       info.width>=32&&info.height>=32&&info.width<=65535&&info.height<=65535&&
+       info.width*info.height<=268435456&&info.layers>=1&&info.layers<=64,'传送图范围无效');
+     for(const a of r.teleports){
+       check(a&&index(a.segment)&&!seen.has(a.segment)&&starts.has(a.segment)&&
+         starts.get(a.segment)===a.layer&&a.layer<(info?.layers??64),'传送段缺失、重复或图层不符，请撤销相关修改');
+       seen.add(a.segment);
+       check(number(a.x)&&number(a.y)&&a.x>=0&&a.y>=0&&a.x<(info?.width??65535)&&a.y<(info?.height??65535)&&
+         ['waypoint','statue'].includes(a.kind),'传送点坐标或类型无效');
+       check(typeof a.label==='string'&&a.label.trim()&&enc.encode(a.label).length<=256&&
+         !/[\x00-\x1f\x7f]/.test(a.label),'传送点名称无效');
+       const name=a.thumbnail;
+       check(typeof name==='string'&&thumb.test(name)&&images.has(name)&&webp(images.get(name)),
+         '传送图缺失或不是 480×270 WebP');
+       refs.add(name);
+     }
+   }
+   return refs;
+ }
+ function decode(bytes){
+   check(bytes.length>=22&&bytes.length<=max,'文件大小超限');
+   const view=new DataView(bytes.buffer,bytes.byteOffset,bytes.byteLength);
+   const u16=i=>view.getUint16(i,true),u32=i=>view.getUint32(i,true);
+   const end=bytes.length-22,n=u16(end+10),central=u32(end+16);
+   check(u32(end)===0x06054b50&&u32(end+4)===0&&n===u16(end+8)&&n>=1&&n<=4097&&
+     u16(end+20)===0&&central+u32(end+12)===end,'不支持的 ZIP 目录');
+   const images=new Map(),seen=new Set();
+   let r=null,c=central,next=0;
+   for(let i=0;i<n;i++){
+     const len=u16(c+28),local=u32(c+42),size=u32(c+24),crc=u32(c+16);
+     check(u32(c)===0x02014b50&&u16(c+10)===0&&!(u16(c+8)&~2048)&&u32(c+20)===size&&
+        !u16(c+30)&&!u16(c+32)&&!u16(c+34)&&(u16(c+40)&0xf000)!==0xa000&&len<=80&&local===next,'只支持 v1 无压缩路线包');
+     const name=dec.decode(bytes.subarray(c+46,c+46+len));
+     check(!seen.has(name.toLowerCase())&&(i===0?name==='route.json':thumb.test(name))&&
+       len===name.length&&size>0&&size<=(i===0?maxJson:maxThumb),'非法条目或大小超限');
+     seen.add(name.toLowerCase());
+     check(u32(local)===0x04034b50&&u16(local+6)===u16(c+8)&&u16(local+8)===0&&u32(local+14)===crc&&
+       u32(local+18)===size&&u32(local+22)===size&&u16(local+26)===len&&!u16(local+28)&&
+       dec.decode(bytes.subarray(local+30,local+30+len))===name,'本地文件头不一致');
+     const begin=local+30+len;
+     next=begin+size;
+     check(next<=central,'条目越界');
+     const data=bytes.subarray(begin,next);
+     check(crc32(data)===crc,'校验失败：文件已损坏');
+     if(!i)r=JSON.parse(dec.decode(data));else images.set(name,data);
+     c+=46+len;
+   }
+   check(next===central&&c===end,'目录长度不匹配');
+   check(validate(r,images).size===images.size,'路线含未引用图片');
+   return {route:r,images};
+ }
+ function encode(route,images){
+   const refs=validate(route,images);
+   const raw=enc.encode(JSON.stringify(route));
+   check(raw.length<=maxJson,'路线 JSON 超出 8 MiB');
+   const entries=[['route.json',raw], ...[...refs].sort().map(k=>[k,images.get(k)])];
+   let total=22;
+   for(const [name,b] of entries)total+=76+2*name.length+b.length;
+   check(total<=max,'路线包超出 128 MiB');
+   const out=new Uint8Array(total),v=new DataView(out.buffer);
+   const s=(i,n)=>v.setUint16(i,n,true),d=(i,n)=>v.setUint32(i,n,true);
+   let local=0,central=entries.reduce((n,[k,b])=>n+30+k.length+b.length,0),c=central;
+   for(const [name,data] of entries){
+     const key=enc.encode(name),crc=crc32(data);
+     d(local,0x04034b50);s(local+4,20);s(local+12,0x2821);d(local+14,crc);
+     d(local+18,data.length);d(local+22,data.length);s(local+26,key.length);
+     out.set(key,local+30);out.set(data,local+30+key.length);
+     d(c,0x02014b50);s(c+4,20);s(c+6,20);s(c+14,0x2821);d(c+16,crc);
+     d(c+20,data.length);d(c+24,data.length);s(c+28,key.length);d(c+38,32);d(c+42,local);
+     out.set(key,c+46);
+     local+=30+key.length+data.length;c+=46+key.length;
+   }
+   d(c,0x06054b50);s(c+8,entries.length);s(c+10,entries.length);d(c+12,c-central);d(c+16,central);
+   return out;
+ }
+ return {decode,encode,validate,max};
+})();
+</script>
+
+<script id="editor">
+"use strict";
+(()=>{
+const $=id=>document.getElementById(id), canvas=$('map'), ctx=canvas.getContext('2d');
+const names={chest:'宝箱',oculus:'神瞳',wingdrop:'影生翼滴',button:'纽扣',blueprint:'枪械蓝图',mora:'摩拉堆',spincrystal:'旋曜玉帛',investigate:'调查',other:'其他'};
+const evidence={'counter:+1':'编号 +1','prompt:gone':'交互条消失','loot:row':'拾取条','loot:ocr':'拾取文字',
+  caption:'字幕',speech:'语音',chapter:'章节',manual:'手动补录'};
+const pageSize=80,history=[];
+let route=null,images=new Map(),mode='points',chosen=null,layer=-1,page=0,addMode=false,dirty=false;
+let bounds=null,toScreen=null,toWorld=null,drag=null,preview=null,editPending=false;
+const list=()=>route[mode], visible=p=>layer<0||p.layer===layer;
+function stamp(t){
+ const ticks=Math.round(t*100);
+ return String(Math.floor(ticks/6000)).padStart(2,'0')+':'+((ticks%6000)/100).toFixed(2).padStart(5,'0');
+}
+const themeKey='TeyvatGuide.reviewer.theme.v1', initial=['阿丑已就位！挑一条本地路线，开工吧。','请导入本地路线。'];
+let themed=true,lastNotice=initial,revision=0,serial=0,savedRevision=0,reading=false;
+function tell(msg,error=false,plain=msg){
+ lastNotice=[msg,plain,error];
+ $('feedback').textContent=themed?msg:plain;
+ $('feedback').className=error?'error':'';
+}
+function setTheme(theme,remember=true){
+ themed=theme!=='minimal';
+ const value=themed?'itto':'minimal';
+ document.documentElement.dataset.theme=value;
+ document.title=themed?'荒泷派摸箱工作台 · Itto Edition':'TeyvatGuide · 路线校对';
+ for(const key of ['itto','minimal'])$(key).setAttribute('aria-pressed',String(value===key));
+ if(remember)try{localStorage.setItem(themeKey,value);}catch{/* Local file policies may disable storage. */}
+ // Redrawing, not rendering the form, preserves unsaved values and undo history.
+ tell(lastNotice[0],lastNotice[2],lastNotice[1]);draw();
+}
+let preferred='itto';
+try{preferred=localStorage.getItem(themeKey)||'itto';}catch{}
+setTheme(preferred,false);
+$('itto').onclick=()=>setTheme('itto');
+$('minimal').onclick=()=>setTheme('minimal');
+function protect(callback){try{return callback();}catch(err){tell(err.message||'操作失败',true);}}
+function safeToLeave(){return !editPending || confirm('表单改动还没有保存，放弃这次修改？');}
+let series=null,activePart=null,linked=new Map(),checksByPart=new Map();
+const roleNames={main:'正片',summary:'汇总',correction:'查漏补缺'};
+const stateNames={metadata_only:'仅标题',not_selected:'未选',missing:'缺视频',ambiguous:'重名',failed:'失败',learned:'待导入'};
+const why={candidate_only:'暂定编号',duplicate:'重号',outside_title:'标题外',not_numbered_in_title:'未列编号',no_number:'无编号'};
+const validID=n=>Number.isInteger(n)&&n>0&&n<=99999;
+const isRecord=o=>o&&typeof o==='object'&&!Array.isArray(o);
+const titleText=t=>typeof t==='string'&&t.length<=2048&&t.trim().length>0;
+const basename=/^[a-zA-Z0-9][A-Za-z0-9_-]{0,95}\.groute$/;
+function ensure(ok,message){if(!ok)throw Error(message);}
+function decodeSeries(bytes){
+ ensure(bytes.length<=2097152,'清单不能超过 2 MiB');
+ const doc=JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(bytes));
+ ensure(isRecord(doc)&&doc.format_version===1&&typeof doc.bvid==='string'&&/^BV[a-zA-Z0-9]{10}$/.test(doc.bvid)&&
+   titleText(doc.title)&&Array.isArray(doc.parts)&&doc.parts.length>=1&&doc.parts.length<=256,'不是有效的 v1 系列清单');
+ if('map_sha256' in doc)ensure(typeof doc.map_sha256==='string'&&/^[a-f0-9]{64}$/.test(doc.map_sha256),'清单地图摘要无效');
+ const numbers=new Set(),paths=new Set();
+ for(const p of doc.parts){
+   ensure(isRecord(p)&&validID(p.part)&&p.part<=9999&&!numbers.has(p.part)&&titleText(p.title)&&
+    Object.hasOwn(roleNames,p.role),'分 P 标题、角色或编号无效');
+   numbers.add(p.part);
+   ensure(p.route===null||(typeof p.route==='string'&&basename.test(p.route)&&
+     !/^(?:con|prn|aux|nul|com[1-9]|lpt[1-9])\.groute$/i.test(p.route)&&!paths.has(p.route.toLowerCase())),
+     '路线文件名重复或不安全，只能是同目录下的 .groute 文件名');
+   if(p.route)paths.add(p.route.toLowerCase());
+   else ensure(!('actual' in p||'reconciliation' in p),'无路线的分 P 不能包含观测候选');
+   if('status' in p)ensure(Object.hasOwn(stateNames,p.status)&&((p.status==='learned')===!!p.route),'分 P 状态不符');
+   p.expected??={ids:{}};
+   const e=p.expected;
+   ensure(isRecord(e)&&isRecord(e.ids),'标题统计缺失');
+   for(const [k,values] of Object.entries(e.ids)){
+     ensure(Object.hasOwn(names,k)&&Array.isArray(values)&&values.length>0&&values.length<=4096&&
+      values.every((v,i)=>validID(v)&&(!i||v===values[i-1]+1)),'标题编号无效');
+   }
+   if('realms' in e)ensure(Array.isArray(e.realms)&&e.realms.every(v=>validID(v)&&v<=5),'影域编号无效');
+   if('quests' in e)ensure(Array.isArray(e.quests)&&e.quests.every(titleText),'任务标签无效');
+ }
+ return doc;
+}
+function account(points,expected){
+ const counts={},logs={},confirmed_ids={},unresolved=[],ids={},missing={},unexpected={},duplicates={},unverified={};
+ const count_delta={},unscoped_counts={};
+ for(const p of points){
+   const n=p.collection_id??p.label;if(!validID(n))continue;
+   const rows=logs[p.kind]??=new Map();rows.set(n,(rows.get(n)||0)+1);
+ }
+ for(const p of points){
+   const k=p.kind,n=p.collection_id??p.label,wanted=expected.ids[k];
+   counts[k]=(counts[k]||0)+1;
+   let reason='';
+   if(!validID(n))reason='no_number';
+   else{
+     const rows=logs[k];
+     if(!wanted?.includes(n))reason=wanted?'outside_title':'not_numbered_in_title';
+     else if(rows.get(n)>1)reason='duplicate';
+     else if(p.reviewed===true&&'collection_id' in p)(confirmed_ids[k]??=[]).push(n);
+     else reason='candidate_only';
+   }
+   if(reason)unresolved.push({id:p.id,kind:k,reason});
+ }
+ const numeric=(a,b)=>a-b;
+ for(const [k,rows] of Object.entries(logs)){
+   const values=ids[k]=[...rows.keys()].sort(numeric);
+   const extra=values.filter(n=>!expected.ids[k]?.includes(n)),dup=values.filter(n=>rows.get(n)>1);
+   if(extra.length&&expected.ids[k])unexpected[k]=extra;
+   if(dup.length)duplicates[k]=dup;
+   confirmed_ids[k]?.sort(numeric);
+ }
+ for(const [k,values] of Object.entries(expected.ids)){
+   const miss=values.filter(n=>!logs[k]?.has(n)),wait=values.filter(n=>!confirmed_ids[k]?.includes(n));
+   if(miss.length)missing[k]=miss;
+   if(wait.length)unverified[k]=wait;
+   count_delta[k]=(counts[k]||0)-values.length;
+ }
+ for(const [k,n] of Object.entries(counts))if(!expected.ids[k])unscoped_counts[k]=n;
+ return {actual:{counts,ids,confirmed_ids,reviewed_points:points.filter(p=>p.reviewed===true).length},
+         reconciliation:{missing,unexpected,duplicates,unverified,unresolved,count_delta,unscoped_counts}};
+}
+function element(tag,text){const el=document.createElement(tag);el.textContent=text;return el;}
+function ranges(ids){
+ if(!ids?.length)return '—';
+ const chunks=[];
+ for(let i=0;i<ids.length;i++){const a=ids[i];while(ids[i+1]===ids[i]+1)i++;
+   chunks.push(a===ids[i]?String(a):a+'–'+ids[i]);}
+ return chunks.join('、');
+}
+function progressOf(model,part,report=account(model.points,part.expected)){
+ const n=report.actual.reviewed_points,m=model.points.length;
+ const absent=Object.values(report.reconciliation.missing).reduce((sum,ids)=>sum+ids.length,0);
+ return '核对 '+n+'/'+m+(absent?' · 缺 '+absent:'');
+}
+function renderSeries(){
+ if(!series)return;
+ const p=activePart,e=p.expected;
+ const report=route?account(route.points,e):null;
+ if(route)checksByPart.set(p.part,progressOf(route,p,report));
+ const summary=series.parts.filter(q=>q.role==='main').length;
+ $('seriesTitle').textContent=series.title;
+ $('seriesSummary').textContent=series.bvid+'  ·  '+series.parts.length+' P（正片 '+summary+'） ·  本页已打开 '+linked.size+' / '+series.parts.length+' 份路线';
+ $('seriesScope').textContent='这里统计路线校对进度，不读取 Windows 的 F9 标记或游戏收集进度。只打开手动选择的文件。';
+ const grid=$('partGrid');
+ const before=grid.scrollTop;
+ grid.replaceChildren();
+ for(const q of series.parts){
+   const button=element('button',''),status=linked.has(q.part)?checksByPart.get(q.part):q.route?'待导入':stateNames[q.status]||'仅标题';
+   const label=titleText(q.expected.label)?q.expected.label:q.title;
+   button.append(element('strong','P'+q.part),element('span',label),element('small',status));
+   button.title=q.title;button.dataset.part=String(q.part);
+   button.setAttribute('aria-pressed',String(q===p));button.onclick=()=>selectPart(q);
+   grid.append(button);
+ }
+ grid.scrollTop=before;
+ $('partTitle').textContent='P'+p.part+' · '+roleNames[p.role]+'  '+p.title;
+ $('partStatus').textContent=(p.duration&&Number.isSafeInteger(p.duration)?stamp(p.duration)+'  ·  ':'')+
+   (route?'实际读取 '+route.waypoints.length+' 个路径点、'+route.points.length+' 个候选点。':
+    p.route?'待手动选择 '+p.route+'。尚未验证此路线，不展示清单里的候选数。':
+    (stateNames[p.status]||'仅标题')+'，无可用路线。这里不生成坐标。');
+ const kindRows=$('kindRows');kindRows.replaceChildren();
+ const shown=new Set([...Object.keys(e.ids),...Object.keys(report?.actual.counts||{})]);
+ for(const k of shown){
+   const title=e.ids[k],box=element('div','');
+   box.append(element('strong',names[k]+'  '),element('em',title?'#'+ranges(title):'未列编号'));
+   box.append(element('small','标题 '+(title?.length??'—')+' · 候选 '+(report?report.actual.counts[k]||0:'—')+
+     ' · 确认 '+(report?report.actual.confirmed_ids[k]?.length||0:'—')));
+   if(report)box.append(element('small','候选号 '+ranges(report.actual.ids[k])));
+   kindRows.append(box);
+ }
+ const notes=[];
+ if(Number.isInteger(e.achievement_count))notes.push('成就数累计 '+e.achievement_count+'（不是宝箱编号）');
+ if(e.duplicate_counts?.chest)notes.push('复查 '+e.duplicate_counts.chest+' 个旧箱，不另计');
+ if(e.realms?.length)notes.push('影域 '+e.realms.join('、')+'（标题未给起止时间）');
+ if(e.quests?.length)notes.push('任务标签：'+e.quests.join('、'));
+ if(report)notes.push('OCR 只作候选；填入收集编号并核对后才算确认。');
+ $('auditNotes').textContent=notes.join(' · ');
+ const differences=$('differences'),pending=$('unresolved');
+ differences.replaceChildren();pending.replaceChildren();
+ if(!report)return;
+ const checks=report.reconciliation;
+ for(const [code,label] of Object.entries({missing:'缺号',unexpected:'标题外',duplicates:'重号',unverified:'未确认'})){
+   const fields=Object.entries(checks[code]).map(([k,values])=>names[k]+' '+ranges(values));
+   if(fields.length)differences.append(element('div',label+'：'+fields.join('；')));
+ }
+ if(checks.unresolved.length)pending.append(element('span','待查 '+checks.unresolved.length+'：'));
+ for(const row of checks.unresolved.slice(0,80)){
+   const button=element('button',row.id+' · '+names[row.kind]+' · '+why[row.reason]);
+   button.onclick=()=>{
+     if(!safeToLeave())return;
+     chosen=route.points.find(i=>i.id===row.id);mode='points';layer=-1;bounds=null;addMode=false;
+     render();$('kind').focus();
+   };
+   pending.append(button);
+ }
+ if(checks.unresolved.length>80)pending.append(element('span','其余请从下方收集点列表核对。'));
+}
+function hideRoute(){
+ if(preview)URL.revokeObjectURL(preview);
+ preview=route=chosen=bounds=drag=null;images=new Map();history.length=0;dirty=editPending=false;
+ $('workspace').hidden=true;$('save').disabled=$('undo').disabled=true;
+ $('photo').removeAttribute('src');$('empty').hidden=!!series;
+}
+function binding(doc,file,model){
+ const link=model.route.series;
+ ensure(link?.bvid===doc.bvid,'所选路线缺少匹配的系列编号');
+ const part=doc.parts.find(q=>q.part===link.part);
+ ensure(part&&part.route===file.name,'文件名或分 P 编号与清单不符，请选择清单中列出的原名文件');
+ if(doc.map)ensure(doc.map===model.route.map,'路线和清单地图名称不符');
+ if(doc.map_sha256)ensure(model.route.map_sha256===doc.map_sha256,'路线和清单地图摘要不符');
+ return part;
+}
+async function openPart(q){
+ const file=linked.get(q.part);
+ if(file){
+   const bytes=new Uint8Array(await file.arrayBuffer());
+   const model=GRoute.decode(bytes);binding(series,file,model);
+   activePart=q;load(bytes,model);tell('已验证 P'+q.part+' 路线。修改后请先导出本 P，再导出清单。');
+ }else{activePart=q;hideRoute();renderSeries();tell('已选择 P'+q.part+'。标题信息不代表已经取得路线。');}
+ $('partGrid').querySelector('[aria-pressed="true"]')?.scrollIntoView({block:'nearest'});
+}
+async function selectPart(q){
+ if(reading||q===activePart)return;
+ if(dirty||editPending){tell('切换前请先保存并导出当前分 P，或撤销改动。',true);return;}
+ reading=true;
+ try{await openPart(q);}catch(err){tell(err.message,true);}finally{reading=false;}
+}
+async function importSeries(files,embedded=null){
+ if(reading||(!files.length&&!embedded))return;
+ if(dirty||editPending){tell('请先导出当前路线或撤销改动。',true);return;}
+ reading=true;
+ try{
+   const manifest=files.filter(f=>/\.json$/i.test(f.name));
+   const packages=files.filter(f=>/\.groute$/i.test(f.name));
+   ensure(manifest.length<=1&&packages.length+manifest.length===files.length&&packages.length<=256,
+     '请选择一份 series.json 和对应的 .groute 文件。');
+   ensure(!manifest.length||manifest[0].size<=2097152,'清单不能超过 2 MiB');
+   const fresh=!!embedded||manifest.length>0;
+   const doc=embedded?decodeSeries(embedded):manifest.length?
+       decodeSeries(new Uint8Array(await manifest[0].arrayBuffer())):series;
+   ensure(doc,'请先选择 series.json。');
+   const next=fresh?new Map():new Map(linked),added=new Set();
+   const summaries=fresh?new Map():new Map(checksByPart);
+   let first=null,total=0;
+   // Validate every file before swapping state. No file paths, fetch or external resources.
+   for(const file of packages){
+     total+=file.size;ensure(file.size<=GRoute.max&&total<=1024*1024*1024,'单包上限 128 MiB，每批上限 1 GiB');
+     const model=GRoute.decode(new Uint8Array(await file.arrayBuffer()));
+     const part=binding(doc,file,model);
+     ensure(!added.has(part.part),'选择了重复的分 P 文件');
+     added.add(part.part);next.set(part.part,file);first??=part;
+     summaries.set(part.part,progressOf(model.route,part));
+   }
+   if(dirty||editPending)throw Error('导入期间编辑了路线，已保留当前内容。');
+   series=doc;linked=next;checksByPart=summaries;$('series').hidden=false;
+   const target=fresh?(doc.parts.find(p=>next.has(p.part))||doc.parts[0]):(added.has(activePart.part)?activePart:first||activePart);
+   await openPart(target);
+ }catch(err){tell(err.message||'分 P 导入失败',true);}
+ finally{reading=false;}
+}
+function download(data,name,type){
+ const url=URL.createObjectURL(new Blob([data],{type})),a=document.createElement('a');
+ a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),30000);
+}
+$('openSeries').onclick=()=>$('seriesUpload').click();
+$('attachParts').onclick=()=>$('partsUpload').click();
+for(const id of ['seriesUpload','partsUpload'])$(id).onchange=ev=>{
+ const files=[...ev.target.files];ev.target.value='';importSeries(files);
+};
+$('exportSeries').onclick=async()=>{
+ if(!series||reading)return;
+ if(dirty||editPending){tell('请先保存并导出本 P 的路线。',true);return;}
+ reading=true;
+ try{
+   const copy=structuredClone(series);
+   for(const p of copy.parts){
+     if(!p.route)continue;
+     const file=linked.get(p.part);
+     ensure(file,'请先加载清单列出的全部路线，以免导出过期统计。缺少 '+p.route);
+     const model=GRoute.decode(new Uint8Array(await file.arrayBuffer()));
+     binding(copy,file,model);Object.assign(p,account(model.route.points,p.expected));
+     if(p.samples){p.samples.points=model.route.points.length;p.samples.waypoints=model.route.waypoints.length;}
+   }
+   ensure(!dirty&&!editPending,'存在未导出的路线，已中止清单导出。');
+   const data=new TextEncoder().encode(JSON.stringify(copy,null,2)+'\n');
+   ensure(data.length<=2097152,'清单超过 2 MiB');
+   download(data,'series.json','application/json');
+   tell('清单已生成。请与各 P 的同名 .groute 放在一起，核对下载名是否被浏览器改动。');
+ }catch(err){tell(err.message,true);}finally{reading=false;}
+};
+
+function load(bytes,decoded=null){
+ const model=decoded||GRoute.decode(bytes);
+ if(!decoded){series=activePart=null;linked.clear();checksByPart.clear();$('series').hidden=true;}
+ route=model.route;images=model.images;layer=-1;mode='points';history.length=0;
+ if(!route.points.length)mode='waypoints';
+ chosen=list()[0]||null;dirty=false;revision=serial=savedRevision=0;bounds=null;drag=null;addMode=false;page=0;
+ $('workspace').hidden=false;$('empty').hidden=true;$('save').disabled=false;
+ $('source').textContent=route.title||'未命名路线';$('mapName').textContent=route.map;
+ render();tell('阿丑领路！点选标记，拖动就能调整位置。',false,'已载入路线。点击列表或图上的点可核对，拖动可调整位置。');
+}
+$('open').onclick=$('choose').onclick=()=>$('upload').click();
+async function importFile(file){
+ if(!file||reading)return;
+ if(/\.json$/i.test(file.name))return importSeries([file]);
+ if(file.size>GRoute.max){tell('文件不能超过 128 MiB',true);return;}
+ reading=true;$('open').disabled=$('choose').disabled=true;
+ try{
+   const bytes=new Uint8Array(await file.arrayBuffer());
+   if((dirty||editPending)&&!confirm('切换路线会丢弃未导出的修改，继续？'))return;
+   load(bytes);
+ }catch(err){tell(err.message||'无法读取文件',true);}
+ finally{reading=false;$('open').disabled=$('choose').disabled=false;}
+}
+$('upload').onchange=ev=>{
+ const file=ev.target.files[0];ev.target.value='';importFile(file);
+};
+window.addEventListener('dragover',e=>e.preventDefault());
+window.addEventListener('drop',e=>{
+ e.preventDefault();
+ const files=[...e.dataTransfer.files];
+ if(files.some(f=>/\.json$/i.test(f.name))||(series&&files.length>1))return importSeries(files);
+ if(e.dataTransfer.files.length!==1){tell('一次请只拖入一个本地路线文件。',true);return;}
+ importFile(e.dataTransfer.files[0]);
+});
+$('save').onclick=()=>protect(()=>{
+ if(editPending){tell('请先点击表单底部的保存按钮，再导出。',true);return;}
+ const data=GRoute.encode(route,images);
+ const name=activePart?.route||'reviewed.groute';
+ download(data,name,'application/zip');
+ if(activePart)linked.set(activePart.part,new File([data],name,{type:'application/zip'}));
+ savedRevision=revision;dirty=false;
+ tell('已生成 '+name+'，请检查下载目录。'+(series?'完成后请导出更新后的清单。':''));
+});
+function checkpoint(key=mode){
+ // Only the list being changed is copied. Thumbnail bytes never enter the undo stack.
+ const snapshot=route[key].slice();
+ history.push({snapshot,key,mode,index:list().indexOf(chosen),layer,revision});
+ revision=++serial;
+ if(history.length>25)history.shift();
+ dirty=true;
+}
+$('undo').onclick=()=>{
+ if(!history.length||!safeToLeave())return;
+ const old=history.pop();mode=old.mode;layer=old.layer;route[old.key]=old.snapshot;
+ revision=old.revision;dirty=revision!==savedRevision;
+ chosen=list()[old.index]||null;bounds=null;addMode=false;render();tell('本大爷重来一回！上一步已撤销。',false,'已撤销上一次改动。');
+};
+function replace(point){
+ checkpoint();
+ const row=list(),idx=row.indexOf(chosen);
+ row[idx]=point;row.sort((a,b)=>a.t-b.t);chosen=point;
+ if(layer>=0)layer=point.layer;
+ render();
+}
+function switchTo(next){
+ if(!safeToLeave())return;
+ mode=next;page=0;addMode=false;chosen=list().find(visible)||null;render();
+}
+$('points').onclick=()=>switchTo('points');
+$('waypoints').onclick=()=>switchTo('waypoints');
+$('pending').onclick=()=>{
+ if(!safeToLeave())return;
+ const candidates=route.points.filter(p=>visible(p)&&p.reviewed!==true);
+ if(!candidates.length)return;
+ const next=candidates.find(p=>!chosen||p.t>chosen.t)||
+   candidates.find(p=>p!==chosen)||candidates[0];
+ mode='points';chosen=next;addMode=false;render();
+ tell('已选中 '+next.id+'，请核对参考帧和坐标。');
+};
+$('layer').onchange=()=>{
+ if(!safeToLeave()){$('layer').value=String(layer);return;}
+ layer=Number($('layer').value);bounds=null;page=0;chosen=list().find(visible)||null;render();
+};
+$('fit').onclick=()=>{bounds=null;draw();};
+$('add').onclick=()=>{
+ if(!safeToLeave())return;
+ editPending=false;addMode=!addMode;
+ tell(addMode?'请在轨迹图中单击补录位置。地图层、分段和时间将取自最近的路径点。':'已退出补录模式。');
+ render();
+};
+$('prev').onclick=()=>{page--;showRows(false);};
+$('next').onclick=()=>{page++;showRows(false);};
+$('form').oninput=()=>{editPending=true;tell('有未保存的表单改动。');};
+$('form').onsubmit=e=>{
+ e.preventDefault();
+ if(!chosen)return;
+ const point={...chosen};
+ for(const key of ['x','y','t','segment','layer']){
+   point[key]=Number($(key==='layer'?'floor':key).value);
+ }
+ if(mode==='points'){
+   point.kind=$('kind').value;point.hint=$('hint').value;point.reviewed=true;
+   if($('collectionID').value)point.collection_id=Number($('collectionID').value);else delete point.collection_id;
+ }
+ delete point.realm;delete point.realm_index;
+ if($('realm').value){
+   point.realm='shadow_realm';
+   if($('realm').value!=='unknown')point.realm_index=Number($('realm').value);
+ }
+ bounds=null;replace(point);
+ const plain='修改已保存在当前页面。完成后请导出路线。';
+ tell(mode==='waypoints'?plain:route.points.every(p=>p.reviewed===true)?
+    '鬼兜虫冲线！全部收集点已核对，别忘了导出路线。':'这一处拿下！完成后记得导出路线。',false,plain);
+};
+$('remove').onclick=()=>{
+ if(!chosen||!safeToLeave())return;
+ if(route.waypoints.length+route.points.length<2){tell('请至少保留一个路线点。',true);return;}
+ checkpoint();const index=list().indexOf(chosen);list().splice(index,1);
+ const rows=list().filter(visible);chosen=rows.find(p=>p.t>=chosen.t)||rows.at(-1)||null;
+ bounds=null;render();tell('已删除，可以撤销。');
+};
+function rowLabel(p){
+ return mode==='waypoints'?'路径点':names[p.kind]+(p.reviewed===true?' ✓':'');
+}
+function showRows(center){
+ const items=list().filter(visible);
+ const total=Math.max(1,Math.ceil(items.length/pageSize));
+ if(center&&chosen)page=Math.floor(items.indexOf(chosen)/pageSize);
+ page=Math.max(0,Math.min(page,total-1));
+ $('page').textContent=(page+1)+' / '+total;$('prev').disabled=page===0;$('next').disabled=page>=total-1;
+ const root=$('rows');root.replaceChildren();
+ for(const pt of items.slice(page*pageSize,(page+1)*pageSize)){
+   const button=document.createElement('button');button.className=chosen===pt?'active':'';
+   button.setAttribute('aria-pressed',String(chosen===pt));
+   const detail=mode==='points'?(pt.hint||pt.id):'X '+pt.x.toFixed(1)+'   Y '+pt.y.toFixed(1);
+   for(const value of [stamp(pt.t),rowLabel(pt),detail,'L'+pt.layer+' · S'+pt.segment]){
+     const span=document.createElement('span');span.textContent=value;button.append(span);
+   }
+   button.onclick=()=>{if(safeToLeave()){
+     chosen=pt;addMode=false;render();
+     $('rows').querySelector('.active')?.focus({preventScroll:true});
+   }};
+   root.append(button);
+ }
+ if(!items.length){root.textContent='本层暂无记录，可切换地图层或补录收集点。';}
+ if(center){
+   const active=root.querySelector('.active');
+   if(active){const delta=active.getBoundingClientRect().top-root.getBoundingClientRect().top;
+     if(delta<0||delta>root.clientHeight-active.clientHeight)root.scrollTop+=delta-root.clientHeight/2;
+   }
+ }else root.scrollTop=0;
+}
+function render(){
+ editPending=false;
+ $('undo').disabled=!history.length;
+ for(const key of ['points','waypoints'])$(key).setAttribute('aria-pressed',String(mode===key));
+ $('add').setAttribute('aria-pressed',String(addMode));
+ $('add').textContent=addMode?'取消补录':'＋ 补录点';$('add').classList.toggle('primary',addMode);
+ $('counts').textContent=route.waypoints.length+' 个路径点 · '+route.points.length+' 个收集点';
+ const complete=route.points.filter(p=>p.reviewed===true).length;
+ const total=route.points.length,x=17+166*complete/Math.max(total,1);
+ $('progress').textContent='已核对 '+complete+' / '+total;
+ $('trail').setAttribute('d','M17 17H'+x);
+ $('beetle').setAttribute('transform','translate('+x+' 17)');
+ $('bar').max=total||1;$('bar').value=complete;
+ if(route.stats&&typeof route.stats==='object'){route.stats.points=route.points.length;route.stats.waypoints=route.waypoints.length;}
+ const layers=new Set([...route.waypoints,...route.points].map(p=>p.layer));
+ if(layer>=0&&!layers.has(layer)){layer=-1;bounds=null;}
+ $('pending').disabled=!route.points.some(p=>visible(p)&&p.reviewed!==true);
+ $('layer').replaceChildren(new Option('所有地图层','-1'));
+ for(const i of [...layers].sort((a,b)=>a-b))$('layer').add(new Option('地图层 '+i,String(i)));
+ $('layer').value=String(layer);
+ $('noSelection').hidden=!!chosen;$('form').hidden=!chosen;
+ if(preview){URL.revokeObjectURL(preview);preview=null;}$('photo').removeAttribute('src');$('photo').hidden=true;
+ $('selected').textContent=chosen?(mode==='points'?chosen.id:'路径点 · '+stamp(chosen.t)):'校对详情';
+ $('flag').textContent=!chosen?'未选择':mode==='waypoints'?'轨迹':chosen.reviewed===true?'已核对':'待核对';
+ if(chosen){
+   const pointMode=mode==='points';
+   $('realm').value=chosen.realm==='shadow_realm'?String(chosen.realm_index??'unknown'):'';
+   $('collectionID').value=pointMode?String(chosen.collection_id??''):'';
+   $('specific').hidden=!pointMode;$('hintBox').hidden=!pointMode;
+   $('apply').textContent=pointMode?'保存并核对':'保存路径点';
+   if(pointMode){
+     $('kind').value=chosen.kind;$('hint').value=chosen.hint;
+     if(chosen.thumbnail){
+       preview=URL.createObjectURL(new Blob([images.get(chosen.thumbnail)],{type:'image/webp'}));
+       $('photo').src=preview;$('photo').hidden=false;
+     }
+   }
+   const signals=pointMode&&Array.isArray(chosen.evidence)?chosen.evidence.filter(s=>typeof s==='string'&&Object.hasOwn(evidence,s)).map(s=>evidence[s]):[];
+   if(pointMode&&Number.isInteger(chosen.label))signals.unshift('编号 '+chosen.label);
+   if(pointMode&&Number.isFinite(chosen.thumbnail_t))signals.unshift('参考帧 '+stamp(chosen.thumbnail_t));
+   $('signals').textContent=signals.join(' · ');
+   for(const k of ['x','y','t','segment','layer'])$(k==='layer'?'floor':k).value=String(chosen[k]);
+ }
+ showRows(true);draw();renderSeries();
+}
+function draw(){
+ if(!route)return;
+ const palette=getComputedStyle(document.documentElement);
+ const colors=Object.create(null);
+ const color=k=>colors[k]??=palette.getPropertyValue('--'+k).trim();
+ const w=canvas.clientWidth,h=canvas.clientHeight,ratio=Math.min(2,devicePixelRatio||1);
+ canvas.width=Math.round(w*ratio);canvas.height=Math.round(h*ratio);
+ ctx.setTransform(ratio,0,0,ratio,0,0);
+ const path=route.waypoints.filter(visible),pins=route.points.filter(visible);
+ if(!bounds){
+   let x0=Infinity,y0=Infinity,x1=-Infinity,y1=-Infinity;
+   for(const p of [...path,...pins]){x0=Math.min(x0,p.x);x1=Math.max(x1,p.x);y0=Math.min(y0,p.y);y1=Math.max(y1,p.y);}
+   if(!Number.isFinite(x0)){x0=y0=0;x1=y1=100;}
+   bounds={cx:(x0+x1)/2,cy:(y0+y1)/2,width:Math.max(24,x1-x0),height:Math.max(24,y1-y0),zoom:1};
+ }
+ const k=Math.max(1e-9,Math.min((w-80)/bounds.width,(h-86)/bounds.height)*bounds.zoom);
+ toScreen=p=>[(p.x-bounds.cx)*k+w/2,(p.y-bounds.cy)*k+h/2];
+ toWorld=(x,y)=>({x:Math.round(((x-w/2)/k+bounds.cx)*1000)/1000,y:Math.round(((y-h/2)/k+bounds.cy)*1000)/1000});
+ const grid=10**Math.floor(Math.log10(75/k)),step=grid*k<26?grid*5:grid;
+ ctx.strokeStyle=color('grid');ctx.lineWidth=1;ctx.fillStyle=color('axis');ctx.font='11px monospace';
+ const a=toWorld(0,0),b=toWorld(w,h);
+ for(let i=0,start=Math.ceil(a.x/step)*step;i<140;i++){
+   const x=start+i*step;if(x>b.x)break;const px=toScreen({x,y:0})[0];
+   ctx.beginPath();ctx.moveTo(px,0);ctx.lineTo(px,h);ctx.stroke();ctx.fillText(String(+x.toFixed(3)),px+4,h-9);
+ }
+ for(let i=0,start=Math.ceil(a.y/step)*step;i<120;i++){
+   const y=start+i*step;if(y>b.y)break;const py=toScreen({x:0,y})[1];
+   ctx.beginPath();ctx.moveTo(0,py);ctx.lineTo(w,py);ctx.stroke();ctx.fillText(String(+y.toFixed(3)),5,py-5);
+ }
+ ctx.lineJoin='round';ctx.lineCap='round';let prev=null;
+ for(const p of path){
+   const [x,y]=toScreen(p);
+   if(prev&&prev.segment===p.segment&&prev.layer===p.layer&&prev.realm===p.realm&&prev.realm_index===p.realm_index){
+     ctx.beginPath();ctx.moveTo(...toScreen(prev));ctx.lineTo(x,y);
+     ctx.strokeStyle=p.layer%2?color('route-alt'):color('route');ctx.lineWidth=3;ctx.stroke();
+   }
+   prev=p;
+ }
+ function mark(p,r,paint,diamond=false){
+   const [x,y]=toScreen(p);ctx.beginPath();
+   if(diamond){
+     ctx.moveTo(x,y-r-1);ctx.lineTo(x+r+1,y);ctx.lineTo(x,y+r+1);ctx.lineTo(x-r-1,y);ctx.closePath();
+   }else ctx.arc(x,y,r,0,Math.PI*2);
+   ctx.fillStyle=paint;ctx.fill();
+   ctx.strokeStyle=color('map');ctx.lineWidth=1.4;ctx.stroke();
+ }
+ for(const p of path)mark(p,mode==='waypoints'?4.8:3.3,color('path-dot'));
+ for(const p of pins){
+   mark(p,8,p.reviewed===true?color('done'):color('gold'),p.reviewed===true);const [x,y]=toScreen(p);
+   if(pins.length<40||p===chosen){
+     ctx.fillStyle=color('ink');ctx.font='600 12px sans-serif';const label=names[p.kind]+' · '+stamp(p.t);
+     const width=ctx.measureText(label).width;
+     const tx=x+width+18>w?x-width-12:x+12,ty=y<22?y+22:y-10;
+     ctx.lineWidth=4;ctx.strokeStyle=color('map');ctx.strokeText(label,tx,ty);ctx.fillText(label,tx,ty);
+   }
+ }
+ if(chosen&&visible(chosen)){
+   const [x,y]=toScreen(drag?.point||chosen);ctx.beginPath();ctx.arc(x,y,13,0,Math.PI*2);
+   ctx.strokeStyle=color('done');ctx.lineWidth=2;ctx.stroke();
+ }
+}
+function closest(items,x,y){
+ let winner=null,best=Infinity;
+ for(const p of items){
+   if(!visible(p))continue;
+   const [px,py]=toScreen(p),d=Math.hypot(x-px,y-py);
+   if(d<best){winner=p;best=d;}
+ }
+ return [winner,best];
+}
+function pointer(e){
+ const r=canvas.getBoundingClientRect();return [e.clientX-r.left,e.clientY-r.top];
+}
+canvas.onpointerdown=e=>{
+ if(!route||e.button!==0||!e.isPrimary||drag||!safeToLeave())return;
+ const [x,y]=pointer(e);
+ if(addMode){
+   if(route.points.length>=4096){tell('收集点已达上限。',true);return;}
+   const near=closest(route.waypoints,x,y)[0]||closest(route.points,x,y)[0];
+   const used=new Set(route.points.map(p=>p.id));let serial=1;while(used.has('manual'+serial))serial++;
+   const pos=toWorld(x,y);
+   if(Math.max(Math.abs(pos.x),Math.abs(pos.y))>1e9){tell('坐标越界，请先适应视图。',true);return;}
+   checkpoint('points');mode='points';
+   chosen={...pos,id:'manual'+serial,layer:near?.layer??Math.max(0,layer),segment:near?.segment??0,
+     t:near?.t??0,kind:'other',hint:'',thumbnail:'',reviewed:false,evidence:['manual']};
+   route.points.push(chosen);route.points.sort((a,b)=>a.t-b.t);addMode=false;render();tell('已补录。请核对时间、分段、类型和提示。');return;
+ }
+ const [hit,d]=closest(list(),x,y);
+ if(hit&&d<18){chosen=hit;drag={x,y,point:null};render();}
+ else drag={x,y,pan:true,cx:bounds.cx,cy:bounds.cy,from:toWorld(x,y)};
+ drag.pointer=e.pointerId;canvas.setPointerCapture(e.pointerId);
+};
+canvas.onpointermove=e=>{
+ if(!route||!toWorld)return;
+ const [x,y]=pointer(e),p=toWorld(x,y);$('coords').textContent='X '+p.x.toFixed(1)+' · Y '+p.y.toFixed(1);
+ if(!drag||drag.pointer!==e.pointerId)return;
+ if(drag.pan){
+   const dx=toWorld(0,0).x-p.x,dy=toWorld(0,0).y-p.y;
+   bounds.cx=drag.cx+dx+toWorld(drag.x,0).x-toWorld(0,0).x;
+   bounds.cy=drag.cy+dy+toWorld(0,drag.y).y-toWorld(0,0).y;
+ }else if(Math.hypot(x-drag.x,y-drag.y)>3)drag.point=p;
+ draw();
+};
+canvas.onpointerup=e=>{
+ if(!drag||drag.pointer!==e.pointerId)return;
+ const end=drag?.point;drag=null;
+ if(end){
+   if(Math.max(Math.abs(end.x),Math.abs(end.y))>1e9){draw();tell('坐标越界，位置未更新。',true);return;}
+   const changed={...chosen,...end};
+   if(mode==='points')changed.reviewed=false;
+   replace(changed);tell('位置已更新，可以撤销。');
+ }
+};
+canvas.onpointercancel=canvas.onlostpointercapture=e=>{
+ if(drag?.pointer===e.pointerId){drag=null;draw();}
+};
+canvas.addEventListener('wheel',e=>{
+ if(!bounds)return;e.preventDefault();
+ bounds.zoom=Math.min(50,Math.max(.25,bounds.zoom*(e.deltaY<0?1.16:1/1.16)));draw();
+},{passive:false});
+window.addEventListener('resize',draw);
+window.addEventListener('keydown',e=>{
+ if(!route||e.defaultPrevented||drag)return;
+ if(e.key==='Escape'&&addMode){e.preventDefault();$('add').click();return;}
+ if(!(e.ctrlKey||e.metaKey)||e.shiftKey||e.altKey)return;
+ if(e.key.toLowerCase()==='s'){e.preventDefault();$('save').click();}
+ if(e.key.toLowerCase()==='z'&&!e.target.closest('input,textarea,select,[contenteditable]')){
+   e.preventDefault();$('undo').click();
+ }
+});
+window.addEventListener('beforeunload',e=>{if(dirty||editPending){e.preventDefault();e.returnValue='';}});
+const embeddedSeries=$('seriesPayload').content.textContent.trim();
+if(embeddedSeries)protect(()=>{
+ const attached=$('linkedPayload').content.textContent.trim();
+ const rows=attached?JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(attached),c=>c.charCodeAt(0)))):[];
+ ensure(Array.isArray(rows)&&rows.length<=256,'内嵌路线数量不合法');
+ // Launcher payload is data only. importSeries re-validates names, bindings and sizes.
+ const files=rows.map(([name,data])=>new File([Uint8Array.from(atob(data),c=>c.charCodeAt(0))],name,{type:'application/zip'}));
+ return importSeries(files,Uint8Array.from(atob(embeddedSeries),c=>c.charCodeAt(0)));
+});
+const embedded=$('payload').content.textContent.trim();
+if(embedded)protect(()=>load(Uint8Array.from(atob(embedded),c=>c.charCodeAt(0))));
+})();
+</script>
+</body>
+</html>

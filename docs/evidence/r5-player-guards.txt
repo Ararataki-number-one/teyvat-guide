@@ -1,0 +1,20 @@
+test_archive_change_or_wrong_route_key_fails_closed (learner.tests.test_r5_player.R5Safety.test_archive_change_or_wrong_route_key_fails_closed) ... ok
+test_exclusive_manual_reset_event_retries_collision (learner.tests.test_r5_player.R5Safety.test_exclusive_manual_reset_event_retries_collision) ... ok
+test_item_requires_list_id_bool_route_and_not_running (learner.tests.test_r5_player.R5Safety.test_item_requires_list_id_bool_route_and_not_running) ... ok
+test_owned_stop_no_pid_no_forced_kill_waits_for_real_exit (learner.tests.test_r5_player.R5Safety.test_owned_stop_no_pid_no_forced_kill_waits_for_real_exit) ... ok
+test_reset_requires_own_single_use_confirmation_and_idle (learner.tests.test_r5_player.R5Safety.test_reset_requires_own_single_use_confirmation_and_idle) ... ok
+test_scale_and_manual_gate (learner.tests.test_r5_player.R5Safety.test_scale_and_manual_gate) ... ok
+test_static_webp_rejects_bad_size_animation_or_missing_chunk (learner.tests.test_r5_player.R5Safety.test_static_webp_rejects_bad_size_animation_or_missing_chunk) ... ok
+test_webp_authenticated_exact_reference_and_origin (learner.tests.test_r5_player.R5Safety.test_webp_authenticated_exact_reference_and_origin) ... ok
+test_cross_scope_and_json_contract (learner.tests.test_r4_player.Safety.test_cross_scope_and_json_contract) ... ok
+test_loopback_session_scope_assets_and_header_guards (learner.tests.test_r4_player.Safety.test_loopback_session_scope_assets_and_header_guards) ... ok
+test_minimal_snapshot_never_contains_local_directories_or_route_keys (learner.tests.test_r4_player.Safety.test_minimal_snapshot_never_contains_local_directories_or_route_keys) ... ok
+test_must_confirm_exact_part_once_after_validated_recheck (learner.tests.test_r4_player.Safety.test_must_confirm_exact_part_once_after_validated_recheck) ... ok
+test_preview_is_standalone_and_launch_arguments_are_fixed (learner.tests.test_r4_player.Safety.test_preview_is_standalone_and_launch_arguments_are_fixed) ... ok
+test_reject_freeform_argv_and_scope_changes (learner.tests.test_r4_player.Safety.test_reject_freeform_argv_and_scope_changes) ... ok
+test_unavailable_and_zero_not_counted_as_done (learner.tests.test_r4_player.Safety.test_unavailable_and_zero_not_counted_as_done) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.580s
+
+OK

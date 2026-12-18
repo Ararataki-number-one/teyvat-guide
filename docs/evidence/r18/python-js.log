@@ -1,0 +1,12 @@
+test_old_abi (test_view_yaw.ViewYaw.test_old_abi) ... ok
+test_model_artifacts_and_golden (test_winter.Winter.test_model_artifacts_and_golden) ... ok
+test_seeded_winter_training (test_winter.Winter.test_seeded_winter_training) ... ok
+test_temporal_wire_format_only (test_winter.Winter.test_temporal_wire_format_only) ... ok
+
+----------------------------------------------------------------------
+Ran 137 tests in 3.914s
+
+OK
+PASS shipped JS: three mood states, 5 true totals, accessible remainder, official-only generic cards, reset confirm contract, sound and admin visibility (DOM behavior, not pixel rendering).
+PASS R14 primary explicit elevated vs secondary ordinary, scoped OS/source, manual opt-in wording, stale demo flags cannot request UAC.
+PASS R15: slider label, bounded save payload, reset defaults, no changes during guide.

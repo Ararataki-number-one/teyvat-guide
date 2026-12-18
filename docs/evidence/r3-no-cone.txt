@@ -1,0 +1,1 @@
+{"fixture": "final-single", "negative_frames": 58, "wrong_yaw_outputs": 0, "wrong_t": []}

@@ -1,0 +1,5 @@
+full size=140 configured=1.65000 search=0 status=2 center=503.02169,4465.23108 error_px=0.76922 ncc=0.81326 scale=1.65000 heading=26.64701 first_global_ms=34.87035
+full size=140 configured=1.43000 search=1 status=2 center=503.09820,4465.03782 error_px=0.96718 ncc=0.82303 scale=1.65880 heading=26.64701 first_global_ms=83.71406
+full size=184 configured=1.65000 search=0 status=2 center=502.91561,4465.22096 error_px=0.78360 ncc=0.78099 scale=1.65000 heading=26.64701 first_global_ms=37.93793
+full size=184 configured=1.43000 search=1 status=2 center=503.00354,4464.95171 error_px=1.04829 ncc=0.79104 scale=1.65880 heading=26.64701 first_global_ms=118.95798
+full snow_keep=11548 black/white, mirrored, snow all GT_LOST

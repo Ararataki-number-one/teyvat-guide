@@ -1,0 +1,14 @@
+{
+  "source_sha256": "a577a7fc48b2c1fdf424fa47157d75c6184af6687adfe9066ef3583f551eabee",
+  "asset_zip_sha256": "302af6d1f84079a13963482a696bd0872f75425ba24992dcb395cb9104a585f1",
+  "frozen_files": 158,
+  "unchanged_files_total": 604,
+  "changed": [
+    "CMakeLists.txt",
+    "runtime/app/main_win.cpp",
+    "runtime/overlay/hud_interaction.hpp",
+    "runtime/overlay/overlay.hpp",
+    "runtime/overlay/overlay_win.cpp"
+  ],
+  "legacy_map_toolbar_and_pin_gesture_byte_identical": true
+}

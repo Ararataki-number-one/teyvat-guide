@@ -1,0 +1,9 @@
+<cloud-build>:     file format pei-x86-64
+MajorSubsystemVersion	5
+MinorSubsystemVersion	2
+Subsystem		00000002	(Windows GUI)
+Entry 2 0000000000039000 00004c40 Resource Directory [.rsrc]
+	DLL Name: KERNEL32.dll
+	DLL Name: msvcrt.dll
+	DLL Name: USER32.dll
+The .rsrc Resource Directory section:

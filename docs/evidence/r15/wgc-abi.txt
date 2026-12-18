@@ -1,0 +1,8 @@
+Public IInspectable extension vtables used before StartCapture:
+Session2 IID 2c39ae40-7d2e-5044-804e-8b6799d4cf9e, HRESULT get(boolean*) then put(boolean)
+Session3 IID f2cdd966-22ae-5ea1-9596-3a289344c3be, HRESULT get(boolean*) then put(boolean)
+boolean is one byte (verified by compile-time assertion and actual Win64 compilation).
+Optional interface or property failures never cause capture failure. The installed offline MinGW
+header contains only forward declarations of these two extensions; method ABI was implemented
+from the supplied public WinRT ABI contract, not verified against a fetched SDK/IDL. OS consent
+and behavior, cursor suppression and border visibility require an actual Windows run.

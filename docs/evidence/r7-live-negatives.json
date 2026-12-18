@@ -1,0 +1,87 @@
+{
+  "cases": 16,
+  "false_locks": 0,
+  "scope": "cold Linux BGRA, fixed north and scale 1.46",
+  "rows": [
+    {
+      "case": "patch:white",
+      "status": 0,
+      "ms": 4.186615
+    },
+    {
+      "case": "patch:black",
+      "status": 0,
+      "ms": 2.979238
+    },
+    {
+      "case": "patch:flat-pale",
+      "status": 0,
+      "ms": 11.355901
+    },
+    {
+      "case": "patch:real-indoor",
+      "status": 0,
+      "ms": 7.436594
+    },
+    {
+      "case": "full:white",
+      "status": 0,
+      "ms": 7.665912
+    },
+    {
+      "case": "full:black",
+      "status": 0,
+      "ms": 6.722359
+    },
+    {
+      "case": "full:flat-pale",
+      "status": 0,
+      "ms": 29.218794
+    },
+    {
+      "case": "full:real-indoor",
+      "status": 0,
+      "ms": 48.693888
+    },
+    {
+      "case": "disjoint1:beach",
+      "status": 0,
+      "ms": 9.252695
+    },
+    {
+      "case": "disjoint1:snow_glare",
+      "status": 0,
+      "ms": 12.115192
+    },
+    {
+      "case": "disjoint2:beach",
+      "status": 0,
+      "ms": 9.28667
+    },
+    {
+      "case": "disjoint2:snow_glare",
+      "status": 0,
+      "ms": 11.711112
+    },
+    {
+      "case": "disjoint3:beach",
+      "status": 0,
+      "ms": 22.61699
+    },
+    {
+      "case": "disjoint3:snow_glare",
+      "status": 0,
+      "ms": 61.903108
+    },
+    {
+      "case": "disjoint4:beach",
+      "status": 0,
+      "ms": 6.700575
+    },
+    {
+      "case": "disjoint4:snow_glare",
+      "status": 0,
+      "ms": 12.991042
+    }
+  ]
+}

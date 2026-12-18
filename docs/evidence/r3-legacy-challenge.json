@@ -1,0 +1,4640 @@
+{
+  "legacy_or_regression": true,
+  "r2_vs_r3": {
+    "r2_correct": 70,
+    "r3_retains": 70,
+    "r3_loses": [],
+    "r3_new_correct": []
+  },
+  "fixture": "legacy-challenge",
+  "seed": 739412,
+  "media_and_labels_sha256": "737ae43591d93d5fcba8a8a5de53f51828265230df315edd9c36d7547a42d95d",
+  "groups": "one replay episode per test sample; procedural variants, not independent real sessions",
+  "summary": {
+    "R0": {
+      "TP": 61,
+      "FP": 8,
+      "TN": 88,
+      "FN": 11,
+      "extra_marks": 0,
+      "recall": 0.8472222222222222,
+      "false_positive_rate": 0.08333333333333333,
+      "by_kind": {
+        "chest": {
+          "TP": 23,
+          "FP": 1,
+          "TN": 47,
+          "FN": 1
+        },
+        "oculus": {
+          "TP": 22,
+          "FP": 0,
+          "TN": 0,
+          "FN": 2
+        },
+        "investigate": {
+          "TP": 16,
+          "FP": 7,
+          "TN": 41,
+          "FN": 8
+        }
+      }
+    },
+    "R1": {
+      "TP": 23,
+      "FP": 0,
+      "TN": 96,
+      "FN": 49,
+      "extra_marks": 0,
+      "recall": 0.3194444444444444,
+      "false_positive_rate": 0.0,
+      "zero_event_iid_upper95": 0.03072367683353283,
+      "by_kind": {
+        "chest": {
+          "TP": 13,
+          "FP": 0,
+          "TN": 48,
+          "FN": 11
+        },
+        "oculus": {
+          "TP": 3,
+          "FP": 0,
+          "TN": 0,
+          "FN": 21
+        },
+        "investigate": {
+          "TP": 7,
+          "FP": 0,
+          "TN": 48,
+          "FN": 17
+        }
+      }
+    },
+    "R2": {
+      "TP": 70,
+      "FP": 0,
+      "TN": 96,
+      "FN": 2,
+      "extra_marks": 0,
+      "recall": 0.9722222222222222,
+      "false_positive_rate": 0.0,
+      "zero_event_iid_upper95": 0.03072367683353283,
+      "by_kind": {
+        "chest": {
+          "TP": 24,
+          "FP": 0,
+          "TN": 48,
+          "FN": 0
+        },
+        "oculus": {
+          "TP": 24,
+          "FP": 0,
+          "TN": 0,
+          "FN": 0
+        },
+        "investigate": {
+          "TP": 22,
+          "FP": 0,
+          "TN": 48,
+          "FN": 2
+        }
+      }
+    },
+    "R3": {
+      "TP": 70,
+      "FP": 0,
+      "TN": 96,
+      "FN": 2,
+      "extra_marks": 0,
+      "recall": 0.9722222222222222,
+      "false_positive_rate": 0.0,
+      "zero_event_iid_upper95": 0.03072367683353283,
+      "by_kind": {
+        "chest": {
+          "TP": 24,
+          "FP": 0,
+          "TN": 48,
+          "FN": 0
+        },
+        "oculus": {
+          "TP": 24,
+          "FP": 0,
+          "TN": 0,
+          "FN": 0
+        },
+        "investigate": {
+          "TP": 22,
+          "FP": 0,
+          "TN": 48,
+          "FN": 2
+        }
+      }
+    }
+  },
+  "results": {
+    "R0": [
+      {
+        "name": "00/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          5
+        ]
+      },
+      {
+        "name": "01/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "02/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "03/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          5
+        ]
+      },
+      {
+        "name": "04/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          5
+        ]
+      },
+      {
+        "name": "05/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "06/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": []
+      },
+      {
+        "name": "07/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "08/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "09/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          5
+        ]
+      },
+      {
+        "name": "10/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          6
+        ]
+      },
+      {
+        "name": "11/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          5
+        ]
+      },
+      {
+        "name": "12/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "13/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          6
+        ]
+      },
+      {
+        "name": "14/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "15/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "16/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "17/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          5
+        ]
+      },
+      {
+        "name": "18/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          6
+        ]
+      },
+      {
+        "name": "19/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "20/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "21/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          5
+        ]
+      },
+      {
+        "name": "22/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          5
+        ]
+      },
+      {
+        "name": "23/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          5
+        ]
+      },
+      {
+        "name": "00/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          6
+        ]
+      },
+      {
+        "name": "01/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "02/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "03/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "04/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          5
+        ]
+      },
+      {
+        "name": "05/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": []
+      },
+      {
+        "name": "06/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          6
+        ]
+      },
+      {
+        "name": "07/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": []
+      },
+      {
+        "name": "08/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "09/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "10/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          5
+        ]
+      },
+      {
+        "name": "11/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          5
+        ]
+      },
+      {
+        "name": "12/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "13/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "14/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "15/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          6
+        ]
+      },
+      {
+        "name": "16/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          5
+        ]
+      },
+      {
+        "name": "17/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "18/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          5
+        ]
+      },
+      {
+        "name": "19/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "20/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          5
+        ]
+      },
+      {
+        "name": "21/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "22/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "23/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          6
+        ]
+      },
+      {
+        "name": "00/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          6
+        ]
+      },
+      {
+        "name": "01/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": []
+      },
+      {
+        "name": "02/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "03/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "04/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": []
+      },
+      {
+        "name": "05/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "06/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "07/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          5
+        ]
+      },
+      {
+        "name": "08/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "09/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          6
+        ]
+      },
+      {
+        "name": "10/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "11/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          5
+        ]
+      },
+      {
+        "name": "12/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "13/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "14/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": []
+      },
+      {
+        "name": "15/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          5
+        ]
+      },
+      {
+        "name": "16/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": []
+      },
+      {
+        "name": "17/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": []
+      },
+      {
+        "name": "18/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "19/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "20/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": []
+      },
+      {
+        "name": "21/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "22/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": []
+      },
+      {
+        "name": "23/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": []
+      },
+      {
+        "name": "00/flower/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/flower/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/flower/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/flower/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "04/flower/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "05/flower/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "06/flower/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "07/flower/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "08/flower/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "09/flower/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "10/flower/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "11/flower/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "12/flower/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "13/flower/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": [
+          5
+        ]
+      },
+      {
+        "name": "14/flower/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "15/flower/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "16/flower/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "17/flower/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "18/flower/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "19/flower/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "20/flower/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "21/flower/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "22/flower/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "23/flower/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/ore/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/ore/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/ore/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/ore/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "04/ore/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "05/ore/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "06/ore/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "07/ore/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "08/ore/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "09/ore/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "10/ore/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "11/ore/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "12/ore/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "13/ore/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "14/ore/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "15/ore/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "16/ore/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "17/ore/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "18/ore/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "19/ore/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "20/ore/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "21/ore/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "22/ore/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "23/ore/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/npc/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/npc/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/npc/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "03/npc/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "04/npc/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "05/npc/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "06/npc/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "07/npc/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "08/npc/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": [
+          6
+        ]
+      },
+      {
+        "name": "09/npc/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "10/npc/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": [
+          5
+        ]
+      },
+      {
+        "name": "11/npc/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "12/npc/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "13/npc/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "14/npc/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": [
+          6
+        ]
+      },
+      {
+        "name": "15/npc/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "16/npc/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "17/npc/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "18/npc/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "19/npc/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "20/npc/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "21/npc/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "22/npc/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "23/npc/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/bright_noise/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/bright_noise/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/bright_noise/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/bright_noise/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "04/bright_noise/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "05/bright_noise/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "06/bright_noise/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "07/bright_noise/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "08/bright_noise/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "09/bright_noise/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "10/bright_noise/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "11/bright_noise/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "12/bright_noise/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "13/bright_noise/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "14/bright_noise/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "15/bright_noise/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "16/bright_noise/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "17/bright_noise/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "18/bright_noise/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "19/bright_noise/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "20/bright_noise/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "21/bright_noise/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "22/bright_noise/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "23/bright_noise/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      }
+    ],
+    "R1": [
+      {
+        "name": "00/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          5
+        ]
+      },
+      {
+        "name": "01/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": []
+      },
+      {
+        "name": "02/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "03/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          5
+        ]
+      },
+      {
+        "name": "04/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": []
+      },
+      {
+        "name": "05/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": []
+      },
+      {
+        "name": "06/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          5
+        ]
+      },
+      {
+        "name": "07/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "08/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "09/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": []
+      },
+      {
+        "name": "10/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": []
+      },
+      {
+        "name": "11/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          5
+        ]
+      },
+      {
+        "name": "12/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "13/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          6
+        ]
+      },
+      {
+        "name": "14/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "15/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": []
+      },
+      {
+        "name": "16/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": []
+      },
+      {
+        "name": "17/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": []
+      },
+      {
+        "name": "18/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          6
+        ]
+      },
+      {
+        "name": "19/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "20/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": []
+      },
+      {
+        "name": "21/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": []
+      },
+      {
+        "name": "22/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": []
+      },
+      {
+        "name": "23/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          5
+        ]
+      },
+      {
+        "name": "00/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": []
+      },
+      {
+        "name": "01/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": []
+      },
+      {
+        "name": "02/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": []
+      },
+      {
+        "name": "03/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": []
+      },
+      {
+        "name": "04/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": []
+      },
+      {
+        "name": "05/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": []
+      },
+      {
+        "name": "06/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": []
+      },
+      {
+        "name": "07/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": []
+      },
+      {
+        "name": "08/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": []
+      },
+      {
+        "name": "09/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": []
+      },
+      {
+        "name": "10/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": []
+      },
+      {
+        "name": "11/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          5
+        ]
+      },
+      {
+        "name": "12/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "13/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": []
+      },
+      {
+        "name": "14/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": []
+      },
+      {
+        "name": "15/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": []
+      },
+      {
+        "name": "16/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": []
+      },
+      {
+        "name": "17/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": []
+      },
+      {
+        "name": "18/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": []
+      },
+      {
+        "name": "19/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": []
+      },
+      {
+        "name": "20/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": []
+      },
+      {
+        "name": "21/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": []
+      },
+      {
+        "name": "22/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": []
+      },
+      {
+        "name": "23/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          6
+        ]
+      },
+      {
+        "name": "00/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          6
+        ]
+      },
+      {
+        "name": "01/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": []
+      },
+      {
+        "name": "02/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": []
+      },
+      {
+        "name": "03/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": []
+      },
+      {
+        "name": "04/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": []
+      },
+      {
+        "name": "05/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": []
+      },
+      {
+        "name": "06/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "07/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          5
+        ]
+      },
+      {
+        "name": "08/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "09/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": []
+      },
+      {
+        "name": "10/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "11/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": []
+      },
+      {
+        "name": "12/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "13/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": []
+      },
+      {
+        "name": "14/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": []
+      },
+      {
+        "name": "15/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          5
+        ]
+      },
+      {
+        "name": "16/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": []
+      },
+      {
+        "name": "17/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": []
+      },
+      {
+        "name": "18/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": []
+      },
+      {
+        "name": "19/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": []
+      },
+      {
+        "name": "20/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": []
+      },
+      {
+        "name": "21/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": []
+      },
+      {
+        "name": "22/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": []
+      },
+      {
+        "name": "23/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": []
+      },
+      {
+        "name": "00/flower/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/flower/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/flower/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/flower/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "04/flower/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "05/flower/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "06/flower/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "07/flower/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "08/flower/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "09/flower/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "10/flower/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "11/flower/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "12/flower/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "13/flower/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "14/flower/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "15/flower/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "16/flower/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "17/flower/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "18/flower/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "19/flower/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "20/flower/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "21/flower/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "22/flower/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "23/flower/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/ore/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/ore/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/ore/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/ore/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "04/ore/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "05/ore/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "06/ore/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "07/ore/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "08/ore/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "09/ore/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "10/ore/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "11/ore/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "12/ore/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "13/ore/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "14/ore/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "15/ore/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "16/ore/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "17/ore/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "18/ore/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "19/ore/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "20/ore/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "21/ore/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "22/ore/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "23/ore/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/npc/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/npc/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/npc/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/npc/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "04/npc/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "05/npc/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "06/npc/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "07/npc/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "08/npc/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "09/npc/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "10/npc/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "11/npc/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "12/npc/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "13/npc/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "14/npc/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "15/npc/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "16/npc/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "17/npc/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "18/npc/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "19/npc/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "20/npc/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "21/npc/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "22/npc/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "23/npc/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/bright_noise/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/bright_noise/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/bright_noise/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/bright_noise/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "04/bright_noise/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "05/bright_noise/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "06/bright_noise/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "07/bright_noise/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "08/bright_noise/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "09/bright_noise/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "10/bright_noise/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "11/bright_noise/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "12/bright_noise/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "13/bright_noise/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "14/bright_noise/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "15/bright_noise/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "16/bright_noise/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "17/bright_noise/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "18/bright_noise/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "19/bright_noise/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "20/bright_noise/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "21/bright_noise/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "22/bright_noise/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "23/bright_noise/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      }
+    ],
+    "R2": [
+      {
+        "name": "00/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          5
+        ]
+      },
+      {
+        "name": "01/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "02/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "03/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          5
+        ]
+      },
+      {
+        "name": "04/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          5
+        ]
+      },
+      {
+        "name": "05/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "06/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          5
+        ]
+      },
+      {
+        "name": "07/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "08/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "09/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          5
+        ]
+      },
+      {
+        "name": "10/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          6
+        ]
+      },
+      {
+        "name": "11/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          5
+        ]
+      },
+      {
+        "name": "12/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "13/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          6
+        ]
+      },
+      {
+        "name": "14/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "15/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "16/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "17/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          5
+        ]
+      },
+      {
+        "name": "18/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          6
+        ]
+      },
+      {
+        "name": "19/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "20/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "21/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          5
+        ]
+      },
+      {
+        "name": "22/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          5
+        ]
+      },
+      {
+        "name": "23/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          5
+        ]
+      },
+      {
+        "name": "00/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          6
+        ]
+      },
+      {
+        "name": "01/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "02/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "03/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "04/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          5
+        ]
+      },
+      {
+        "name": "05/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          6
+        ]
+      },
+      {
+        "name": "06/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          6
+        ]
+      },
+      {
+        "name": "07/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          5
+        ]
+      },
+      {
+        "name": "08/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "09/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "10/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          5
+        ]
+      },
+      {
+        "name": "11/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          5
+        ]
+      },
+      {
+        "name": "12/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "13/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "14/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "15/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          6
+        ]
+      },
+      {
+        "name": "16/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          5
+        ]
+      },
+      {
+        "name": "17/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "18/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          5
+        ]
+      },
+      {
+        "name": "19/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "20/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          5
+        ]
+      },
+      {
+        "name": "21/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "22/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "23/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          6
+        ]
+      },
+      {
+        "name": "00/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          6
+        ]
+      },
+      {
+        "name": "01/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": []
+      },
+      {
+        "name": "02/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "03/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "04/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "05/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": []
+      },
+      {
+        "name": "06/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "07/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          5
+        ]
+      },
+      {
+        "name": "08/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "09/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          6
+        ]
+      },
+      {
+        "name": "10/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "11/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          5
+        ]
+      },
+      {
+        "name": "12/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "13/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "14/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "15/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          5
+        ]
+      },
+      {
+        "name": "16/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "17/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "18/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "19/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "20/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          5
+        ]
+      },
+      {
+        "name": "21/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "22/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          6
+        ]
+      },
+      {
+        "name": "23/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          5
+        ]
+      },
+      {
+        "name": "00/flower/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/flower/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/flower/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/flower/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "04/flower/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "05/flower/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "06/flower/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "07/flower/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "08/flower/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "09/flower/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "10/flower/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "11/flower/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "12/flower/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "13/flower/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "14/flower/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "15/flower/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "16/flower/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "17/flower/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "18/flower/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "19/flower/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "20/flower/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "21/flower/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "22/flower/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "23/flower/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/ore/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/ore/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/ore/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/ore/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "04/ore/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "05/ore/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "06/ore/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "07/ore/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "08/ore/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "09/ore/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "10/ore/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "11/ore/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "12/ore/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "13/ore/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "14/ore/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "15/ore/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "16/ore/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "17/ore/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "18/ore/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "19/ore/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "20/ore/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "21/ore/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "22/ore/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "23/ore/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/npc/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/npc/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/npc/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/npc/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "04/npc/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "05/npc/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "06/npc/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "07/npc/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "08/npc/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "09/npc/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "10/npc/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "11/npc/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "12/npc/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "13/npc/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "14/npc/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "15/npc/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "16/npc/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "17/npc/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "18/npc/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "19/npc/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "20/npc/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "21/npc/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "22/npc/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "23/npc/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/bright_noise/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/bright_noise/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/bright_noise/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/bright_noise/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "04/bright_noise/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "05/bright_noise/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "06/bright_noise/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "07/bright_noise/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "08/bright_noise/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "09/bright_noise/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "10/bright_noise/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "11/bright_noise/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "12/bright_noise/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "13/bright_noise/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "14/bright_noise/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "15/bright_noise/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "16/bright_noise/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "17/bright_noise/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "18/bright_noise/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "19/bright_noise/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "20/bright_noise/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "21/bright_noise/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "22/bright_noise/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "23/bright_noise/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      }
+    ],
+    "R3": [
+      {
+        "name": "00/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          5
+        ]
+      },
+      {
+        "name": "01/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "02/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "03/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          5
+        ]
+      },
+      {
+        "name": "04/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          5
+        ]
+      },
+      {
+        "name": "05/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "06/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          5
+        ]
+      },
+      {
+        "name": "07/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "08/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "09/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          5
+        ]
+      },
+      {
+        "name": "10/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          6
+        ]
+      },
+      {
+        "name": "11/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          5
+        ]
+      },
+      {
+        "name": "12/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "13/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          6
+        ]
+      },
+      {
+        "name": "14/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "15/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "16/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "17/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          5
+        ]
+      },
+      {
+        "name": "18/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          6
+        ]
+      },
+      {
+        "name": "19/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "20/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "21/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          5
+        ]
+      },
+      {
+        "name": "22/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          5
+        ]
+      },
+      {
+        "name": "23/chest/challenge",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          5
+        ]
+      },
+      {
+        "name": "00/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          6
+        ]
+      },
+      {
+        "name": "01/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "02/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "03/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "04/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          5
+        ]
+      },
+      {
+        "name": "05/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          6
+        ]
+      },
+      {
+        "name": "06/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          6
+        ]
+      },
+      {
+        "name": "07/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          5
+        ]
+      },
+      {
+        "name": "08/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "09/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "10/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          5
+        ]
+      },
+      {
+        "name": "11/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          5
+        ]
+      },
+      {
+        "name": "12/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "13/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "14/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "15/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          6
+        ]
+      },
+      {
+        "name": "16/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          5
+        ]
+      },
+      {
+        "name": "17/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "18/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          5
+        ]
+      },
+      {
+        "name": "19/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "20/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          5
+        ]
+      },
+      {
+        "name": "21/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "22/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "23/oculus/challenge",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          6
+        ]
+      },
+      {
+        "name": "00/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          6
+        ]
+      },
+      {
+        "name": "01/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": []
+      },
+      {
+        "name": "02/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "03/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "04/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "05/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": []
+      },
+      {
+        "name": "06/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "07/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          5
+        ]
+      },
+      {
+        "name": "08/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "09/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          6
+        ]
+      },
+      {
+        "name": "10/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "11/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          5
+        ]
+      },
+      {
+        "name": "12/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "13/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "14/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "15/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          5
+        ]
+      },
+      {
+        "name": "16/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "17/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "18/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "19/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "20/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          5
+        ]
+      },
+      {
+        "name": "21/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "22/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          6
+        ]
+      },
+      {
+        "name": "23/investigate/challenge",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          5
+        ]
+      },
+      {
+        "name": "00/flower/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/flower/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/flower/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/flower/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "04/flower/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "05/flower/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "06/flower/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "07/flower/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "08/flower/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "09/flower/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "10/flower/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "11/flower/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "12/flower/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "13/flower/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "14/flower/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "15/flower/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "16/flower/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "17/flower/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "18/flower/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "19/flower/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "20/flower/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "21/flower/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "22/flower/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "23/flower/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/ore/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/ore/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/ore/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/ore/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "04/ore/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "05/ore/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "06/ore/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "07/ore/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "08/ore/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "09/ore/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "10/ore/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "11/ore/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "12/ore/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "13/ore/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "14/ore/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "15/ore/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "16/ore/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "17/ore/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "18/ore/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "19/ore/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "20/ore/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "21/ore/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "22/ore/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "23/ore/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/npc/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/npc/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/npc/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/npc/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "04/npc/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "05/npc/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "06/npc/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "07/npc/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "08/npc/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "09/npc/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "10/npc/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "11/npc/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "12/npc/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "13/npc/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "14/npc/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "15/npc/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "16/npc/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "17/npc/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "18/npc/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "19/npc/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "20/npc/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "21/npc/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "22/npc/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "23/npc/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/bright_noise/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/bright_noise/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/bright_noise/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/bright_noise/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "04/bright_noise/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "05/bright_noise/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "06/bright_noise/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "07/bright_noise/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "08/bright_noise/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "09/bright_noise/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "10/bright_noise/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "11/bright_noise/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "12/bright_noise/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "13/bright_noise/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "14/bright_noise/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "15/bright_noise/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "16/bright_noise/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "17/bright_noise/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "18/bright_noise/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "19/bright_noise/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "20/bright_noise/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "21/bright_noise/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "22/bright_noise/challenge",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "23/bright_noise/challenge",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      }
+    ]
+  }
+}

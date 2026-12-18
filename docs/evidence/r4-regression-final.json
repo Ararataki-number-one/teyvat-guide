@@ -1,0 +1,645 @@
+{
+  "local": {
+    "R3": {
+      "p50": 0.110705,
+      "p95": 0.33313000000000004,
+      "p99": 0.65491,
+      "misses": 0,
+      "frames": 3000,
+      "max_error_px": 0.17547
+    },
+    "R4": {
+      "p50": 0.112205,
+      "p95": 0.40057,
+      "p99": 0.743295,
+      "misses": 0,
+      "frames": 3000,
+      "max_error_px": 0.17547
+    }
+  },
+  "local_runs": {
+    "R3": [
+      {
+        "header": "synthetic map=1536x1024 layers=1 ROI=240x240 BGRA8 dt=0.125 radius=14 warmup=10 SIMD=avx2 map_open_ms=0.07893 L1_misses=0 L3_misses_or_error_ge_0.5px=0",
+        "loss": {
+          "map": 1536.0,
+          "layers": 1.0,
+          "dt": 0.125,
+          "radius": 14.0,
+          "warmup": 10.0,
+          "map_open_ms": 0.07893,
+          "1_misses": 0.0,
+          "5px": 0.0
+        },
+        "local_processing_ms": {
+          "n": 500.0,
+          "mean": 0.22857,
+          "p50": 0.13431,
+          "p95": 0.58982,
+          "p99": 1.17905,
+          "max": 3.50487
+        },
+        "global_processing_ms": {
+          "n": 20.0,
+          "mean": 7.87457,
+          "p50": 6.04518,
+          "p95": 19.06171,
+          "p99": 23.17302,
+          "max": 23.17302
+        },
+        "local_position_error_px": {
+          "n": 500.0,
+          "mean": 0.08645,
+          "p50": 0.08694,
+          "p95": 0.13616,
+          "p99": 0.14812,
+          "max": 0.17547
+        }
+      },
+      {
+        "header": "synthetic map=1536x1024 layers=1 ROI=240x240 BGRA8 dt=0.125 radius=14 warmup=10 SIMD=avx2 map_open_ms=0.08249 L1_misses=0 L3_misses_or_error_ge_0.5px=0",
+        "loss": {
+          "map": 1536.0,
+          "layers": 1.0,
+          "dt": 0.125,
+          "radius": 14.0,
+          "warmup": 10.0,
+          "map_open_ms": 0.08249,
+          "1_misses": 0.0,
+          "5px": 0.0
+        },
+        "local_processing_ms": {
+          "n": 500.0,
+          "mean": 0.15888,
+          "p50": 0.11161,
+          "p95": 0.32267,
+          "p99": 0.62937,
+          "max": 1.67012
+        },
+        "global_processing_ms": {
+          "n": 20.0,
+          "mean": 5.03301,
+          "p50": 4.77419,
+          "p95": 6.43512,
+          "p99": 7.1524,
+          "max": 7.1524
+        },
+        "local_position_error_px": {
+          "n": 500.0,
+          "mean": 0.08645,
+          "p50": 0.08694,
+          "p95": 0.13616,
+          "p99": 0.14812,
+          "max": 0.17547
+        }
+      },
+      {
+        "header": "synthetic map=1536x1024 layers=1 ROI=240x240 BGRA8 dt=0.125 radius=14 warmup=10 SIMD=avx2 map_open_ms=0.10853 L1_misses=0 L3_misses_or_error_ge_0.5px=0",
+        "loss": {
+          "map": 1536.0,
+          "layers": 1.0,
+          "dt": 0.125,
+          "radius": 14.0,
+          "warmup": 10.0,
+          "map_open_ms": 0.10853,
+          "1_misses": 0.0,
+          "5px": 0.0
+        },
+        "local_processing_ms": {
+          "n": 500.0,
+          "mean": 0.15277,
+          "p50": 0.10858,
+          "p95": 0.33171,
+          "p99": 0.67237,
+          "max": 2.98691
+        },
+        "global_processing_ms": {
+          "n": 20.0,
+          "mean": 4.7283,
+          "p50": 4.49521,
+          "p95": 5.52098,
+          "p99": 6.43874,
+          "max": 6.43874
+        },
+        "local_position_error_px": {
+          "n": 500.0,
+          "mean": 0.08645,
+          "p50": 0.08694,
+          "p95": 0.13616,
+          "p99": 0.14812,
+          "max": 0.17547
+        }
+      },
+      {
+        "header": "synthetic map=1536x1024 layers=1 ROI=240x240 BGRA8 dt=0.125 radius=14 warmup=10 SIMD=avx2 map_open_ms=0.08359 L1_misses=0 L3_misses_or_error_ge_0.5px=0",
+        "loss": {
+          "map": 1536.0,
+          "layers": 1.0,
+          "dt": 0.125,
+          "radius": 14.0,
+          "warmup": 10.0,
+          "map_open_ms": 0.08359,
+          "1_misses": 0.0,
+          "5px": 0.0
+        },
+        "local_processing_ms": {
+          "n": 500.0,
+          "mean": 0.26683,
+          "p50": 0.12376,
+          "p95": 0.88786,
+          "p99": 1.98479,
+          "max": 4.64893
+        },
+        "global_processing_ms": {
+          "n": 20.0,
+          "mean": 7.21962,
+          "p50": 6.40529,
+          "p95": 10.61422,
+          "p99": 12.85542,
+          "max": 12.85542
+        },
+        "local_position_error_px": {
+          "n": 500.0,
+          "mean": 0.08645,
+          "p50": 0.08694,
+          "p95": 0.13616,
+          "p99": 0.14812,
+          "max": 0.17547
+        }
+      },
+      {
+        "header": "synthetic map=1536x1024 layers=1 ROI=240x240 BGRA8 dt=0.125 radius=14 warmup=10 SIMD=avx2 map_open_ms=0.06900 L1_misses=0 L3_misses_or_error_ge_0.5px=0",
+        "loss": {
+          "map": 1536.0,
+          "layers": 1.0,
+          "dt": 0.125,
+          "radius": 14.0,
+          "warmup": 10.0,
+          "map_open_ms": 0.069,
+          "1_misses": 0.0,
+          "5px": 0.0
+        },
+        "local_processing_ms": {
+          "n": 500.0,
+          "mean": 0.15276,
+          "p50": 0.10918,
+          "p95": 0.32199,
+          "p99": 0.63745,
+          "max": 3.12235
+        },
+        "global_processing_ms": {
+          "n": 20.0,
+          "mean": 5.25928,
+          "p50": 4.90113,
+          "p95": 7.07337,
+          "p99": 8.27707,
+          "max": 8.27707
+        },
+        "local_position_error_px": {
+          "n": 500.0,
+          "mean": 0.08645,
+          "p50": 0.08694,
+          "p95": 0.13616,
+          "p99": 0.14812,
+          "max": 0.17547
+        }
+      },
+      {
+        "header": "synthetic map=1536x1024 layers=1 ROI=240x240 BGRA8 dt=0.125 radius=14 warmup=10 SIMD=avx2 map_open_ms=0.06756 L1_misses=0 L3_misses_or_error_ge_0.5px=0",
+        "loss": {
+          "map": 1536.0,
+          "layers": 1.0,
+          "dt": 0.125,
+          "radius": 14.0,
+          "warmup": 10.0,
+          "map_open_ms": 0.06756,
+          "1_misses": 0.0,
+          "5px": 0.0
+        },
+        "local_processing_ms": {
+          "n": 500.0,
+          "mean": 0.14841,
+          "p50": 0.1098,
+          "p95": 0.33455,
+          "p99": 0.56685,
+          "max": 1.56136
+        },
+        "global_processing_ms": {
+          "n": 20.0,
+          "mean": 4.90018,
+          "p50": 4.7918,
+          "p95": 6.53838,
+          "p99": 6.61039,
+          "max": 6.61039
+        },
+        "local_position_error_px": {
+          "n": 500.0,
+          "mean": 0.08645,
+          "p50": 0.08694,
+          "p95": 0.13616,
+          "p99": 0.14812,
+          "max": 0.17547
+        }
+      }
+    ],
+    "R4": [
+      {
+        "header": "synthetic map=1536x1024 layers=1 ROI=240x240 BGRA8 dt=0.125 radius=14 warmup=10 SIMD=avx2 map_open_ms=0.10564 L1_misses=0 L3_misses_or_error_ge_0.5px=0",
+        "loss": {
+          "map": 1536.0,
+          "layers": 1.0,
+          "dt": 0.125,
+          "radius": 14.0,
+          "warmup": 10.0,
+          "map_open_ms": 0.10564,
+          "1_misses": 0.0,
+          "5px": 0.0
+        },
+        "local_processing_ms": {
+          "n": 500.0,
+          "mean": 0.17033,
+          "p50": 0.11314,
+          "p95": 0.41942,
+          "p99": 0.64226,
+          "max": 1.62379
+        },
+        "global_processing_ms": {
+          "n": 20.0,
+          "mean": 6.69778,
+          "p50": 5.73663,
+          "p95": 9.38231,
+          "p99": 14.05065,
+          "max": 14.05065
+        },
+        "local_position_error_px": {
+          "n": 500.0,
+          "mean": 0.08645,
+          "p50": 0.08694,
+          "p95": 0.13616,
+          "p99": 0.14812,
+          "max": 0.17547
+        }
+      },
+      {
+        "header": "synthetic map=1536x1024 layers=1 ROI=240x240 BGRA8 dt=0.125 radius=14 warmup=10 SIMD=avx2 map_open_ms=0.08672 L1_misses=0 L3_misses_or_error_ge_0.5px=0",
+        "loss": {
+          "map": 1536.0,
+          "layers": 1.0,
+          "dt": 0.125,
+          "radius": 14.0,
+          "warmup": 10.0,
+          "map_open_ms": 0.08672,
+          "1_misses": 0.0,
+          "5px": 0.0
+        },
+        "local_processing_ms": {
+          "n": 500.0,
+          "mean": 0.18526,
+          "p50": 0.12476,
+          "p95": 0.40129,
+          "p99": 1.43499,
+          "max": 2.76192
+        },
+        "global_processing_ms": {
+          "n": 20.0,
+          "mean": 4.74379,
+          "p50": 4.52906,
+          "p95": 6.23666,
+          "p99": 6.50347,
+          "max": 6.50347
+        },
+        "local_position_error_px": {
+          "n": 500.0,
+          "mean": 0.08645,
+          "p50": 0.08694,
+          "p95": 0.13616,
+          "p99": 0.14812,
+          "max": 0.17547
+        }
+      },
+      {
+        "header": "synthetic map=1536x1024 layers=1 ROI=240x240 BGRA8 dt=0.125 radius=14 warmup=10 SIMD=avx2 map_open_ms=0.06947 L1_misses=0 L3_misses_or_error_ge_0.5px=0",
+        "loss": {
+          "map": 1536.0,
+          "layers": 1.0,
+          "dt": 0.125,
+          "radius": 14.0,
+          "warmup": 10.0,
+          "map_open_ms": 0.06947,
+          "1_misses": 0.0,
+          "5px": 0.0
+        },
+        "local_processing_ms": {
+          "n": 500.0,
+          "mean": 0.16276,
+          "p50": 0.10887,
+          "p95": 0.374,
+          "p99": 0.65989,
+          "max": 3.35039
+        },
+        "global_processing_ms": {
+          "n": 20.0,
+          "mean": 4.92731,
+          "p50": 4.46241,
+          "p95": 5.70349,
+          "p99": 10.44387,
+          "max": 10.44387
+        },
+        "local_position_error_px": {
+          "n": 500.0,
+          "mean": 0.08645,
+          "p50": 0.08694,
+          "p95": 0.13616,
+          "p99": 0.14812,
+          "max": 0.17547
+        }
+      },
+      {
+        "header": "synthetic map=1536x1024 layers=1 ROI=240x240 BGRA8 dt=0.125 radius=14 warmup=10 SIMD=avx2 map_open_ms=0.17433 L1_misses=0 L3_misses_or_error_ge_0.5px=0",
+        "loss": {
+          "map": 1536.0,
+          "layers": 1.0,
+          "dt": 0.125,
+          "radius": 14.0,
+          "warmup": 10.0,
+          "map_open_ms": 0.17433,
+          "1_misses": 0.0,
+          "5px": 0.0
+        },
+        "local_processing_ms": {
+          "n": 500.0,
+          "mean": 0.18464,
+          "p50": 0.11227,
+          "p95": 0.39985,
+          "p99": 0.75431,
+          "max": 4.58305
+        },
+        "global_processing_ms": {
+          "n": 20.0,
+          "mean": 7.16,
+          "p50": 6.13046,
+          "p95": 12.50252,
+          "p99": 16.26844,
+          "max": 16.26844
+        },
+        "local_position_error_px": {
+          "n": 500.0,
+          "mean": 0.08645,
+          "p50": 0.08694,
+          "p95": 0.13616,
+          "p99": 0.14812,
+          "max": 0.17547
+        }
+      },
+      {
+        "header": "synthetic map=1536x1024 layers=1 ROI=240x240 BGRA8 dt=0.125 radius=14 warmup=10 SIMD=avx2 map_open_ms=0.06272 L1_misses=0 L3_misses_or_error_ge_0.5px=0",
+        "loss": {
+          "map": 1536.0,
+          "layers": 1.0,
+          "dt": 0.125,
+          "radius": 14.0,
+          "warmup": 10.0,
+          "map_open_ms": 0.06272,
+          "1_misses": 0.0,
+          "5px": 0.0
+        },
+        "local_processing_ms": {
+          "n": 500.0,
+          "mean": 0.18917,
+          "p50": 0.11214,
+          "p95": 0.40456,
+          "p99": 1.88848,
+          "max": 4.13304
+        },
+        "global_processing_ms": {
+          "n": 20.0,
+          "mean": 7.05553,
+          "p50": 6.06616,
+          "p95": 11.0653,
+          "p99": 12.33209,
+          "max": 12.33209
+        },
+        "local_position_error_px": {
+          "n": 500.0,
+          "mean": 0.08645,
+          "p50": 0.08694,
+          "p95": 0.13616,
+          "p99": 0.14812,
+          "max": 0.17547
+        }
+      },
+      {
+        "header": "synthetic map=1536x1024 layers=1 ROI=240x240 BGRA8 dt=0.125 radius=14 warmup=10 SIMD=avx2 map_open_ms=0.06952 L1_misses=0 L3_misses_or_error_ge_0.5px=0",
+        "loss": {
+          "map": 1536.0,
+          "layers": 1.0,
+          "dt": 0.125,
+          "radius": 14.0,
+          "warmup": 10.0,
+          "map_open_ms": 0.06952,
+          "1_misses": 0.0,
+          "5px": 0.0
+        },
+        "local_processing_ms": {
+          "n": 500.0,
+          "mean": 0.15581,
+          "p50": 0.10923,
+          "p95": 0.35972,
+          "p99": 0.73228,
+          "max": 1.52004
+        },
+        "global_processing_ms": {
+          "n": 20.0,
+          "mean": 5.18489,
+          "p50": 4.93835,
+          "p95": 7.12372,
+          "p99": 8.04651,
+          "max": 8.04651
+        },
+        "local_position_error_px": {
+          "n": 500.0,
+          "mean": 0.08645,
+          "p50": 0.08694,
+          "p95": 0.13616,
+          "p99": 0.14812,
+          "max": 0.17547
+        }
+      }
+    ]
+  },
+  "snow": {
+    "R3": {
+      "n": 1000,
+      "L1_misses": 0,
+      "L3_bad_of_10": 0,
+      "p50_ms": 0.182757,
+      "p95_ms": 0.875492,
+      "p99_ms": 2.495769,
+      "max_ms": 12.661495,
+      "p95_px": 0.137911,
+      "max_px": 0.239896
+    },
+    "R4": {
+      "n": 1000,
+      "L1_misses": 0,
+      "L3_bad_of_10": 0,
+      "p50_ms": 0.183207,
+      "p95_ms": 0.844096,
+      "p99_ms": 2.697296,
+      "max_ms": 9.669434,
+      "p95_px": 0.137911,
+      "max_px": 0.239896
+    }
+  },
+  "winter_pickup": {
+    "R3": {
+      "core": {
+        "TP": 72,
+        "FP": 0,
+        "TN": 216,
+        "FN": 0,
+        "extra_marks": 0,
+        "recall": 1.0,
+        "false_positive_rate": 0.0,
+        "zero_event_iid_upper95": 0.01377339759046814,
+        "by_kind": {
+          "chest": {
+            "TP": 24,
+            "FP": 0,
+            "TN": 72,
+            "FN": 0
+          },
+          "investigate": {
+            "TP": 24,
+            "FP": 0,
+            "TN": 72,
+            "FN": 0
+          },
+          "oculus": {
+            "TP": 24,
+            "FP": 0,
+            "TN": 72,
+            "FN": 0
+          }
+        }
+      },
+      "additional": {
+        "TP": 120,
+        "FP": 0,
+        "TN": 360,
+        "FN": 0,
+        "extra_marks": 0,
+        "recall": 1.0,
+        "false_positive_rate": 0.0,
+        "zero_event_iid_upper95": 0.008286950875235677,
+        "by_kind": {
+          "wingdrop": {
+            "TP": 24,
+            "FP": 0,
+            "TN": 72,
+            "FN": 0
+          },
+          "button": {
+            "TP": 24,
+            "FP": 0,
+            "TN": 72,
+            "FN": 0
+          },
+          "blueprint": {
+            "TP": 24,
+            "FP": 0,
+            "TN": 72,
+            "FN": 0
+          },
+          "mora": {
+            "TP": 24,
+            "FP": 0,
+            "TN": 72,
+            "FN": 0
+          },
+          "spincrystal": {
+            "TP": 24,
+            "FP": 0,
+            "TN": 72,
+            "FN": 0
+          }
+        }
+      }
+    },
+    "R4": {
+      "core": {
+        "TP": 72,
+        "FP": 0,
+        "TN": 216,
+        "FN": 0,
+        "extra_marks": 0,
+        "recall": 1.0,
+        "false_positive_rate": 0.0,
+        "zero_event_iid_upper95": 0.01377339759046814,
+        "by_kind": {
+          "chest": {
+            "TP": 24,
+            "FP": 0,
+            "TN": 72,
+            "FN": 0
+          },
+          "investigate": {
+            "TP": 24,
+            "FP": 0,
+            "TN": 72,
+            "FN": 0
+          },
+          "oculus": {
+            "TP": 24,
+            "FP": 0,
+            "TN": 72,
+            "FN": 0
+          }
+        }
+      },
+      "additional": {
+        "TP": 120,
+        "FP": 0,
+        "TN": 360,
+        "FN": 0,
+        "extra_marks": 0,
+        "recall": 1.0,
+        "false_positive_rate": 0.0,
+        "zero_event_iid_upper95": 0.008286950875235677,
+        "by_kind": {
+          "wingdrop": {
+            "TP": 24,
+            "FP": 0,
+            "TN": 72,
+            "FN": 0
+          },
+          "button": {
+            "TP": 24,
+            "FP": 0,
+            "TN": 72,
+            "FN": 0
+          },
+          "blueprint": {
+            "TP": 24,
+            "FP": 0,
+            "TN": 72,
+            "FN": 0
+          },
+          "mora": {
+            "TP": 24,
+            "FP": 0,
+            "TN": 72,
+            "FN": 0
+          },
+          "spincrystal": {
+            "TP": 24,
+            "FP": 0,
+            "TN": 72,
+            "FN": 0
+          }
+        }
+      }
+    }
+  },
+  "fixture_scope": "same frozen R2 synthetic data; not real gameplay"
+}

@@ -1,0 +1,7 @@
+R3 and initial R4 Release Linux core .so file SHA-256 (both):
+0615a219da304fc2f8c4284e2c537f1018b05f51015ac3551c41e2fe073701b9
+Heavy snow benchmark binary SHA-256 (both):
+440343ccecc7d1e6753a23426a31c99d3c8e9519cb421fd8966f3d5797ab4b7b
+Frozen pickup replay probe SHA-256 (both):
+1e3083b7dd16dc0df9cae53124b2f666f743266d680bc4cc6d05a41418e190e5
+Core and deployed INT8 C++ detector sources were unchanged. The ordinary benchmark binary is not byte-identical between the two build roots. Percentiles are wall-clock measurements, not bounds.

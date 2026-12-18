@@ -1,0 +1,49 @@
+ 1/47 Test  #1: core .................................   Passed    0.11 sec
+ 2/47 Test  #2: core-r1 ..............................   Passed    0.44 sec
+ 3/47 Test  #3: winter-r2 ............................   Passed    0.36 sec
+ 4/47 Test  #4: storage ..............................   Passed    0.03 sec
+ 5/47 Test  #5: runtime ..............................   Passed    0.04 sec
+ 6/47 Test  #6: runtime-r1 ...........................   Passed    0.04 sec
+ 7/47 Test  #7: series-r2 ............................   Passed    0.03 sec
+ 8/47 Test  #8: runtime-r2 ...........................   Passed    0.02 sec
+ 9/47 Test  #9: runtime-r3 ...........................   Passed    0.03 sec
+10/47 Test #10: runtime-r4 ...........................   Passed    0.07 sec
+11/47 Test #11: route-index ..........................   Passed    0.01 sec
+12/47 Test #12: runtime-r5 ...........................   Passed    0.04 sec
+13/47 Test #13: real_genshin7_calibration ............   Passed    0.33 sec
+14/47 Test #14: real_genshin7_calibration_full .......   Passed    0.85 sec
+15/47 Test #15: core-r6-mask-parity ..................   Passed    1.18 sec
+16/47 Test #16: runtime-r6 ...........................   Passed    0.04 sec
+17/47 Test #17: runtime-r6-v3 ........................   Passed    2.67 sec
+18/47 Test #18: core-r7-glare-recovery ...............   Passed    0.11 sec
+19/47 Test #19: real_genshin7_live_snow_glare ........   Passed    1.12 sec
+20/47 Test #20: real_genshin7_live_snow_glare_full ...   Passed    2.89 sec
+21/47 Test #21: runtime-r7-teleports .................   Passed    0.54 sec
+22/47 Test #22: runtime-r7-hud .......................   Passed    0.00 sec
+23/47 Test #23: runtime-r7-mixed .....................   Passed    0.44 sec
+24/47 Test #24: real_genshin7_bigmap_full ............   Passed    0.59 sec
+25/47 Test #25: real_genshin7_bigmap_r10_warm ........   Passed    0.91 sec
+26/47 Test #26: runtime-r8-overlay ...................   Passed    0.01 sec
+27/47 Test #27: runtime-r9-interaction-and-roi .......   Passed    0.00 sec
+28/47 Test #28: runtime-r9-detector-brightness .......   Passed    0.33 sec
+29/47 Test #29: runtime-r9-edits-and-filter ..........   Passed    0.01 sec
+30/47 Test #30: r10-storage ..........................   Passed    0.04 sec
+31/47 Test #31: r10-hud ..............................   Passed    0.00 sec
+32/47 Test #32: r11-native ...........................   Passed    0.04 sec
+33/47 Test #33: r12_navigator_tests ..................   Passed    0.59 sec
+34/47 Test #34: r12_async_worker .....................   Passed    0.33 sec
+35/47 Test #35: r13_up_trail_graph_tests .............   Passed    0.07 sec
+36/47 Test #36: r14_roi_replay .......................   Passed    0.62 sec
+37/47 Test #37: r14_native_tests .....................   Passed    0.02 sec
+38/47 Test #38: r14_live_diag_tests ..................   Passed    0.02 sec
+39/47 Test #39: r15_compat_tests .....................   Passed    0.01 sec
+40/47 Test #40: r15_locator_replay ...................   Passed    0.11 sec
+41/47 Test #41: r16_automark_tests ...................   Passed    0.01 sec
+42/47 Test #42: r16_v4_catalog_policy ................   Passed    3.01 sec
+43/47 Test #43: r16_stability_tests ..................   Passed    0.00 sec
+44/47 Test #44: r16_motion_replay ....................   Passed    0.39 sec
+45/47 Test #45: r17_flagship_ui_tests ................   Passed    0.02 sec
+46/47 Test #46: r17_pin_art_tests ....................   Passed    0.00 sec
+47/47 Test #47: r18_polish_capture_tests .............   Passed    0.00 sec
+100% tests passed, 0 tests failed out of 47
+Total Test time (real) =  18.60 sec

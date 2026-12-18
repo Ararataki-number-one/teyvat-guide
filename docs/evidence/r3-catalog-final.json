@@ -1,0 +1,22 @@
+{
+  "parts": 31,
+  "canonical_title_ids": {
+    "chest": 346,
+    "oculus": 140,
+    "wingdrop": 58,
+    "button": 140,
+    "blueprint": 9,
+    "mora": 1
+  },
+  "title_achievement_counter": 345,
+  "numbered_realms_in_titles": {
+    "3": 1,
+    "5": 2,
+    "7": 3,
+    "18": 4,
+    "24": 5
+  },
+  "catalog_duration_seconds": 23005,
+  "routes_without_media": 0,
+  "p31_reference_chests": 36
+}

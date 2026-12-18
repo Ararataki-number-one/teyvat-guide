@@ -1,0 +1,298 @@
+{
+  "passed": true,
+  "scope": "PE machine, direct static imports and Tcl/Tk files; not a Windows execution test",
+  "Tcl_Tk_data_present": true,
+  "runtime_members": [
+    {
+      "file": "Lib/site-packages/PIL/_imaging.cp311-win_amd64.pyd",
+      "x64": true,
+      "system": [
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "GDI32.dll",
+        "KERNEL32.dll",
+        "USER32.dll"
+      ],
+      "bundled": [
+        "python311.dll",
+        "vcruntime140.dll"
+      ],
+      "missing_or_ambiguous": []
+    },
+    {
+      "file": "vcruntime140.dll",
+      "x64": true,
+      "system": [
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "KERNEL32.dll"
+      ],
+      "bundled": [],
+      "missing_or_ambiguous": []
+    },
+    {
+      "file": "python311.dll",
+      "x64": true,
+      "system": [
+        "ADVAPI32.dll",
+        "api-ms-win-core-path-l1-1-0.dll",
+        "api-ms-win-crt-conio-l1-1-0.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-filesystem-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-locale-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-process-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-time-l1-1-0.dll",
+        "bcrypt.dll",
+        "KERNEL32.dll",
+        "VERSION.dll",
+        "WS2_32.dll"
+      ],
+      "bundled": [
+        "vcruntime140.dll"
+      ],
+      "missing_or_ambiguous": []
+    },
+    {
+      "file": "Lib/site-packages/numpy/_core/_multiarray_umath.cp311-win_amd64.pyd",
+      "x64": true,
+      "system": [
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-locale-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-time-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "KERNEL32.dll"
+      ],
+      "bundled": [
+        "Lib/site-packages/numpy.libs/libscipy_openblas64_-13e2df515630b4a41f92893938845698.dll",
+        "Lib/site-packages/numpy.libs/msvcp140-263139962577ecda4cd9469ca360a746.dll",
+        "python311.dll",
+        "vcruntime140.dll"
+      ],
+      "missing_or_ambiguous": []
+    },
+    {
+      "file": "Lib/site-packages/numpy.libs/msvcp140-263139962577ecda4cd9469ca360a746.dll",
+      "x64": true,
+      "system": [
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-filesystem-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-locale-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-time-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "KERNEL32.dll"
+      ],
+      "bundled": [
+        "vcruntime140.dll",
+        "vcruntime140_1.dll"
+      ],
+      "missing_or_ambiguous": []
+    },
+    {
+      "file": "vcruntime140_1.dll",
+      "x64": true,
+      "system": [
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "KERNEL32.dll"
+      ],
+      "bundled": [
+        "vcruntime140.dll"
+      ],
+      "missing_or_ambiguous": []
+    },
+    {
+      "file": "Lib/site-packages/numpy.libs/libscipy_openblas64_-13e2df515630b4a41f92893938845698.dll",
+      "x64": true,
+      "system": [
+        "api-ms-win-crt-conio-l1-1-0.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-filesystem-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-locale-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-time-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "KERNEL32.dll"
+      ],
+      "bundled": [],
+      "missing_or_ambiguous": []
+    },
+    {
+      "file": "DLLs/_ctypes.pyd",
+      "x64": true,
+      "system": [
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "KERNEL32.dll",
+        "ole32.dll",
+        "OLEAUT32.dll"
+      ],
+      "bundled": [
+        "DLLs/libffi-8.dll",
+        "python311.dll",
+        "vcruntime140.dll"
+      ],
+      "missing_or_ambiguous": []
+    },
+    {
+      "file": "DLLs/libffi-8.dll",
+      "x64": true,
+      "system": [
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "KERNEL32.dll"
+      ],
+      "bundled": [
+        "vcruntime140.dll"
+      ],
+      "missing_or_ambiguous": []
+    },
+    {
+      "file": "DLLs/_tkinter.pyd",
+      "x64": true,
+      "system": [
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "KERNEL32.dll"
+      ],
+      "bundled": [
+        "python311.dll",
+        "DLLs/tcl86t.dll",
+        "DLLs/tk86t.dll",
+        "vcruntime140.dll"
+      ],
+      "missing_or_ambiguous": []
+    },
+    {
+      "file": "DLLs/tk86t.dll",
+      "x64": true,
+      "system": [
+        "ADVAPI32.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-time-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "COMCTL32.dll",
+        "COMDLG32.dll",
+        "GDI32.dll",
+        "IMM32.dll",
+        "KERNEL32.dll",
+        "ole32.dll",
+        "SHELL32.dll",
+        "USER32.dll"
+      ],
+      "bundled": [
+        "vcruntime140.dll"
+      ],
+      "missing_or_ambiguous": []
+    },
+    {
+      "file": "DLLs/tcl86t.dll",
+      "x64": true,
+      "system": [
+        "ADVAPI32.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-time-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "KERNEL32.dll",
+        "NETAPI32.dll",
+        "USER32.dll",
+        "USERENV.dll",
+        "WS2_32.dll"
+      ],
+      "bundled": [
+        "vcruntime140.dll",
+        "DLLs/zlib1.dll"
+      ],
+      "missing_or_ambiguous": []
+    },
+    {
+      "file": "DLLs/zlib1.dll",
+      "x64": true,
+      "system": [
+        "KERNEL32.dll",
+        "msvcrt.dll"
+      ],
+      "bundled": [],
+      "missing_or_ambiguous": []
+    },
+    {
+      "file": "pythonw.exe",
+      "x64": true,
+      "system": [
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-locale-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "KERNEL32.dll"
+      ],
+      "bundled": [
+        "python311.dll",
+        "vcruntime140.dll"
+      ],
+      "missing_or_ambiguous": []
+    },
+    {
+      "file": "python.exe",
+      "x64": true,
+      "system": [
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-locale-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "KERNEL32.dll"
+      ],
+      "bundled": [
+        "python311.dll",
+        "vcruntime140.dll"
+      ],
+      "missing_or_ambiguous": []
+    }
+  ]
+}

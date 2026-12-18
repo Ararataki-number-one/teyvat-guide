@@ -1,0 +1,82 @@
+[
+  {
+    "path": "assets/itto/itto_hero_hud.png",
+    "sha256": "6cd3e12b8ebcce50770dc79eb23f43f7c39bae99bb748321ba2aa6490de286e1",
+    "bytes": 48047,
+    "width": 160,
+    "height": 160,
+    "format": "RGBA PNG"
+  },
+  {
+    "path": "assets/itto/onikabuto_hud.png",
+    "sha256": "bce6d23465830c364de5d66d9e23173fcbfbb82f81b921df10c52450fbae610c",
+    "bytes": 14474,
+    "width": 96,
+    "height": 96,
+    "format": "RGBA PNG"
+  },
+  {
+    "path": "assets/itto/ushi_celebrate_hud.png",
+    "sha256": "4bc18a2cfd2056c7ebb2d5eb31690351ab84ec4ecb85e7f3271639a756d2036e",
+    "bytes": 25633,
+    "width": 128,
+    "height": 128,
+    "format": "RGBA PNG"
+  },
+  {
+    "path": "assets/itto/ushi_happy_hud.png",
+    "sha256": "4bb88184e1e45f4ae4d659bcbdda2d0fded8cc6190cd74e84bc3a32e0a9e7193",
+    "bytes": 23739,
+    "width": 128,
+    "height": 128,
+    "format": "RGBA PNG"
+  },
+  {
+    "path": "assets/itto/ushi_sleepy_hud.png",
+    "sha256": "8f078af63fd8a5874bf101939ff0d92ae6b9a7f47cb60553a39df9ef0235c976",
+    "bytes": 23257,
+    "width": 128,
+    "height": 128,
+    "format": "RGBA PNG"
+  },
+  {
+    "path": "learner/player_ui/itto_hero.png",
+    "sha256": "e05f20defb8108a1f6f850e672de6325da6ce9498a19382fc266ec9caf2e4fbf",
+    "bytes": 257434,
+    "width": 420,
+    "height": 420,
+    "format": "RGBA PNG"
+  },
+  {
+    "path": "learner/player_ui/onikabuto.png",
+    "sha256": "2e9c1020eeeee022a60b05c1aedb92406ac00f3470c19b70834cd8d14093c37f",
+    "bytes": 44917,
+    "width": 192,
+    "height": 192,
+    "format": "RGBA PNG"
+  },
+  {
+    "path": "learner/player_ui/ushi_celebrate.png",
+    "sha256": "d264ab586b86f3af2a2979495dc5b151fcb71a8d0d585c582adc3d4130831f63",
+    "bytes": 83420,
+    "width": 256,
+    "height": 256,
+    "format": "RGBA PNG"
+  },
+  {
+    "path": "learner/player_ui/ushi_happy.png",
+    "sha256": "54b88a0092c5b5243f950467f684e64c71e4c1668ef2d474eccc4578dd9cb7c1",
+    "bytes": 74392,
+    "width": 256,
+    "height": 256,
+    "format": "RGBA PNG"
+  },
+  {
+    "path": "learner/player_ui/ushi_sleepy.png",
+    "sha256": "84b217dfe1aa7de85fb0afdff3dcc87edea048526de00c5fe4212a83aee13e28",
+    "bytes": 76100,
+    "width": 256,
+    "height": 256,
+    "format": "RGBA PNG"
+  }
+]

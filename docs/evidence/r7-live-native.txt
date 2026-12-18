@@ -1,0 +1,9 @@
+full id=live_beach_2560x1600 format=RGB initial=1.460000 search=0 auto_angle=0 status=2 xy=508.925091,4463.500000 error_px=0.025091 ncc=0.842661 scale=1.460000 heading=35.608298 global_ms=88.258899
+full id=live_beach_2560x1600 format=BGRA initial=1.460000 search=0 auto_angle=0 status=2 xy=508.925091,4463.500000 error_px=0.025091 ncc=0.842661 scale=1.460000 heading=35.608298 global_ms=54.467593
+full id=live_beach_2560x1600 format=BGRA initial=1.430000 search=1 auto_angle=0 status=2 xy=508.379463,4463.500000 error_px=0.520537 ncc=0.797195 scale=1.430000 heading=35.608298 global_ms=59.864208
+full id=live_beach_2560x1600 format=BGRA initial=1.460000 search=0 auto_angle=1 status=2 xy=508.925091,4463.500000 error_px=0.025091 ncc=0.842661 scale=1.460000 heading=35.608298 global_ms=1386.318188
+full id=live_snow_glare_2560x1600 format=RGB initial=1.460000 search=0 auto_angle=0 status=2 xy=924.932494,4143.575693 error_px=1.024491 ncc=0.756663 scale=1.460000 heading=98.432322 global_ms=68.847126
+full id=live_snow_glare_2560x1600 format=BGRA initial=1.460000 search=0 auto_angle=0 status=2 xy=924.932494,4143.575693 error_px=1.024491 ncc=0.756663 scale=1.460000 heading=98.432322 global_ms=51.546544
+full id=live_snow_glare_2560x1600 format=BGRA initial=1.430000 search=1 auto_angle=0 status=2 xy=923.937276,4144.334719 error_px=0.340545 ncc=0.681844 scale=1.430000 heading=98.432322 global_ms=53.761665
+full id=live_snow_glare_2560x1600 format=BGRA initial=1.460000 search=0 auto_angle=1 status=2 xy=924.932494,4143.575693 error_px=1.024491 ncc=0.756663 scale=1.460000 heading=98.432322 global_ms=1510.720148
+full mirrored and flat images: all GT_LOST

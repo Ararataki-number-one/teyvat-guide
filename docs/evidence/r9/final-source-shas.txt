@@ -1,0 +1,2 @@
+10046e1d0c38d031d7bdfbba250089f9b88a6971bb39996121b3f10961045cc9  teyvat-guide/runtime/detector/detector.cpp
+eea0318b178a8fa174068792dcb5f287a3b50141370fbff077f187d8963a66c0  teyvat-guide/runtime/overlay/overlay_win.cpp

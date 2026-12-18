@@ -1,0 +1,6 @@
+PASS: launcher worker, PNG layers + JPEG, calibration frame, three clips and embedded review.
+核销顺序：标题编号数 / 视频候选数 / 人工核对数。不是游戏进度。
+P01 · 已学习 · 宝箱 1/1/0；神瞳 1/1/0；待查 2
+P02 · 已学习 · 宝箱 1/1/0；影生翼滴 1/1/0；待查 2
+P03 · 已学习 · 宝箱 1/1/0；蓝图 1/1/0；缺号 蓝图 64；标题外 蓝图 63；待查 2
+本次生成 3/3 条分 P 路线。可在校对台逐点检查。

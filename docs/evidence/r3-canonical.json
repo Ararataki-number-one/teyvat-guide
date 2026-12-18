@@ -1,0 +1,3120 @@
+{
+  "legacy_or_regression": true,
+  "r2_vs_r3": {
+    "r2_correct": 24,
+    "r3_retains": 24,
+    "r3_loses": [],
+    "r3_new_correct": []
+  },
+  "fixture": "canonical",
+  "seed": 72433,
+  "media_and_labels_sha256": "5a18818dbec6c9954380a6852ba7965ed4c492485e6b96e34c4a19b5e912a6e9",
+  "groups": "one replay episode per test sample; procedural variants, not independent real sessions",
+  "summary": {
+    "R0": {
+      "TP": 12,
+      "FP": 12,
+      "TN": 80,
+      "FN": 12,
+      "extra_marks": 0,
+      "recall": 0.5,
+      "false_positive_rate": 0.13043478260869565,
+      "by_kind": {
+        "chest": {
+          "TP": 4,
+          "FP": 4,
+          "TN": 32,
+          "FN": 4
+        },
+        "oculus": {
+          "TP": 4,
+          "FP": 4,
+          "TN": 16,
+          "FN": 4
+        },
+        "investigate": {
+          "TP": 4,
+          "FP": 4,
+          "TN": 32,
+          "FN": 4
+        }
+      }
+    },
+    "R1": {
+      "TP": 24,
+      "FP": 0,
+      "TN": 92,
+      "FN": 0,
+      "extra_marks": 0,
+      "recall": 1.0,
+      "false_positive_rate": 0.0,
+      "zero_event_iid_upper95": 0.032037863175451764,
+      "by_kind": {
+        "chest": {
+          "TP": 8,
+          "FP": 0,
+          "TN": 36,
+          "FN": 0
+        },
+        "oculus": {
+          "TP": 8,
+          "FP": 0,
+          "TN": 20,
+          "FN": 0
+        },
+        "investigate": {
+          "TP": 8,
+          "FP": 0,
+          "TN": 36,
+          "FN": 0
+        }
+      }
+    },
+    "R2": {
+      "TP": 24,
+      "FP": 0,
+      "TN": 92,
+      "FN": 0,
+      "extra_marks": 0,
+      "recall": 1.0,
+      "false_positive_rate": 0.0,
+      "zero_event_iid_upper95": 0.032037863175451764,
+      "by_kind": {
+        "chest": {
+          "TP": 8,
+          "FP": 0,
+          "TN": 36,
+          "FN": 0
+        },
+        "oculus": {
+          "TP": 8,
+          "FP": 0,
+          "TN": 20,
+          "FN": 0
+        },
+        "investigate": {
+          "TP": 8,
+          "FP": 0,
+          "TN": 36,
+          "FN": 0
+        }
+      }
+    },
+    "R3": {
+      "TP": 24,
+      "FP": 0,
+      "TN": 92,
+      "FN": 0,
+      "extra_marks": 0,
+      "recall": 1.0,
+      "false_positive_rate": 0.0,
+      "zero_event_iid_upper95": 0.032037863175451764,
+      "by_kind": {
+        "chest": {
+          "TP": 8,
+          "FP": 0,
+          "TN": 36,
+          "FN": 0
+        },
+        "oculus": {
+          "TP": 8,
+          "FP": 0,
+          "TN": 20,
+          "FN": 0
+        },
+        "investigate": {
+          "TP": 8,
+          "FP": 0,
+          "TN": 36,
+          "FN": 0
+        }
+      }
+    }
+  },
+  "results": {
+    "R0": [
+      {
+        "name": "00/chest/new",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "00/chest/new_behind_old",
+        "kind": "chest",
+        "expected": true,
+        "marks": []
+      },
+      {
+        "name": "00/chest/no_reward",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/chest/persistent",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/chest/shifted",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/chest/unrelated_line",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/chest/wrong_kind",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/chest/flower",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/chest/ore",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/chest/npc",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/chest/bright_noise",
+        "kind": "chest",
+        "expected": false,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "00/oculus/new",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "00/oculus/new_behind_old",
+        "kind": "oculus",
+        "expected": true,
+        "marks": []
+      },
+      {
+        "name": "00/oculus/no_reward",
+        "kind": "oculus",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/oculus/persistent",
+        "kind": "oculus",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/oculus/shifted",
+        "kind": "oculus",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/oculus/unrelated_line",
+        "kind": "oculus",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/oculus/wrong_star",
+        "kind": "oculus",
+        "expected": false,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "00/investigate/new",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "00/investigate/new_behind_old",
+        "kind": "investigate",
+        "expected": true,
+        "marks": []
+      },
+      {
+        "name": "00/investigate/no_reward",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/investigate/persistent",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/investigate/shifted",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/investigate/unrelated_line",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/investigate/wrong_kind",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/investigate/flower",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/investigate/ore",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/investigate/npc",
+        "kind": "investigate",
+        "expected": false,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "00/investigate/bright_noise",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/chest/new",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "01/chest/new_behind_old",
+        "kind": "chest",
+        "expected": true,
+        "marks": []
+      },
+      {
+        "name": "01/chest/no_reward",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/chest/persistent",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/chest/shifted",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/chest/unrelated_line",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/chest/wrong_kind",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/chest/flower",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/chest/ore",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/chest/npc",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/chest/bright_noise",
+        "kind": "chest",
+        "expected": false,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "01/oculus/new",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "01/oculus/new_behind_old",
+        "kind": "oculus",
+        "expected": true,
+        "marks": []
+      },
+      {
+        "name": "01/oculus/no_reward",
+        "kind": "oculus",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/oculus/persistent",
+        "kind": "oculus",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/oculus/shifted",
+        "kind": "oculus",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/oculus/unrelated_line",
+        "kind": "oculus",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/oculus/wrong_star",
+        "kind": "oculus",
+        "expected": false,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "01/investigate/new",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "01/investigate/new_behind_old",
+        "kind": "investigate",
+        "expected": true,
+        "marks": []
+      },
+      {
+        "name": "01/investigate/no_reward",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/investigate/persistent",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/investigate/shifted",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/investigate/unrelated_line",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/investigate/wrong_kind",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/investigate/flower",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/investigate/ore",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/investigate/npc",
+        "kind": "investigate",
+        "expected": false,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "01/investigate/bright_noise",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/chest/new",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "02/chest/new_behind_old",
+        "kind": "chest",
+        "expected": true,
+        "marks": []
+      },
+      {
+        "name": "02/chest/no_reward",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/chest/persistent",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/chest/shifted",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/chest/unrelated_line",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/chest/wrong_kind",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/chest/flower",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/chest/ore",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/chest/npc",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/chest/bright_noise",
+        "kind": "chest",
+        "expected": false,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "02/oculus/new",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "02/oculus/new_behind_old",
+        "kind": "oculus",
+        "expected": true,
+        "marks": []
+      },
+      {
+        "name": "02/oculus/no_reward",
+        "kind": "oculus",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/oculus/persistent",
+        "kind": "oculus",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/oculus/shifted",
+        "kind": "oculus",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/oculus/unrelated_line",
+        "kind": "oculus",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/oculus/wrong_star",
+        "kind": "oculus",
+        "expected": false,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "02/investigate/new",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "02/investigate/new_behind_old",
+        "kind": "investigate",
+        "expected": true,
+        "marks": []
+      },
+      {
+        "name": "02/investigate/no_reward",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/investigate/persistent",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/investigate/shifted",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/investigate/unrelated_line",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/investigate/wrong_kind",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/investigate/flower",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/investigate/ore",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/investigate/npc",
+        "kind": "investigate",
+        "expected": false,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "02/investigate/bright_noise",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/chest/new",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "03/chest/new_behind_old",
+        "kind": "chest",
+        "expected": true,
+        "marks": []
+      },
+      {
+        "name": "03/chest/no_reward",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/chest/persistent",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/chest/shifted",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/chest/unrelated_line",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/chest/wrong_kind",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/chest/flower",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/chest/ore",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/chest/npc",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/chest/bright_noise",
+        "kind": "chest",
+        "expected": false,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "03/oculus/new",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "03/oculus/new_behind_old",
+        "kind": "oculus",
+        "expected": true,
+        "marks": []
+      },
+      {
+        "name": "03/oculus/no_reward",
+        "kind": "oculus",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/oculus/persistent",
+        "kind": "oculus",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/oculus/shifted",
+        "kind": "oculus",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/oculus/unrelated_line",
+        "kind": "oculus",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/oculus/wrong_star",
+        "kind": "oculus",
+        "expected": false,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "03/investigate/new",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "03/investigate/new_behind_old",
+        "kind": "investigate",
+        "expected": true,
+        "marks": []
+      },
+      {
+        "name": "03/investigate/no_reward",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/investigate/persistent",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/investigate/shifted",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/investigate/unrelated_line",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/investigate/wrong_kind",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/investigate/flower",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/investigate/ore",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/investigate/npc",
+        "kind": "investigate",
+        "expected": false,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "03/investigate/bright_noise",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      }
+    ],
+    "R1": [
+      {
+        "name": "00/chest/new",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "00/chest/new_behind_old",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "00/chest/no_reward",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/chest/persistent",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/chest/shifted",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/chest/unrelated_line",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/chest/wrong_kind",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/chest/flower",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/chest/ore",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/chest/npc",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/chest/bright_noise",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/oculus/new",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "00/oculus/new_behind_old",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "00/oculus/no_reward",
+        "kind": "oculus",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/oculus/persistent",
+        "kind": "oculus",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/oculus/shifted",
+        "kind": "oculus",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/oculus/unrelated_line",
+        "kind": "oculus",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/oculus/wrong_star",
+        "kind": "oculus",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/investigate/new",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "00/investigate/new_behind_old",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "00/investigate/no_reward",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/investigate/persistent",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/investigate/shifted",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/investigate/unrelated_line",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/investigate/wrong_kind",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/investigate/flower",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/investigate/ore",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/investigate/npc",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/investigate/bright_noise",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/chest/new",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "01/chest/new_behind_old",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "01/chest/no_reward",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/chest/persistent",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/chest/shifted",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/chest/unrelated_line",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/chest/wrong_kind",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/chest/flower",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/chest/ore",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/chest/npc",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/chest/bright_noise",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/oculus/new",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "01/oculus/new_behind_old",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "01/oculus/no_reward",
+        "kind": "oculus",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/oculus/persistent",
+        "kind": "oculus",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/oculus/shifted",
+        "kind": "oculus",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/oculus/unrelated_line",
+        "kind": "oculus",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/oculus/wrong_star",
+        "kind": "oculus",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/investigate/new",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "01/investigate/new_behind_old",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "01/investigate/no_reward",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/investigate/persistent",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/investigate/shifted",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/investigate/unrelated_line",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/investigate/wrong_kind",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/investigate/flower",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/investigate/ore",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/investigate/npc",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/investigate/bright_noise",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/chest/new",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "02/chest/new_behind_old",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "02/chest/no_reward",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/chest/persistent",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/chest/shifted",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/chest/unrelated_line",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/chest/wrong_kind",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/chest/flower",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/chest/ore",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/chest/npc",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/chest/bright_noise",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/oculus/new",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "02/oculus/new_behind_old",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "02/oculus/no_reward",
+        "kind": "oculus",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/oculus/persistent",
+        "kind": "oculus",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/oculus/shifted",
+        "kind": "oculus",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/oculus/unrelated_line",
+        "kind": "oculus",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/oculus/wrong_star",
+        "kind": "oculus",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/investigate/new",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "02/investigate/new_behind_old",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "02/investigate/no_reward",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/investigate/persistent",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/investigate/shifted",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/investigate/unrelated_line",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/investigate/wrong_kind",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/investigate/flower",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/investigate/ore",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/investigate/npc",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/investigate/bright_noise",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/chest/new",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "03/chest/new_behind_old",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "03/chest/no_reward",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/chest/persistent",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/chest/shifted",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/chest/unrelated_line",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/chest/wrong_kind",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/chest/flower",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/chest/ore",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/chest/npc",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/chest/bright_noise",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/oculus/new",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "03/oculus/new_behind_old",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "03/oculus/no_reward",
+        "kind": "oculus",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/oculus/persistent",
+        "kind": "oculus",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/oculus/shifted",
+        "kind": "oculus",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/oculus/unrelated_line",
+        "kind": "oculus",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/oculus/wrong_star",
+        "kind": "oculus",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/investigate/new",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "03/investigate/new_behind_old",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "03/investigate/no_reward",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/investigate/persistent",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/investigate/shifted",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/investigate/unrelated_line",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/investigate/wrong_kind",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/investigate/flower",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/investigate/ore",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/investigate/npc",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/investigate/bright_noise",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      }
+    ],
+    "R2": [
+      {
+        "name": "00/chest/new",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "00/chest/new_behind_old",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "00/chest/no_reward",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/chest/persistent",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/chest/shifted",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/chest/unrelated_line",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/chest/wrong_kind",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/chest/flower",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/chest/ore",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/chest/npc",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/chest/bright_noise",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/oculus/new",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "00/oculus/new_behind_old",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "00/oculus/no_reward",
+        "kind": "oculus",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/oculus/persistent",
+        "kind": "oculus",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/oculus/shifted",
+        "kind": "oculus",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/oculus/unrelated_line",
+        "kind": "oculus",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/oculus/wrong_star",
+        "kind": "oculus",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/investigate/new",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "00/investigate/new_behind_old",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "00/investigate/no_reward",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/investigate/persistent",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/investigate/shifted",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/investigate/unrelated_line",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/investigate/wrong_kind",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/investigate/flower",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/investigate/ore",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/investigate/npc",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/investigate/bright_noise",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/chest/new",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "01/chest/new_behind_old",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "01/chest/no_reward",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/chest/persistent",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/chest/shifted",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/chest/unrelated_line",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/chest/wrong_kind",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/chest/flower",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/chest/ore",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/chest/npc",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/chest/bright_noise",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/oculus/new",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "01/oculus/new_behind_old",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "01/oculus/no_reward",
+        "kind": "oculus",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/oculus/persistent",
+        "kind": "oculus",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/oculus/shifted",
+        "kind": "oculus",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/oculus/unrelated_line",
+        "kind": "oculus",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/oculus/wrong_star",
+        "kind": "oculus",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/investigate/new",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "01/investigate/new_behind_old",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "01/investigate/no_reward",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/investigate/persistent",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/investigate/shifted",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/investigate/unrelated_line",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/investigate/wrong_kind",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/investigate/flower",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/investigate/ore",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/investigate/npc",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/investigate/bright_noise",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/chest/new",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "02/chest/new_behind_old",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "02/chest/no_reward",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/chest/persistent",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/chest/shifted",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/chest/unrelated_line",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/chest/wrong_kind",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/chest/flower",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/chest/ore",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/chest/npc",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/chest/bright_noise",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/oculus/new",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "02/oculus/new_behind_old",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "02/oculus/no_reward",
+        "kind": "oculus",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/oculus/persistent",
+        "kind": "oculus",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/oculus/shifted",
+        "kind": "oculus",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/oculus/unrelated_line",
+        "kind": "oculus",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/oculus/wrong_star",
+        "kind": "oculus",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/investigate/new",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "02/investigate/new_behind_old",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "02/investigate/no_reward",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/investigate/persistent",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/investigate/shifted",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/investigate/unrelated_line",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/investigate/wrong_kind",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/investigate/flower",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/investigate/ore",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/investigate/npc",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/investigate/bright_noise",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/chest/new",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "03/chest/new_behind_old",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "03/chest/no_reward",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/chest/persistent",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/chest/shifted",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/chest/unrelated_line",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/chest/wrong_kind",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/chest/flower",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/chest/ore",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/chest/npc",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/chest/bright_noise",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/oculus/new",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "03/oculus/new_behind_old",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "03/oculus/no_reward",
+        "kind": "oculus",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/oculus/persistent",
+        "kind": "oculus",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/oculus/shifted",
+        "kind": "oculus",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/oculus/unrelated_line",
+        "kind": "oculus",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/oculus/wrong_star",
+        "kind": "oculus",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/investigate/new",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "03/investigate/new_behind_old",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "03/investigate/no_reward",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/investigate/persistent",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/investigate/shifted",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/investigate/unrelated_line",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/investigate/wrong_kind",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/investigate/flower",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/investigate/ore",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/investigate/npc",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/investigate/bright_noise",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      }
+    ],
+    "R3": [
+      {
+        "name": "00/chest/new",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "00/chest/new_behind_old",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "00/chest/no_reward",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/chest/persistent",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/chest/shifted",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/chest/unrelated_line",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/chest/wrong_kind",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/chest/flower",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/chest/ore",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/chest/npc",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/chest/bright_noise",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/oculus/new",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "00/oculus/new_behind_old",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "00/oculus/no_reward",
+        "kind": "oculus",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/oculus/persistent",
+        "kind": "oculus",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/oculus/shifted",
+        "kind": "oculus",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/oculus/unrelated_line",
+        "kind": "oculus",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/oculus/wrong_star",
+        "kind": "oculus",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/investigate/new",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "00/investigate/new_behind_old",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "00/investigate/no_reward",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/investigate/persistent",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/investigate/shifted",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/investigate/unrelated_line",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/investigate/wrong_kind",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/investigate/flower",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/investigate/ore",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/investigate/npc",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "00/investigate/bright_noise",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/chest/new",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "01/chest/new_behind_old",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "01/chest/no_reward",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/chest/persistent",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/chest/shifted",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/chest/unrelated_line",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/chest/wrong_kind",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/chest/flower",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/chest/ore",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/chest/npc",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/chest/bright_noise",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/oculus/new",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "01/oculus/new_behind_old",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "01/oculus/no_reward",
+        "kind": "oculus",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/oculus/persistent",
+        "kind": "oculus",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/oculus/shifted",
+        "kind": "oculus",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/oculus/unrelated_line",
+        "kind": "oculus",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/oculus/wrong_star",
+        "kind": "oculus",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/investigate/new",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "01/investigate/new_behind_old",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "01/investigate/no_reward",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/investigate/persistent",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/investigate/shifted",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/investigate/unrelated_line",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/investigate/wrong_kind",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/investigate/flower",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/investigate/ore",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/investigate/npc",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "01/investigate/bright_noise",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/chest/new",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "02/chest/new_behind_old",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "02/chest/no_reward",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/chest/persistent",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/chest/shifted",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/chest/unrelated_line",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/chest/wrong_kind",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/chest/flower",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/chest/ore",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/chest/npc",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/chest/bright_noise",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/oculus/new",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "02/oculus/new_behind_old",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "02/oculus/no_reward",
+        "kind": "oculus",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/oculus/persistent",
+        "kind": "oculus",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/oculus/shifted",
+        "kind": "oculus",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/oculus/unrelated_line",
+        "kind": "oculus",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/oculus/wrong_star",
+        "kind": "oculus",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/investigate/new",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "02/investigate/new_behind_old",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "02/investigate/no_reward",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/investigate/persistent",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/investigate/shifted",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/investigate/unrelated_line",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/investigate/wrong_kind",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/investigate/flower",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/investigate/ore",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/investigate/npc",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "02/investigate/bright_noise",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/chest/new",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "03/chest/new_behind_old",
+        "kind": "chest",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "03/chest/no_reward",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/chest/persistent",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/chest/shifted",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/chest/unrelated_line",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/chest/wrong_kind",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/chest/flower",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/chest/ore",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/chest/npc",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/chest/bright_noise",
+        "kind": "chest",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/oculus/new",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "03/oculus/new_behind_old",
+        "kind": "oculus",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "03/oculus/no_reward",
+        "kind": "oculus",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/oculus/persistent",
+        "kind": "oculus",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/oculus/shifted",
+        "kind": "oculus",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/oculus/unrelated_line",
+        "kind": "oculus",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/oculus/wrong_star",
+        "kind": "oculus",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/investigate/new",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          4
+        ]
+      },
+      {
+        "name": "03/investigate/new_behind_old",
+        "kind": "investigate",
+        "expected": true,
+        "marks": [
+          3
+        ]
+      },
+      {
+        "name": "03/investigate/no_reward",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/investigate/persistent",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/investigate/shifted",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/investigate/unrelated_line",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/investigate/wrong_kind",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/investigate/flower",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/investigate/ore",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/investigate/npc",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      },
+      {
+        "name": "03/investigate/bright_noise",
+        "kind": "investigate",
+        "expected": false,
+        "marks": []
+      }
+    ]
+  }
+}

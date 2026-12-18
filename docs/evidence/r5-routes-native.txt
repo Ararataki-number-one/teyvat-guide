@@ -1,0 +1,32 @@
+P1 role=summary metadata-only
+P2 role=main points=26 waypoints=177
+P3 role=main points=16 waypoints=97
+P4 role=main points=27 waypoints=127
+P5 role=main points=35 waypoints=85
+P6 role=main points=23 waypoints=90
+P7 role=main points=25 waypoints=73
+P8 role=main points=18 waypoints=30
+P9 role=main points=28 waypoints=76
+P10 role=main points=11 waypoints=65
+P11 role=main points=6 waypoints=83
+P12 role=main points=3 waypoints=36
+P13 role=main points=9 waypoints=114
+P14 role=main points=19 waypoints=62
+P15 role=main points=25 waypoints=55
+P16 role=main points=11 waypoints=69
+P17 role=main points=27 waypoints=96
+P18 role=main points=28 waypoints=66
+P19 role=main points=10 waypoints=18
+P20 role=main points=9 waypoints=26
+P21 role=main points=13 waypoints=54
+P22 role=main points=4 waypoints=107
+P23 role=main points=10 waypoints=41
+P24 role=main points=11 waypoints=39
+P25 role=main points=26 waypoints=43
+P26 role=main points=8 waypoints=62
+P27 role=main points=14 waypoints=106
+P28 role=main points=4 waypoints=14
+P29 role=main points=2 waypoints=11
+P30 role=summary metadata-only
+P31 role=correction metadata-only
+SERIES OK bvid=BV1BMgj6MEz4 parts=31 compiled=28 metadata_only=3 points=448 waypoints=1922 thumbnails=448 map_validated=yes

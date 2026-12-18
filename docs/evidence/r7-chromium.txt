@@ -1,0 +1,2 @@
+Authenticated TP bytes, stale tickets, origin, scope and payload negatives passed
+{"P02_seg2_webp_sha256": "c9971739a1b4ca90d149540dd445a000c61628930cf114e1e5e6a8b799142be7", "P03_legacy_banners": 0, "anchor_entries": 6, "authenticated_clicks": 5, "external_requests": 0, "filter_reanchors": true, "native_config_only": true, "platform": "Linux Chromium + native CLI, not Windows D2D", "points": 27, "segments_with_one_banner": [0, 2, 3, 4, 5], "series": "mixed_manual_only"}

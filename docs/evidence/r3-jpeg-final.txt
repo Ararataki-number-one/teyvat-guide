@@ -1,0 +1,1 @@
+GMAP v1 160x120 layers=1 levels=4 ppm=1 bytes=164052

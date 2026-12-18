@@ -1,0 +1,49 @@
+gmake: jobserver mkfifo: /tmp/GMfifo7: File exists
+[ 11%] Built target gt_engine
+[ 16%] Built target gt_detector
+[ 20%] Built target gtrack_core
+[ 24%] Built target gt_writer
+[ 28%] Built target gt_static
+[ 32%] Built target tg-detector-probe
+[ 35%] Built target gmap-build
+[ 39%] Built target gtrack-tests
+[ 43%] Built target gtrack-bench
+[ 47%] Built target gtrack-r1-tests
+[ 50%] Built target gtrack-winter
+[ 62%] Built target gt_runtime_storage
+[ 66%] Built target groute-check
+[ 69%] Built target tg-series-check
+[ 73%] Built target storage-tests
+[ 77%] Built target runtime-tests
+[ 81%] Built target runtime-r1-tests
+[ 88%] Built target runtime-r2-tests
+[ 84%] Built target series-r2-tests
+[ 92%] Built target tg-demo-probe
+[ 96%] Built target runtime-r3-tests
+[100%] Built target tg-route-bench
+Internal ctest changing into directory: /tmp/tgr3-release/scalar
+Test project /tmp/tgr3-release/scalar
+      Start  1: core
+ 1/10 Test  #1: core .............................   Passed    0.19 sec
+      Start  2: core-r1
+ 2/10 Test  #2: core-r1 ..........................   Passed    0.68 sec
+      Start  3: winter-r2
+ 3/10 Test  #3: winter-r2 ........................   Passed    0.78 sec
+      Start  4: storage
+ 4/10 Test  #4: storage ..........................   Passed    0.01 sec
+      Start  5: runtime
+ 5/10 Test  #5: runtime ..........................   Passed    0.03 sec
+      Start  6: runtime-r1
+ 6/10 Test  #6: runtime-r1 .......................   Passed    0.01 sec
+      Start  7: series-r2
+ 7/10 Test  #7: series-r2 ........................   Passed    0.02 sec
+      Start  8: runtime-r2
+ 8/10 Test  #8: runtime-r2 .......................   Passed    0.02 sec
+      Start  9: runtime-r3
+ 9/10 Test  #9: runtime-r3 .......................   Passed    0.03 sec
+      Start 10: route-index
+10/10 Test #10: route-index ......................   Passed    0.01 sec
+
+100% tests passed, 0 tests failed out of 10
+
+Total Test time (real) =   1.79 sec

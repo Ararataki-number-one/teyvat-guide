@@ -1,0 +1,5 @@
+sqlite-wal: backup SHA, corrupt/truncated data, merge, concurrent rollback passed
+sqlite-wal: exact ID, reviewed seq, mutual <15 px, conflict/ambiguity, restart passed
+atomic-json: backup SHA, corrupt/truncated data, merge, concurrent rollback passed
+atomic-json: exact ID, reviewed seq, mutual <15 px, conflict/ambiguity, restart passed
+R3: config, all modes, high-confidence fix, delayed/burst/slot gates OK

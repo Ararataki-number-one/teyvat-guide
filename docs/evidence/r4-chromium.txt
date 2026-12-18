@@ -1,0 +1,1 @@
+{"passed": true, "title_cards": 28, "widths": [1366, 1024, 768, 390, 320], "native_test_cards": 28, "native_demo_cards": 3, "isolated_persisted_completion": [29, 2], "launch_selection": 9, "windows_overlay_executed": false, "external_requests": 0, "page_errors": 0, "seconds": 24.06}

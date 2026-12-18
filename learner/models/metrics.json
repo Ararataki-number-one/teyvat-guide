@@ -1,0 +1,296 @@
+{
+  "data": "Synthetic procedural HUD crops only. No real gameplay, no temporal or live-game claims.",
+  "task": "Binary acceptance by head; oculus uses the minimap star, not interaction.",
+  "fit": "L2 logistic (2.0), symmetric int8 weights, int32 bias and dot product, validation F0.8",
+  "accept": "bias + sum(weight[i] * feature[i]) >= threshold",
+  "feature_order": [
+    "white",
+    "gold",
+    "dark",
+    "edge_x",
+    "edge_y",
+    "chroma",
+    "bright",
+    "mean_y",
+    "left_ink",
+    "mid_ink",
+    "right_ink",
+    "top_ink",
+    "mid_y_ink",
+    "bottom_ink",
+    "ink_rows",
+    "ink_cols"
+  ],
+  "base_seed": 617013,
+  "heads": {
+    "interaction": {
+      "partitions": {
+        "train": {
+          "seed": 617013,
+          "n_per_class": 256,
+          "samples": 1536
+        },
+        "calibration": {
+          "seed": 617014,
+          "n_per_class": 96,
+          "samples": 576
+        },
+        "holdout": {
+          "seed": 617015,
+          "n_per_class": 128,
+          "samples": 768
+        }
+      },
+      "holdout_changes": "unseen sizes + icon silhouettes + stroke style + exposure and sensor noise",
+      "int8_scale": 1255.00243418,
+      "weights": [
+        -45,
+        -36,
+        7,
+        -18,
+        15,
+        46,
+        -2,
+        16,
+        36,
+        10,
+        114,
+        7,
+        18,
+        39,
+        105,
+        -127
+      ],
+      "bias": -20236,
+      "threshold": 611,
+      "calibration": {
+        "samples": 576,
+        "by_class": {
+          "chest": {
+            "accept": 96,
+            "reject": 0,
+            "expected_accept": true
+          },
+          "investigate": {
+            "accept": 93,
+            "reject": 3,
+            "expected_accept": true
+          },
+          "flower": {
+            "accept": 0,
+            "reject": 96,
+            "expected_accept": false
+          },
+          "ore": {
+            "accept": 0,
+            "reject": 96,
+            "expected_accept": false
+          },
+          "npc": {
+            "accept": 0,
+            "reject": 96,
+            "expected_accept": false
+          },
+          "bright_noise": {
+            "accept": 0,
+            "reject": 96,
+            "expected_accept": false
+          }
+        },
+        "confusion": {
+          "TP": 189,
+          "FP": 0,
+          "TN": 384,
+          "FN": 3
+        },
+        "precision": 1.0,
+        "recall": 0.984375,
+        "float_to_integer_decision_flips": 1
+      },
+      "holdout": {
+        "samples": 768,
+        "by_class": {
+          "chest": {
+            "accept": 128,
+            "reject": 0,
+            "expected_accept": true
+          },
+          "investigate": {
+            "accept": 19,
+            "reject": 109,
+            "expected_accept": true
+          },
+          "flower": {
+            "accept": 0,
+            "reject": 128,
+            "expected_accept": false
+          },
+          "ore": {
+            "accept": 0,
+            "reject": 128,
+            "expected_accept": false
+          },
+          "npc": {
+            "accept": 22,
+            "reject": 106,
+            "expected_accept": false
+          },
+          "bright_noise": {
+            "accept": 3,
+            "reject": 125,
+            "expected_accept": false
+          }
+        },
+        "confusion": {
+          "TP": 147,
+          "FP": 25,
+          "TN": 487,
+          "FN": 109
+        },
+        "precision": 0.854651,
+        "recall": 0.574219,
+        "float_to_integer_decision_flips": 25
+      }
+    },
+    "loot": {
+      "partitions": {
+        "train": {
+          "seed": 617113,
+          "n_per_class": 256,
+          "samples": 1792
+        },
+        "calibration": {
+          "seed": 617114,
+          "n_per_class": 96,
+          "samples": 672
+        },
+        "holdout": {
+          "seed": 617115,
+          "n_per_class": 128,
+          "samples": 896
+        }
+      },
+      "holdout_changes": "unseen sizes + icon silhouettes + stroke style + exposure and sensor noise",
+      "int8_scale": 477.41339528,
+      "weights": [
+        26,
+        19,
+        0,
+        7,
+        -33,
+        127,
+        -12,
+        -3,
+        11,
+        29,
+        5,
+        -33,
+        8,
+        -10,
+        -19,
+        -10
+      ],
+      "bias": -1362,
+      "threshold": 93,
+      "calibration": {
+        "samples": 672,
+        "by_class": {
+          "chest": {
+            "accept": 86,
+            "reject": 10,
+            "expected_accept": true
+          },
+          "oculus": {
+            "accept": 46,
+            "reject": 50,
+            "expected_accept": true
+          },
+          "investigate": {
+            "accept": 85,
+            "reject": 11,
+            "expected_accept": true
+          },
+          "flower": {
+            "accept": 28,
+            "reject": 68,
+            "expected_accept": false
+          },
+          "ore": {
+            "accept": 1,
+            "reject": 95,
+            "expected_accept": false
+          },
+          "npc": {
+            "accept": 0,
+            "reject": 96,
+            "expected_accept": false
+          },
+          "bright_noise": {
+            "accept": 3,
+            "reject": 93,
+            "expected_accept": false
+          }
+        },
+        "confusion": {
+          "TP": 217,
+          "FP": 32,
+          "TN": 352,
+          "FN": 71
+        },
+        "precision": 0.871486,
+        "recall": 0.753472,
+        "float_to_integer_decision_flips": 3
+      },
+      "holdout": {
+        "samples": 896,
+        "by_class": {
+          "chest": {
+            "accept": 97,
+            "reject": 31,
+            "expected_accept": true
+          },
+          "oculus": {
+            "accept": 34,
+            "reject": 94,
+            "expected_accept": true
+          },
+          "investigate": {
+            "accept": 60,
+            "reject": 68,
+            "expected_accept": true
+          },
+          "flower": {
+            "accept": 18,
+            "reject": 110,
+            "expected_accept": false
+          },
+          "ore": {
+            "accept": 0,
+            "reject": 128,
+            "expected_accept": false
+          },
+          "npc": {
+            "accept": 0,
+            "reject": 128,
+            "expected_accept": false
+          },
+          "bright_noise": {
+            "accept": 2,
+            "reject": 126,
+            "expected_accept": false
+          }
+        },
+        "confusion": {
+          "TP": 191,
+          "FP": 20,
+          "TN": 492,
+          "FN": 193
+        },
+        "precision": 0.905213,
+        "recall": 0.497396,
+        "float_to_integer_decision_flips": 8
+      }
+    }
+  },
+  "model_sha256": "92d8f05a0e5616c9c2d11b38a1ea3c59ba5a7b7d6c01cc45e0149878fe9e6fcb"
+}

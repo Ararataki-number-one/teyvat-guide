@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "groute-learner"
+version = "1.0.0"
+description = "Offline video-to-route companion for TeyvatGuide, using the native gtrack C ABI"
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.24", "Pillow>=10.1"]
+
+[project.optional-dependencies]
+bili = ["yt-dlp"]
+speech = ["faster-whisper>=1.0"]
+
+[project.scripts]
+groute-learner = "groute_learner.cli:main"
+
+[tool.setuptools]
+packages = ["groute_learner"]
+
+[tool.setuptools.package-data]
+groute_learner = ["reviewer.html", "catalog/*.json"]

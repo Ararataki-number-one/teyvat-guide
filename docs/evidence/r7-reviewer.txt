@@ -1,0 +1,1 @@
+CSP sealed; duplicate anchor rejected. P02 V4 edit/export/reopen: all 6 anchors, 71 waypoints and 33 WebP assets preserved; 0 HTTP requests.

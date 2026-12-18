@@ -1,0 +1,68 @@
+{
+  "passed": true,
+  "legacy_probe": false,
+  "tested_widths": [
+    320,
+    360,
+    365,
+    390,
+    410,
+    411,
+    420,
+    440,
+    469,
+    470,
+    500,
+    550,
+    551,
+    630,
+    680,
+    700,
+    710,
+    711,
+    780,
+    920,
+    921,
+    1024,
+    1025,
+    1080,
+    1150,
+    1180,
+    1181,
+    1280,
+    1366
+  ],
+  "real_data_archives": 28,
+  "route_points": 436,
+  "initial_visible_thumbnails": 5,
+  "inventory_items": 27,
+  "marked_for_QA_only": "P03 all + P02 first in temporary native DB; 18/436",
+  "screenshot_pixels": [
+    480,
+    270
+  ],
+  "beetle_endpoints": [
+    0,
+    100
+  ],
+  "windows_overlay_executed": false,
+  "child": "Linux pipe simulation, actual C++ storage",
+  "launches": [
+    [
+      2,
+      "off"
+    ],
+    [
+      2,
+      "core"
+    ],
+    [
+      2,
+      "all"
+    ]
+  ],
+  "stop_signal_requests": 3,
+  "handles_closed": 3,
+  "page_errors": 0,
+  "external_requests": 0
+}

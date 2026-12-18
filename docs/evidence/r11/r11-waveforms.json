@@ -1,0 +1,36 @@
+{
+  "mark": {
+    "duration_ms": 135.01,
+    "peak_full_scale": 0.17887,
+    "dominant_hz": [
+      1047.05,
+      1318.91
+    ],
+    "mono": true,
+    "pcm_bits": 16,
+    "sample_rate": 22050
+  },
+  "clear": {
+    "duration_ms": 260.0,
+    "peak_full_scale": 0.17887,
+    "dominant_hz": [
+      1047.05,
+      1318.91,
+      1567.89
+    ],
+    "mono": true,
+    "pcm_bits": 16,
+    "sample_rate": 22050
+  },
+  "undo": {
+    "duration_ms": 95.01,
+    "peak_full_scale": 0.12918,
+    "dominant_hz": [
+      1318.91,
+      1047.05
+    ],
+    "mono": true,
+    "pcm_bits": 16,
+    "sample_rate": 22050
+  }
+}

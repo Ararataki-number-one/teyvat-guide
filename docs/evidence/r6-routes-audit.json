@@ -1,0 +1,239 @@
+{
+  "artifact": "BV1BMgj6MEz4 P02-P29 supplied V3 routes",
+  "source_manifest_sha256": "a7ade3cd088c0be2fe1ec09ab3fd544881218842263f07c8d885e72e5e432f1f",
+  "source_png_sha256": "b9a4f546eb0d5994620ddd6cfbf038c3a000fc0c8addc2a7f0868953a568b8e6",
+  "manifest_changes": {
+    "evidence": "v3_supplied_video_routes_anchor_checked",
+    "review_status": "anchor_verified_v3",
+    "auto_mark_allowed": true,
+    "auto_mark_requires_opt_in": true
+  },
+  "manifest_sha256": "8398d8eda19878b1195f88ddc151a9855882b0d3bcd0ac435b54833949ff0bec",
+  "atlas_sha256": "98d251e4ba02c3b7ae605e4da00f2bfc20755cea7ebaa52c01652ce3939025db",
+  "atlas_bytes": 103068132,
+  "map_info": [
+    7936,
+    4864,
+    1,
+    2.0
+  ],
+  "metadata_only": [
+    1,
+    30,
+    31
+  ],
+  "validation": {
+    "valid": true,
+    "parts": 31,
+    "verified_routes": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+    ],
+    "map_verified": true
+  },
+  "native": "SERIES OK bvid=BV1BMgj6MEz4 parts=31 compiled=28 metadata_only=3 points=436 waypoints=1692 thumbnails=436 map_validated=yes",
+  "totals": {
+    "segments": 141,
+    "waypoints": 1692,
+    "points": 436,
+    "thumbnails": 436,
+    "reviewed": 0,
+    "outside_segment_time": 20,
+    "repeated_xy": 28,
+    "points_le_32s": 16
+  },
+  "distinct_thumbnail_payloads": 407,
+  "actual_counts": {
+    "chest": 254,
+    "oculus": 80,
+    "mora": 71,
+    "wingdrop": 29,
+    "spincrystal": 2
+  },
+  "thumbnail_pixels": [
+    480,
+    270
+  ],
+  "ordered_route_key_sha256": "a092fca18784f7b5e9a00c3563baf2626995063c5fa93574234d4aba366b169c",
+  "main_title_counts": {
+    "chest": 346,
+    "oculus": 139,
+    "button": 140,
+    "blueprint": 9,
+    "wingdrop": 58
+  },
+  "p02_anchor": {
+    "t_s": 75,
+    "target_xy": [
+      503,
+      4466
+    ],
+    "adjacent_waypoints": [
+      {
+        "x": 485.5,
+        "y": 4499.5,
+        "layer": 0,
+        "segment": 0,
+        "t": 69.0
+      },
+      {
+        "x": 547.03,
+        "y": 4381.69,
+        "layer": 0,
+        "segment": 0,
+        "t": 91.5
+      }
+    ],
+    "fraction": 0.26666666666666666,
+    "interpolated_xy": [
+      501.908,
+      4468.084
+    ],
+    "euclidean_error_px": 2.352768581905001,
+    "strict_threshold_px": 5,
+    "result": "PASS",
+    "first_thumbnail_s": 90.0,
+    "first_thumbnail": "thumbs/p02_001.webp",
+    "teaser_s_not_in_pack": [
+      12,
+      24,
+      32
+    ]
+  },
+  "parts_with_explicit_title_count_delta": [
+    "P02",
+    "P03",
+    "P04",
+    "P05",
+    "P06",
+    "P07",
+    "P08",
+    "P09",
+    "P10",
+    "P11",
+    "P12",
+    "P13",
+    "P14",
+    "P15",
+    "P16",
+    "P17",
+    "P18",
+    "P19",
+    "P20",
+    "P21",
+    "P22",
+    "P23",
+    "P24",
+    "P26",
+    "P27"
+  ],
+  "thumbnails_at_or_before_32s": [
+    {
+      "part": 4,
+      "t_s": 26.0,
+      "id": "p04_001"
+    },
+    {
+      "part": 7,
+      "t_s": 28.5,
+      "id": "p07_001"
+    },
+    {
+      "part": 10,
+      "t_s": 22.0,
+      "id": "p10_001"
+    },
+    {
+      "part": 15,
+      "t_s": 30.0,
+      "id": "p15_001"
+    },
+    {
+      "part": 18,
+      "t_s": 31.5,
+      "id": "p18_001"
+    },
+    {
+      "part": 19,
+      "t_s": 32.0,
+      "id": "p19_001"
+    },
+    {
+      "part": 20,
+      "t_s": 16.5,
+      "id": "p20_001"
+    },
+    {
+      "part": 20,
+      "t_s": 19.0,
+      "id": "p20_002"
+    },
+    {
+      "part": 20,
+      "t_s": 26.0,
+      "id": "p20_003"
+    },
+    {
+      "part": 20,
+      "t_s": 26.0,
+      "id": "p20_004"
+    },
+    {
+      "part": 20,
+      "t_s": 26.0,
+      "id": "p20_005"
+    },
+    {
+      "part": 20,
+      "t_s": 27.0,
+      "id": "p20_006"
+    },
+    {
+      "part": 21,
+      "t_s": 25.0,
+      "id": "p21_001"
+    },
+    {
+      "part": 25,
+      "t_s": 22.5,
+      "id": "p25_001"
+    },
+    {
+      "part": 26,
+      "t_s": 22.0,
+      "id": "p26_001"
+    },
+    {
+      "part": 29,
+      "t_s": 30.0,
+      "id": "p29_001"
+    }
+  ],
+  "limits": "Only the supplied archives, atlas and one time anchor were checked. No source videos or gameplay; absent screenshots are not evidence of absent video scenes. Time outside a segment window means no interpolation support at that point. Repeated XY and repeated thumbnail payloads do not prove duplicate collection events."
+}

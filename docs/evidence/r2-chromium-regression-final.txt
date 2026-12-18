@@ -1,0 +1,1 @@
+PASS Chromium 143.0.7499.0: 31P titles and 3P local routes; missing/extra IDs, revised manifest + Python re-read, all kinds, shadow realm, undo, wrong binding/traversal rejection, seven widths, no network or CSP violations.

@@ -1,0 +1,1 @@
+Release contiguous 3000-frame run, one pinned logical CPU, R4 then R5. R4 p50/p95/p99 .10872/.25564/.42419 ms, R5 .12198/.29187/.90007 ms. Both 0/3000 misses. Independent of the six-run quantile comparison.

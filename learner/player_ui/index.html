@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>荒泷派宝箱助手 · 至冬 7.0</title>
+  <link rel="icon" href="/crest.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/player.css">
+  <script src="/player.js" defer></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" class="art">
+  <symbol id="i-chest" viewBox="0 0 24 24"><path d="M3 11V8a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4v3M3 11v8a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1v-8M3 11h7m4 0h7M7 4v16M17 4v16M10 10h4v4h-4z"/></symbol>
+  <symbol id="i-mora" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m12 6 5 9h-10zM12 6v10M7 11l9 5m1-5-9 5"/></symbol>
+  <symbol id="i-spincrystal" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><path d="M6 11a6 6 0 0 1 5-5m7 7a6 6 0 0 1-5 5"/></symbol>
+  <symbol id="i-oculus" viewBox="0 0 24 24"><path d="m12 2 2 4 5-1-1 5 4 2-4 2 1 5-5-1-2 4-2-4-5 1 1-5-4-2 4-2-1-5 5 1z"/><path d="m12 8 3 4-3 4-3-4z"/></symbol>
+  <symbol id="i-button" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="6"/><path d="m10 10 4 4m0-4-4 4"/></symbol>
+  <symbol id="i-wingdrop" viewBox="0 0 24 24"><path d="m4 20 13-13M7 17Q5 4 21 3l-2 7-4 1 2 2q-2 5-10 4z"/></symbol>
+  <symbol id="i-blueprint" viewBox="0 0 24 24"><path d="M5 4h13v13a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3V6a2 2 0 0 1 2-2zm-2 13c0-3 3-3 3-3h12M7 8h6m-6 3h3M18 4q3 0 3 4h-3"/></symbol>
+  <symbol id="i-realm" viewBox="0 0 24 24"><path d="M19 5A9 9 0 1 0 20 18 8 8 0 0 1 19 5zM7 10l3 2-3 2"/></symbol>
+  <symbol id="i-other" viewBox="0 0 24 24"><path d="M12 2q2 8 10 10-8 2-10 10Q10 14 2 12 10 10 12 2z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-time" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l4 2"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></symbol>
+  <symbol id="i-settings" viewBox="0 0 24 24"><path d="M4 7h4m4 0h8M4 17h8m4 0h4"/><circle cx="10" cy="7" r="2.5"/><circle cx="14" cy="17" r="2.5"/></symbol>
+  <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 0-2 6M15 10l5 2 2-6"/></symbol>
+  <symbol id="i-group" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 13 5 5L20 6"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="m6 6 12 12m0-12L6 18"/></symbol>
+  <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 19V5h6l2 2h10v4M3 19l3-8h16l-3 8H3z"/></symbol>
+  <symbol id="i-flame" viewBox="0 0 24 24">
+    <path fill="#ffb735" stroke="#ffdf79" stroke-width="1.2" d="M12 22C5 22 1 16 5 9c0 3 2 4 2 4C6 8 13 6 11 1c4 2 7 6 6 10 2-1 2-3 2-4 5 8 1 15-7 15Z"/>
+    <path fill="#fff6bb" stroke="none" d="M12 22c-5-1-6-5-3-9 0 2 1 2 1 2 0-3 4-5 3-7 5 6 6 12-1 14Z"/>
+  </symbol>
+  <symbol id="i-go" viewBox="0 0 24 24"><path d="M4 12h16M13 5l7 7-7 7"/></symbol>
+</svg>
+<header class="top"><div class="wrap flex">
+  <div class="brand"><img class="seal" src="/ushi_happy.png" width="48" height="48" alt=""><b>荒泷派宝箱助手</b><small id="edition">至冬 7.0</small></div>
+  <div class="push actions">
+    <div class="themes" role="group" aria-label="快捷切换外观">
+      <button type="button" data-theme-pick="itto" aria-pressed="true">赤金</button>
+      <button type="button" data-theme-pick="minimal" aria-pressed="false">极简</button>
+    </div>
+    <button type="button" id="shortcuts" class="quiet" aria-haspopup="dialog" aria-controls="hotkeys" aria-label="快捷键" title="快捷键 (?)"><span class="key-icon" aria-hidden="true">?</span><span class="wide">快捷键</span></button>
+    <button type="button" id="refresh" class="quiet" title="刷新进度" aria-label="刷新进度"><svg class="ic"><use href="#i-refresh"/></svg><span class="wide">刷新进度</span></button>
+    <button type="button" id="more" title="高级设置" aria-label="高级设置"><svg class="ic"><use href="#i-settings"/></svg><span class="wide">高级设置</span></button>
+  </div>
+</div></header>
+<main class="wrap" id="main" aria-busy="true">
+  <section class="hero" aria-label="全局进度">
+    <div class="sunrise" aria-hidden="true"><img class="hero-mascot" src="/itto_hero.png" alt="" width="420" height="420"></div>
+    <div class="hero-data">
+      <p class="eyebrow" id="author">你的影月月　/　主线 P2 至 P29</p>
+      <div class="headline">
+        <h1 id="title">至冬<span>收集手册</span></h1>
+        <button id="next" type="button" hidden></button>
+      </div>
+      <div class="bubble" id="ushi" aria-live="polite"><img id="ushiMood" src="/ushi_happy.png" width="38" height="38" alt=""><span id="ushiLine">本大爷和阿丑带路，至冬宝箱一个都跑不掉！</span></div>
+      <div class="global"><span id="summary">读取本机目录…</span><span id="globalCount"></span></div>
+      <div id="track">
+        <progress max="1" value="0" id="globalBar" aria-label="全局进度"></progress>
+        <img id="beetle" src="/onikabuto.png" alt="" width="41" height="41">
+      </div>
+      <p id="explain">仅本机运行，不上传进度。</p>
+    </div>
+  </section>
+  <section id="quickPrefs" class="quick-prefs" aria-labelledby="quickTitle">
+    <div class="quick-heading"><h2 id="quickTitle">跑图偏好</h2><p>选好分 P，就能出发。</p></div>
+    <label class="quick-field" for="quickAuto"><span>自动标记</span>
+      <select id="quickAuto" disabled aria-describedby="quickAutoNote"><option value="off">关闭 · 手动 F9</option><option value="core">核心收集物</option><option value="all">全部收集物（试验）</option></select>
+      <small id="quickAutoNote">未验证的路线只支持手动标记。</small></label>
+    <label class="quick-field switch" for="quickCapture"><span>截图显示引导</span><input type="checkbox" id="quickCapture" disabled>
+      <small>仅窗口采集模式；默认关闭。</small></label>
+    <label class="quick-field switch" for="quickChain"><span>本 P 路线连线</span><input type="checkbox" id="quickChain" checked disabled>
+      <small>在大地图上连接本集点位。</small></label>
+  </section>
+  <section id="collection" class="collection" aria-labelledby="collectionTitle" hidden>
+    <div class="collection-heading"><div><p class="eyebrow">大地图 · 独立进度</p><h2 id="collectionTitle">官方补充点位</h2></div>
+      <p id="officialProgress"></p><button type="button" id="resetOfficial" disabled>重置官方勾选</button></div>
+    <div id="categoryCards"></div>
+  </section>
+  <p class="warning" id="diagnosticWarning" role="status" hidden></p>
+  <div class="warning" id="warning" role="alert" hidden></div>
+  <div class="toolbar">
+    <h2>选择分 P <span id="count"></span></h2>
+    <label class="search"><svg class="ic"><use href="#i-search"/></svg><input id="keyword" type="search" maxlength="100" placeholder="分 P、地名、收集物或任务" aria-label="搜索分 P"></label>
+    <div class="filters" role="group" aria-label="完成状态">
+      <button data-filter="all" aria-pressed="true">全部</button>
+      <button data-filter="pending" aria-pressed="false">未做完</button>
+      <button data-filter="done" aria-pressed="false">已清完</button>
+    </div>
+    <button id="group" aria-pressed="false"><svg class="ic"><use href="#i-group"/></svg>按区域<span class="wide">分组</span></button>
+  </div>
+  <div id="cards"></div>
+  <section id="empty" class="empty" hidden><h2 id="emptyText">没有符合条件的分 P</h2><button id="reset">查看全部</button></section>
+  <p class="note" id="note"></p>
+</main>
+<footer><div class="wrap dock">
+    <div class="selection"><span id="badge" class="badge">P02</span><div>
+      <strong id="selected">巡猎者木屋</strong><small id="detail"></small><small id="risk" hidden></small>
+    </div></div>
+  <a id="videoLink" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer" hidden>看本 P 视频 ↗</a>
+  <button id="connect" hidden><svg class="ic"><use href="#i-folder"/></svg>打开已学路线</button>
+  <button id="adminLaunch" type="button" class="primary" hidden disabled title="仅提升本机引导助手的权限，Windows 可能请求确认；不会启动游戏。">管理员启动引导 →</button>
+  <button id="start" type="button" class="primary" disabled><svg class="ic" aria-hidden="true"><use href="#i-flame"/></svg>启动跑图引导 →</button>
+  <button id="stop" class="primary" type="button" hidden>⏹ 停止引导</button>
+</div></footer>
+<dialog id="drawer" aria-labelledby="drawerTitle">
+  <div class="dialog-head"><h2 id="drawerTitle">高级设置</h2><button class="circle" data-close aria-label="关闭"><svg class="ic"><use href="#i-x"/></svg></button></div>
+  <section>
+    <h3>跑图偏好</h3>
+    <label class="setting">外观<select id="theme"><option value="itto">赤金 · 荒泷派</option><option value="minimal">极简</option></select></label>
+    <label class="setting">自动标记<select id="auto" disabled aria-describedby="autoNote"><option value="off">关闭 · 手动 F9</option><option value="core">核心自动识别（宝箱 / 冰神瞳 / 调查）</option><option value="all">全部自动识别（试验）</option></select></label>
+    <p id="autoNote">默认关闭。按 F9 手动标记当前点。</p>
+    <label class="setting markers-setting">地图显示其他分 P 的点位<input type="checkbox" id="show_other_parts_markers" checked></label>
+    <label class="setting markers-setting">导航模式<select id="navigation_mode" title="红金实线：攻略主正向实录；反向轨迹、短接入和末段提示均用虚线。无实录时只提示方向及同层锚点，不保证可步行。Alt+N 优先轨迹附近，找不到才选离轨点。"><option value="up_graph">攻略主实录寻路（默认 · 仅走攻略主实录路）</option><option value="video">仅当前分 P 原轨迹</option><option value="terrain_guess">地形估算寻路（试验 · 可能遇崖）</option></select></label>
+    <label class="setting markers-setting">地图筛选<select id="marker_filter">
+      <option value="all">全部</option><option value="current_part">仅本P</option><option value="chest">宝箱</option>
+      <option value="oculus">冰神瞳</option><option value="wingdrop">影生翼滴</option><option value="mora">摩拉</option>
+    </select></label>
+    <label class="setting markers-setting">显示官方点位<input type="checkbox" id="show_official_pins" checked></label>
+    <label class="setting markers-setting">标记清脆提示音<input type="checkbox" id="sound_cue" checked></label>
+    <label class="setting markers-setting">隐藏已收集点位<input type="checkbox" id="hide_completed"></label>
+    <p>游戏大地图定位后，右键点位可标记或恢复；中键或 Alt＋左键导航。需要操作游戏原图标时，选择「穿透点位」。官方进度独立于分 P 路线，4 秒内可按 Alt+Z 撤销。</p>
+    <fieldset class="display-prefs">
+      <legend>游戏内悬浮层</legend>
+      <label for="overlay_opacity">不透明度 <output id="opacity_value" for="overlay_opacity">95%</output></label>
+      <input id="overlay_opacity" type="range" min="60" max="100" step="1" value="95">
+      <label for="hud_scale">HUD 缩放 <output id="scale_value" for="hud_scale">100%</output></label>
+      <input id="hud_scale" type="range" min="85" max="115" step="1" value="100">
+      <label class="setting">在菜单中自动收起 HUD<input type="checkbox" id="auto_hide_menus" checked></label>
+      <label class="setting">截图 / 录屏显示引导<input type="checkbox" id="allow_capture" disabled></label>
+      <p>仅 Windows 窗口采集（WGC）支持。桌面采集回退时仍隐藏引导；只录游戏窗口不包含引导。</p>
+      <label class="setting">大地图显示本 P 路线连线<input type="checkbox" id="show_part_chain" checked disabled></label>
+      <button id="displayDefaults" type="button">恢复显示默认值</button>
+      <p>松开滑块即保存，下次启动生效。不改变游戏画面或收集进度。</p>
+    </fieldset>
+    <div id="elevation" hidden>
+      <button id="startElevated" type="button">以管理员权限启动当前分 P</button>
+      <p>如需和游戏使用相同权限，可仅提升引导助手。Windows 可能请求确认；不会启动游戏、解除采集保护或自动重试。</p>
+    </div>
+    <label class="setting">启动时预览采集框 5 秒<input type="checkbox" id="preview"></label>
+    <button id="previewNow">单独预览游戏采集框</button>
+    <p>预览只在原神切到前台后显示 5 秒，不写进度。</p>
+  </section>
+  <section>
+    <details id="maintenance"><summary>路线与进度管理</summary>
+    <div class="toolgrid">
+      <button id="import">选择本地系列</button><button data-tool="backup">备份与合并</button>
+      <button data-tool="study">学习本地录像</button><button data-tool="review">路线校对台</button>
+      <button data-tool="launch">单路线与校准</button>
+    </div>
+    <p>可换用本机路线或导入录屏。演示使用独立的三 P 合成地图，不影响正式进度。</p>
+    </details>
+    <button id="demo">合成演示</button>
+    <p>本工具非官方，只读画面，不操作游戏。若系统或游戏拒绝采集，请停止使用。</p>
+  </section>
+  <button class="primary close" data-close>完成</button>
+</dialog>
+<dialog id="info" aria-labelledby="infoTitle">
+  <div class="dialog-head"><h2 id="infoTitle"></h2><button class="circle" data-close aria-label="关闭"><svg class="ic"><use href="#i-x"/></svg></button></div>
+  <p id="infoCaption"></p>
+  <p id="listNote" hidden></p>
+  <div id="listFilters" role="group" aria-label="筛选点位" hidden>
+    <button type="button" data-state="all" aria-pressed="true">全部</button>
+    <button type="button" data-state="pending" aria-pressed="false">待收集</button>
+    <button type="button" data-state="completed" aria-pressed="false">已完成</button>
+    <button type="button" data-state="skipped" aria-pressed="false">已跳过</button>
+  </div>
+  <p id="listEmpty" role="status" hidden></p>
+  <div id="items" role="list" aria-label="本 P 收集点"></div>
+  <div id="listFoot" hidden>
+    <button type="button" id="resetPart">重置本 P</button>
+    <button type="button" data-close>关闭清单</button>
+  </div>
+  <div class="confirm" id="choices" hidden><button data-close>取消</button><button class="primary" id="confirm">确认整 P 完成</button></div>
+</dialog>
+<dialog id="officialConfirm" aria-labelledby="officialConfirmTitle" aria-describedby="officialConfirmText">
+  <div class="dialog-head"><h2 id="officialConfirmTitle">重置官方补充点位</h2></div>
+  <p id="officialConfirmText">确认清空全部官方补充点位的勾选记录？28 集视频路线进度不受影响。</p>
+  <p id="officialConfirmCount"></p>
+  <div class="confirm"><button type="button" data-close autofocus>取消</button><button type="button" class="primary" id="officialSubmit">确认清空</button></div>
+</dialog>
+<dialog id="lightbox" aria-labelledby="photoTitle">
+  <div class="dialog-head"><h2 id="photoTitle"></h2><button class="circle" data-close autofocus aria-label="关闭截图"><svg class="ic"><use href="#i-x"/></svg></button></div>
+  <img id="photo" alt="点位截图">
+  <p id="photoNote">按 Esc 或点空白处返回清单</p>
+</dialog>
+<dialog id="hotkeys" aria-labelledby="hotkeysTitle">
+  <div class="dialog-head"><h2 id="hotkeysTitle">快捷键</h2><button class="circle" data-close autofocus aria-label="关闭快捷键"><svg class="ic"><use href="#i-x"/></svg></button></div>
+  <p>启动引导后，在游戏前台使用。</p>
+  <dl>
+    <dt><kbd>F7</kbd></dt><dd>换集，前往未完成的分 P</dd>
+    <dt><kbd>F8</kbd></dt><dd>打开 / 收起全收集手账</dd>
+    <dt><kbd>Alt</kbd>+<kbd>N</kbd></dt><dd>遵循筛选，优先本层可接入攻略主实录的未收集点；没有时才选最近离轨点，仅提示方向。大地图定位后，中键或 Alt＋左键选点导航，右键切换点位状态。</dd>
+    <dt><kbd>Alt</kbd>+<kbd>E</kbd></dt><dd>同层实测定位时，优先标记 25 米内的当前目标，否则标记 18 米内最近的未收集官方点。无可靠定位不操作。</dd>
+    <dt><kbd>F9</kbd></dt><dd>手动标记当前点</dd>
+    <dt><kbd>F10</kbd></dt><dd>跳过当前点</dd>
+    <dt><kbd>Alt+Z</kbd></dt><dd>4 秒内撤销最近一次标记或跳过</dd>
+    <dt><kbd>F11</kbd></dt><dd>隐藏 / 恢复引导</dd>
+    <dt><kbd>Alt+↑</kbd> <kbd>Alt+↓</kbd></dt><dd>上一个 / 下一个待收集点</dd>
+    <dt><kbd>↑</kbd> <kbd>↓</kbd></dt><dd>在手账里切换待收集点</dd>
+    <dt><kbd>Alt+PgUp</kbd> <kbd>Alt+PgDn</kbd></dt><dd>在手账里向前 / 向后翻页</dd>
+  </dl>
+  <p><kbd>?</kbd> 查看快捷键，<kbd>Esc</kbd> 关闭弹窗。整集操作不能用 Alt+Z 撤销。</p>
+</dialog>
+<div id="toast" role="status" hidden></div>
+<noscript>启动页需要在本地浏览器启用 JavaScript，或用 launcher_tk.py 打开高级工具。</noscript>
+</body>
+</html>
+

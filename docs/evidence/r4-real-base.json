@@ -1,0 +1,114 @@
+[
+  {
+    "map": "patch",
+    "image": "140",
+    "operation": "global",
+    "requested_scale": 1.65,
+    "elapsed_ms": 7.558,
+    "pose": null,
+    "position_error_px": null
+  },
+  {
+    "map": "patch",
+    "image": "140",
+    "operation": "seed_local",
+    "requested_scale": 1.65,
+    "elapsed_ms": 2.788,
+    "pose": {
+      "x": 502.91433463142,
+      "y": 625.5,
+      "layer": 0,
+      "score": 0.6142775028944016,
+      "heading": null,
+      "status": 1,
+      "scale": 1.65,
+      "rotation": 0.0,
+      "view_yaw": null,
+      "view_yaw_confidence": 0.0
+    },
+    "position_error_px": 0.50729
+  },
+  {
+    "map": "patch",
+    "image": "184",
+    "operation": "global",
+    "requested_scale": 1.65,
+    "elapsed_ms": 7.483,
+    "pose": null,
+    "position_error_px": null
+  },
+  {
+    "map": "patch",
+    "image": "184",
+    "operation": "seed_local",
+    "requested_scale": 1.65,
+    "elapsed_ms": 2.805,
+    "pose": null,
+    "position_error_px": null
+  },
+  {
+    "map": "patch",
+    "image": "snow",
+    "operation": "global",
+    "requested_scale": 1.65,
+    "elapsed_ms": 7.297,
+    "pose": null,
+    "position_error_px": null
+  },
+  {
+    "map": "full",
+    "image": "140",
+    "operation": "global",
+    "requested_scale": 1.65,
+    "elapsed_ms": 29.038,
+    "pose": null,
+    "position_error_px": null
+  },
+  {
+    "map": "full",
+    "image": "140",
+    "operation": "seed_local",
+    "requested_scale": 1.65,
+    "elapsed_ms": 2.859,
+    "pose": {
+      "x": 502.91433463142,
+      "y": 4465.5,
+      "layer": 0,
+      "score": 0.6142775028944016,
+      "heading": null,
+      "status": 1,
+      "scale": 1.65,
+      "rotation": 0.0,
+      "view_yaw": null,
+      "view_yaw_confidence": 0.0
+    },
+    "position_error_px": 0.50729
+  },
+  {
+    "map": "full",
+    "image": "184",
+    "operation": "global",
+    "requested_scale": 1.65,
+    "elapsed_ms": 33.814,
+    "pose": null,
+    "position_error_px": null
+  },
+  {
+    "map": "full",
+    "image": "184",
+    "operation": "seed_local",
+    "requested_scale": 1.65,
+    "elapsed_ms": 2.883,
+    "pose": null,
+    "position_error_px": null
+  },
+  {
+    "map": "full",
+    "image": "snow",
+    "operation": "global",
+    "requested_scale": 1.65,
+    "elapsed_ms": 27.565,
+    "pose": null,
+    "position_error_px": null
+  }
+]

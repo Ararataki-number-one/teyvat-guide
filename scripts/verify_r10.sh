@@ -1,0 +1,35 @@
+#!/usr/bin/env bash
+# Offline regression; R10_FIXTURES points to the unpacked R8 assets PLUS
+# the previous real-live beach/snow images and P02 V4 sample. No downloads.
+set -euo pipefail
+cd "$(dirname "$0")/.."
+export PYTHONDONTWRITEBYTECODE=1
+root="$PWD"
+work="${1:-$root/build-r10}"
+[[ "$work" == /* ]] || work="$root/$work"
+opts=()
+if [[ -n "${R10_FIXTURES:-}" ]]; then
+    fixture="$(cd "$R10_FIXTURES" && pwd)"
+    opts+=("-DGT_R8_FIXTURES=$fixture")
+    if [[ -f "$fixture/P02_v4_tp.groute" ]]; then
+        opts+=("-DGT_R7_LIVE_DIR=$fixture")
+        export GT_R7_LIVE_DIR="$fixture"
+    fi
+fi
+if [[ -n "${R10_ATLAS:-}" ]]; then
+    export GT_R7_FULL_MAP="$R10_ATLAS"
+    opts+=("-DGT_R5_FULL_MAP=$R10_ATLAS" "-DGT_R8_FULL_MAP=$R10_ATLAS")
+fi
+if [[ -n "${R10_V3_DIR:-}" ]]; then opts+=("-DGT_R6_V3_DIR=$R10_V3_DIR"); fi
+if [[ -n "${R10_MIXED_DIR:-}" ]]; then opts+=("-DGT_R7_MIXED_DIR=$R10_MIXED_DIR"); fi
+for mode in avx2 scalar; do
+    simd=ON; [[ "$mode" == avx2 ]] || simd=OFF
+    "${CMAKE:-cmake}" -S . -B "$work/$mode" -DCMAKE_BUILD_TYPE=Release -DGT_ENABLE_AVX2="$simd" \
+        -DBUILD_TESTING=ON "${opts[@]}"
+    "${CMAKE:-cmake}" --build "$work/$mode" --parallel "${JOBS:-4}"
+    "${CTEST:-ctest}" --test-dir "$work/$mode" --output-on-failure
+done
+"${PYTHON:-python3}" -m unittest discover -s learner/tests -v
+if command -v node >/dev/null; then
+    for script in learner/player_ui/*.js; do node --check "$script"; done
+fi

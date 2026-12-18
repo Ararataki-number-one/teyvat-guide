@@ -1,0 +1,1 @@
+PASS loopback + actual tg-r4-probe: 28/28 fixture parts, list/mark/persist, P29 argv, replay rejection, demo isolation. No Win32 UI run.

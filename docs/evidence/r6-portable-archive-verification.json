@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "file": "teyvat_guide_r6_win64_portable.zip",
+  "members": 4168,
+  "main_routes": 28,
+  "collection_points": 436,
+  "map_included": false,
+  "map_sha256": "98d251e4ba02c3b7ae605e4da00f2bfc20755cea7ebaa52c01652ce3939025db",
+  "only_removed_payload_member": "data/snezhnaya_7_0/snezhnaya_7_0.gmap"
+}

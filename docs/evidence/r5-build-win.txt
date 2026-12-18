@@ -1,0 +1,36 @@
+-- Configuring done (0.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: <cloud-work>
+[  2%] Building CXX object CMakeFiles/gt_engine.dir/core/tracker/tracker.cpp.obj
+[  5%] Building CXX object CMakeFiles/gt_engine.dir/core/tracker/preprocess.cpp.obj
+[ 14%] Built target gt_detector
+[ 17%] Building CXX object CMakeFiles/gt_engine.dir/core/tracker/ncc_avx2.cpp.obj
+[ 20%] Linking CXX static library libgt_engine.a
+[ 28%] Built target gt_engine
+[ 31%] Building CXX object CMakeFiles/gt_static.dir/core/api/gtrack_c_api.cpp.obj
+[ 37%] Built target gt_writer
+[ 40%] Building CXX object CMakeFiles/gtrack_core.dir/core/api/gtrack_c_api.cpp.obj
+[ 42%] Linking CXX executable bin/gmap-build.exe
+[ 45%] Built target gmap-build
+[ 48%] Linking CXX static library libgt_static.a
+[ 48%] Built target gt_static
+[ 51%] Building CXX object CMakeFiles/gt_runtime_storage.dir/runtime/storage/progress.cpp.obj
+[ 54%] Building CXX object CMakeFiles/gt_runtime_storage.dir/runtime/storage/series.cpp.obj
+[ 57%] Linking CXX shared library bin/gtrack_core.dll
+[ 57%] Built target gtrack_core
+[ 60%] Building CXX object CMakeFiles/gt_runtime_storage.dir/runtime/storage/vault.cpp.obj
+[ 62%] Building CXX object CMakeFiles/gt_runtime_storage.dir/runtime/storage/config.cpp.obj
+[ 65%] Building CXX object CMakeFiles/gt_runtime_storage.dir/runtime/storage/catalog.cpp.obj
+[ 68%] Linking CXX static library libgt_runtime_storage.a
+[ 71%] Built target gt_runtime_storage
+[ 74%] Linking CXX executable bin/groute-check.exe
+[ 80%] Building CXX object CMakeFiles/TeyvatGuide.dir/runtime/app/main_win.cpp.obj
+[ 77%] Building CXX object CMakeFiles/tg-series-check.dir/runtime/storage/series_check.cpp.obj
+[ 82%] Built target groute-check
+[ 85%] Building CXX object CMakeFiles/TeyvatGuide.dir/runtime/app/pipeline_win.cpp.obj
+[ 88%] Linking CXX executable bin/tg-series-check.exe
+[ 88%] Built target tg-series-check
+[ 91%] Building CXX object CMakeFiles/TeyvatGuide.dir/runtime/app/demo_win.cpp.obj
+[ 94%] Building CXX object CMakeFiles/TeyvatGuide.dir/runtime/overlay/overlay_win.cpp.obj
+[ 97%] Linking CXX executable bin/TeyvatGuide.exe
+[100%] Built target TeyvatGuide

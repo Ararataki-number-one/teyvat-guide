@@ -1,0 +1,1073 @@
+{
+  "scope": "procedural fixtures, not independent real gameplay",
+  "input_brightness_pct": [
+    82,
+    100,
+    118
+  ],
+  "suites": {
+    "canonical": {
+      "82": {
+        "all": {
+          "TP": 24,
+          "FP": 0,
+          "TN": 92,
+          "FN": 0,
+          "extra_marks": 0,
+          "recall": 1.0,
+          "false_positive_rate": 0.0,
+          "zero_event_iid_upper95": 0.032037863175451764,
+          "by_kind": {
+            "chest": {
+              "TP": 8,
+              "FP": 0,
+              "TN": 36,
+              "FN": 0
+            },
+            "oculus": {
+              "TP": 8,
+              "FP": 0,
+              "TN": 20,
+              "FN": 0
+            },
+            "investigate": {
+              "TP": 8,
+              "FP": 0,
+              "TN": 36,
+              "FN": 0
+            }
+          }
+        },
+        "core": {
+          "TP": 24,
+          "FP": 0,
+          "TN": 92,
+          "FN": 0,
+          "extra_marks": 0,
+          "recall": 1.0,
+          "false_positive_rate": 0.0,
+          "zero_event_iid_upper95": 0.032037863175451764,
+          "by_kind": {
+            "chest": {
+              "TP": 8,
+              "FP": 0,
+              "TN": 36,
+              "FN": 0
+            },
+            "oculus": {
+              "TP": 8,
+              "FP": 0,
+              "TN": 20,
+              "FN": 0
+            },
+            "investigate": {
+              "TP": 8,
+              "FP": 0,
+              "TN": 36,
+              "FN": 0
+            }
+          }
+        },
+        "additional": {
+          "TP": 0,
+          "FP": 0,
+          "TN": 0,
+          "FN": 0,
+          "extra_marks": 0,
+          "recall": null,
+          "false_positive_rate": null,
+          "by_kind": {}
+        },
+        "failing": []
+      },
+      "100": {
+        "all": {
+          "TP": 24,
+          "FP": 0,
+          "TN": 92,
+          "FN": 0,
+          "extra_marks": 0,
+          "recall": 1.0,
+          "false_positive_rate": 0.0,
+          "zero_event_iid_upper95": 0.032037863175451764,
+          "by_kind": {
+            "chest": {
+              "TP": 8,
+              "FP": 0,
+              "TN": 36,
+              "FN": 0
+            },
+            "oculus": {
+              "TP": 8,
+              "FP": 0,
+              "TN": 20,
+              "FN": 0
+            },
+            "investigate": {
+              "TP": 8,
+              "FP": 0,
+              "TN": 36,
+              "FN": 0
+            }
+          }
+        },
+        "core": {
+          "TP": 24,
+          "FP": 0,
+          "TN": 92,
+          "FN": 0,
+          "extra_marks": 0,
+          "recall": 1.0,
+          "false_positive_rate": 0.0,
+          "zero_event_iid_upper95": 0.032037863175451764,
+          "by_kind": {
+            "chest": {
+              "TP": 8,
+              "FP": 0,
+              "TN": 36,
+              "FN": 0
+            },
+            "oculus": {
+              "TP": 8,
+              "FP": 0,
+              "TN": 20,
+              "FN": 0
+            },
+            "investigate": {
+              "TP": 8,
+              "FP": 0,
+              "TN": 36,
+              "FN": 0
+            }
+          }
+        },
+        "additional": {
+          "TP": 0,
+          "FP": 0,
+          "TN": 0,
+          "FN": 0,
+          "extra_marks": 0,
+          "recall": null,
+          "false_positive_rate": null,
+          "by_kind": {}
+        },
+        "failing": []
+      },
+      "118": {
+        "all": {
+          "TP": 24,
+          "FP": 0,
+          "TN": 92,
+          "FN": 0,
+          "extra_marks": 0,
+          "recall": 1.0,
+          "false_positive_rate": 0.0,
+          "zero_event_iid_upper95": 0.032037863175451764,
+          "by_kind": {
+            "chest": {
+              "TP": 8,
+              "FP": 0,
+              "TN": 36,
+              "FN": 0
+            },
+            "oculus": {
+              "TP": 8,
+              "FP": 0,
+              "TN": 20,
+              "FN": 0
+            },
+            "investigate": {
+              "TP": 8,
+              "FP": 0,
+              "TN": 36,
+              "FN": 0
+            }
+          }
+        },
+        "core": {
+          "TP": 24,
+          "FP": 0,
+          "TN": 92,
+          "FN": 0,
+          "extra_marks": 0,
+          "recall": 1.0,
+          "false_positive_rate": 0.0,
+          "zero_event_iid_upper95": 0.032037863175451764,
+          "by_kind": {
+            "chest": {
+              "TP": 8,
+              "FP": 0,
+              "TN": 36,
+              "FN": 0
+            },
+            "oculus": {
+              "TP": 8,
+              "FP": 0,
+              "TN": 20,
+              "FN": 0
+            },
+            "investigate": {
+              "TP": 8,
+              "FP": 0,
+              "TN": 36,
+              "FN": 0
+            }
+          }
+        },
+        "additional": {
+          "TP": 0,
+          "FP": 0,
+          "TN": 0,
+          "FN": 0,
+          "extra_marks": 0,
+          "recall": null,
+          "false_positive_rate": null,
+          "by_kind": {}
+        },
+        "failing": []
+      }
+    },
+    "challenge": {
+      "82": {
+        "all": {
+          "TP": 66,
+          "FP": 0,
+          "TN": 96,
+          "FN": 6,
+          "extra_marks": 0,
+          "recall": 0.9166666666666666,
+          "false_positive_rate": 0.0,
+          "zero_event_iid_upper95": 0.03072367683353283,
+          "by_kind": {
+            "chest": {
+              "TP": 24,
+              "FP": 0,
+              "TN": 48,
+              "FN": 0
+            },
+            "oculus": {
+              "TP": 24,
+              "FP": 0,
+              "TN": 0,
+              "FN": 0
+            },
+            "investigate": {
+              "TP": 18,
+              "FP": 0,
+              "TN": 48,
+              "FN": 6
+            }
+          }
+        },
+        "core": {
+          "TP": 66,
+          "FP": 0,
+          "TN": 96,
+          "FN": 6,
+          "extra_marks": 0,
+          "recall": 0.9166666666666666,
+          "false_positive_rate": 0.0,
+          "zero_event_iid_upper95": 0.03072367683353283,
+          "by_kind": {
+            "chest": {
+              "TP": 24,
+              "FP": 0,
+              "TN": 48,
+              "FN": 0
+            },
+            "oculus": {
+              "TP": 24,
+              "FP": 0,
+              "TN": 0,
+              "FN": 0
+            },
+            "investigate": {
+              "TP": 18,
+              "FP": 0,
+              "TN": 48,
+              "FN": 6
+            }
+          }
+        },
+        "additional": {
+          "TP": 0,
+          "FP": 0,
+          "TN": 0,
+          "FN": 0,
+          "extra_marks": 0,
+          "recall": null,
+          "false_positive_rate": null,
+          "by_kind": {}
+        },
+        "failing": [
+          {
+            "name": "01/investigate/challenge",
+            "kind": "investigate",
+            "expected": true,
+            "marks": [],
+            "result": "FN"
+          },
+          {
+            "name": "04/investigate/challenge",
+            "kind": "investigate",
+            "expected": true,
+            "marks": [],
+            "result": "FN"
+          },
+          {
+            "name": "16/investigate/challenge",
+            "kind": "investigate",
+            "expected": true,
+            "marks": [],
+            "result": "FN"
+          },
+          {
+            "name": "17/investigate/challenge",
+            "kind": "investigate",
+            "expected": true,
+            "marks": [],
+            "result": "FN"
+          },
+          {
+            "name": "21/investigate/challenge",
+            "kind": "investigate",
+            "expected": true,
+            "marks": [],
+            "result": "FN"
+          },
+          {
+            "name": "22/investigate/challenge",
+            "kind": "investigate",
+            "expected": true,
+            "marks": [],
+            "result": "FN"
+          }
+        ]
+      },
+      "100": {
+        "all": {
+          "TP": 70,
+          "FP": 0,
+          "TN": 96,
+          "FN": 2,
+          "extra_marks": 0,
+          "recall": 0.9722222222222222,
+          "false_positive_rate": 0.0,
+          "zero_event_iid_upper95": 0.03072367683353283,
+          "by_kind": {
+            "chest": {
+              "TP": 24,
+              "FP": 0,
+              "TN": 48,
+              "FN": 0
+            },
+            "oculus": {
+              "TP": 24,
+              "FP": 0,
+              "TN": 0,
+              "FN": 0
+            },
+            "investigate": {
+              "TP": 22,
+              "FP": 0,
+              "TN": 48,
+              "FN": 2
+            }
+          }
+        },
+        "core": {
+          "TP": 70,
+          "FP": 0,
+          "TN": 96,
+          "FN": 2,
+          "extra_marks": 0,
+          "recall": 0.9722222222222222,
+          "false_positive_rate": 0.0,
+          "zero_event_iid_upper95": 0.03072367683353283,
+          "by_kind": {
+            "chest": {
+              "TP": 24,
+              "FP": 0,
+              "TN": 48,
+              "FN": 0
+            },
+            "oculus": {
+              "TP": 24,
+              "FP": 0,
+              "TN": 0,
+              "FN": 0
+            },
+            "investigate": {
+              "TP": 22,
+              "FP": 0,
+              "TN": 48,
+              "FN": 2
+            }
+          }
+        },
+        "additional": {
+          "TP": 0,
+          "FP": 0,
+          "TN": 0,
+          "FN": 0,
+          "extra_marks": 0,
+          "recall": null,
+          "false_positive_rate": null,
+          "by_kind": {}
+        },
+        "failing": [
+          {
+            "name": "01/investigate/challenge",
+            "kind": "investigate",
+            "expected": true,
+            "marks": [],
+            "result": "FN"
+          },
+          {
+            "name": "05/investigate/challenge",
+            "kind": "investigate",
+            "expected": true,
+            "marks": [],
+            "result": "FN"
+          }
+        ]
+      },
+      "118": {
+        "all": {
+          "TP": 62,
+          "FP": 1,
+          "TN": 95,
+          "FN": 10,
+          "extra_marks": 0,
+          "recall": 0.8611111111111112,
+          "false_positive_rate": 0.010416666666666666,
+          "by_kind": {
+            "chest": {
+              "TP": 23,
+              "FP": 0,
+              "TN": 48,
+              "FN": 1
+            },
+            "oculus": {
+              "TP": 23,
+              "FP": 0,
+              "TN": 0,
+              "FN": 1
+            },
+            "investigate": {
+              "TP": 16,
+              "FP": 1,
+              "TN": 47,
+              "FN": 8
+            }
+          }
+        },
+        "core": {
+          "TP": 62,
+          "FP": 1,
+          "TN": 95,
+          "FN": 10,
+          "extra_marks": 0,
+          "recall": 0.8611111111111112,
+          "false_positive_rate": 0.010416666666666666,
+          "by_kind": {
+            "chest": {
+              "TP": 23,
+              "FP": 0,
+              "TN": 48,
+              "FN": 1
+            },
+            "oculus": {
+              "TP": 23,
+              "FP": 0,
+              "TN": 0,
+              "FN": 1
+            },
+            "investigate": {
+              "TP": 16,
+              "FP": 1,
+              "TN": 47,
+              "FN": 8
+            }
+          }
+        },
+        "additional": {
+          "TP": 0,
+          "FP": 0,
+          "TN": 0,
+          "FN": 0,
+          "extra_marks": 0,
+          "recall": null,
+          "false_positive_rate": null,
+          "by_kind": {}
+        },
+        "failing": [
+          {
+            "name": "07/chest/challenge",
+            "kind": "chest",
+            "expected": true,
+            "marks": [],
+            "result": "FN"
+          },
+          {
+            "name": "13/oculus/challenge",
+            "kind": "oculus",
+            "expected": true,
+            "marks": [],
+            "result": "FN"
+          },
+          {
+            "name": "01/investigate/challenge",
+            "kind": "investigate",
+            "expected": true,
+            "marks": [],
+            "result": "FN"
+          },
+          {
+            "name": "05/investigate/challenge",
+            "kind": "investigate",
+            "expected": true,
+            "marks": [],
+            "result": "FN"
+          },
+          {
+            "name": "06/investigate/challenge",
+            "kind": "investigate",
+            "expected": true,
+            "marks": [],
+            "result": "FN"
+          },
+          {
+            "name": "08/investigate/challenge",
+            "kind": "investigate",
+            "expected": true,
+            "marks": [],
+            "result": "FN"
+          },
+          {
+            "name": "12/investigate/challenge",
+            "kind": "investigate",
+            "expected": true,
+            "marks": [],
+            "result": "FN"
+          },
+          {
+            "name": "13/investigate/challenge",
+            "kind": "investigate",
+            "expected": true,
+            "marks": [],
+            "result": "FN"
+          },
+          {
+            "name": "14/investigate/challenge",
+            "kind": "investigate",
+            "expected": true,
+            "marks": [],
+            "result": "FN"
+          },
+          {
+            "name": "23/investigate/challenge",
+            "kind": "investigate",
+            "expected": true,
+            "marks": [],
+            "result": "FN"
+          },
+          {
+            "name": "10/npc/challenge",
+            "kind": "investigate",
+            "expected": false,
+            "marks": [
+              5
+            ],
+            "result": "FP"
+          }
+        ]
+      }
+    },
+    "winter": {
+      "82": {
+        "all": {
+          "TP": 192,
+          "FP": 0,
+          "TN": 576,
+          "FN": 0,
+          "extra_marks": 0,
+          "recall": 1.0,
+          "false_positive_rate": 0.0,
+          "zero_event_iid_upper95": 0.005187422697064403,
+          "by_kind": {
+            "chest": {
+              "TP": 24,
+              "FP": 0,
+              "TN": 72,
+              "FN": 0
+            },
+            "investigate": {
+              "TP": 24,
+              "FP": 0,
+              "TN": 72,
+              "FN": 0
+            },
+            "oculus": {
+              "TP": 24,
+              "FP": 0,
+              "TN": 72,
+              "FN": 0
+            },
+            "wingdrop": {
+              "TP": 24,
+              "FP": 0,
+              "TN": 72,
+              "FN": 0
+            },
+            "button": {
+              "TP": 24,
+              "FP": 0,
+              "TN": 72,
+              "FN": 0
+            },
+            "blueprint": {
+              "TP": 24,
+              "FP": 0,
+              "TN": 72,
+              "FN": 0
+            },
+            "mora": {
+              "TP": 24,
+              "FP": 0,
+              "TN": 72,
+              "FN": 0
+            },
+            "spincrystal": {
+              "TP": 24,
+              "FP": 0,
+              "TN": 72,
+              "FN": 0
+            }
+          }
+        },
+        "core": {
+          "TP": 72,
+          "FP": 0,
+          "TN": 216,
+          "FN": 0,
+          "extra_marks": 0,
+          "recall": 1.0,
+          "false_positive_rate": 0.0,
+          "zero_event_iid_upper95": 0.01377339759046814,
+          "by_kind": {
+            "chest": {
+              "TP": 24,
+              "FP": 0,
+              "TN": 72,
+              "FN": 0
+            },
+            "investigate": {
+              "TP": 24,
+              "FP": 0,
+              "TN": 72,
+              "FN": 0
+            },
+            "oculus": {
+              "TP": 24,
+              "FP": 0,
+              "TN": 72,
+              "FN": 0
+            }
+          }
+        },
+        "additional": {
+          "TP": 120,
+          "FP": 0,
+          "TN": 360,
+          "FN": 0,
+          "extra_marks": 0,
+          "recall": 1.0,
+          "false_positive_rate": 0.0,
+          "zero_event_iid_upper95": 0.008286950875235677,
+          "by_kind": {
+            "wingdrop": {
+              "TP": 24,
+              "FP": 0,
+              "TN": 72,
+              "FN": 0
+            },
+            "button": {
+              "TP": 24,
+              "FP": 0,
+              "TN": 72,
+              "FN": 0
+            },
+            "blueprint": {
+              "TP": 24,
+              "FP": 0,
+              "TN": 72,
+              "FN": 0
+            },
+            "mora": {
+              "TP": 24,
+              "FP": 0,
+              "TN": 72,
+              "FN": 0
+            },
+            "spincrystal": {
+              "TP": 24,
+              "FP": 0,
+              "TN": 72,
+              "FN": 0
+            }
+          }
+        },
+        "failing": []
+      },
+      "100": {
+        "all": {
+          "TP": 192,
+          "FP": 0,
+          "TN": 576,
+          "FN": 0,
+          "extra_marks": 0,
+          "recall": 1.0,
+          "false_positive_rate": 0.0,
+          "zero_event_iid_upper95": 0.005187422697064403,
+          "by_kind": {
+            "chest": {
+              "TP": 24,
+              "FP": 0,
+              "TN": 72,
+              "FN": 0
+            },
+            "investigate": {
+              "TP": 24,
+              "FP": 0,
+              "TN": 72,
+              "FN": 0
+            },
+            "oculus": {
+              "TP": 24,
+              "FP": 0,
+              "TN": 72,
+              "FN": 0
+            },
+            "wingdrop": {
+              "TP": 24,
+              "FP": 0,
+              "TN": 72,
+              "FN": 0
+            },
+            "button": {
+              "TP": 24,
+              "FP": 0,
+              "TN": 72,
+              "FN": 0
+            },
+            "blueprint": {
+              "TP": 24,
+              "FP": 0,
+              "TN": 72,
+              "FN": 0
+            },
+            "mora": {
+              "TP": 24,
+              "FP": 0,
+              "TN": 72,
+              "FN": 0
+            },
+            "spincrystal": {
+              "TP": 24,
+              "FP": 0,
+              "TN": 72,
+              "FN": 0
+            }
+          }
+        },
+        "core": {
+          "TP": 72,
+          "FP": 0,
+          "TN": 216,
+          "FN": 0,
+          "extra_marks": 0,
+          "recall": 1.0,
+          "false_positive_rate": 0.0,
+          "zero_event_iid_upper95": 0.01377339759046814,
+          "by_kind": {
+            "chest": {
+              "TP": 24,
+              "FP": 0,
+              "TN": 72,
+              "FN": 0
+            },
+            "investigate": {
+              "TP": 24,
+              "FP": 0,
+              "TN": 72,
+              "FN": 0
+            },
+            "oculus": {
+              "TP": 24,
+              "FP": 0,
+              "TN": 72,
+              "FN": 0
+            }
+          }
+        },
+        "additional": {
+          "TP": 120,
+          "FP": 0,
+          "TN": 360,
+          "FN": 0,
+          "extra_marks": 0,
+          "recall": 1.0,
+          "false_positive_rate": 0.0,
+          "zero_event_iid_upper95": 0.008286950875235677,
+          "by_kind": {
+            "wingdrop": {
+              "TP": 24,
+              "FP": 0,
+              "TN": 72,
+              "FN": 0
+            },
+            "button": {
+              "TP": 24,
+              "FP": 0,
+              "TN": 72,
+              "FN": 0
+            },
+            "blueprint": {
+              "TP": 24,
+              "FP": 0,
+              "TN": 72,
+              "FN": 0
+            },
+            "mora": {
+              "TP": 24,
+              "FP": 0,
+              "TN": 72,
+              "FN": 0
+            },
+            "spincrystal": {
+              "TP": 24,
+              "FP": 0,
+              "TN": 72,
+              "FN": 0
+            }
+          }
+        },
+        "failing": []
+      },
+      "118": {
+        "all": {
+          "TP": 181,
+          "FP": 0,
+          "TN": 576,
+          "FN": 11,
+          "extra_marks": 0,
+          "recall": 0.9427083333333334,
+          "false_positive_rate": 0.0,
+          "zero_event_iid_upper95": 0.005187422697064403,
+          "by_kind": {
+            "chest": {
+              "TP": 24,
+              "FP": 0,
+              "TN": 72,
+              "FN": 0
+            },
+            "investigate": {
+              "TP": 24,
+              "FP": 0,
+              "TN": 72,
+              "FN": 0
+            },
+            "oculus": {
+              "TP": 24,
+              "FP": 0,
+              "TN": 72,
+              "FN": 0
+            },
+            "wingdrop": {
+              "TP": 24,
+              "FP": 0,
+              "TN": 72,
+              "FN": 0
+            },
+            "button": {
+              "TP": 23,
+              "FP": 0,
+              "TN": 72,
+              "FN": 1
+            },
+            "blueprint": {
+              "TP": 20,
+              "FP": 0,
+              "TN": 72,
+              "FN": 4
+            },
+            "mora": {
+              "TP": 22,
+              "FP": 0,
+              "TN": 72,
+              "FN": 2
+            },
+            "spincrystal": {
+              "TP": 20,
+              "FP": 0,
+              "TN": 72,
+              "FN": 4
+            }
+          }
+        },
+        "core": {
+          "TP": 72,
+          "FP": 0,
+          "TN": 216,
+          "FN": 0,
+          "extra_marks": 0,
+          "recall": 1.0,
+          "false_positive_rate": 0.0,
+          "zero_event_iid_upper95": 0.01377339759046814,
+          "by_kind": {
+            "chest": {
+              "TP": 24,
+              "FP": 0,
+              "TN": 72,
+              "FN": 0
+            },
+            "investigate": {
+              "TP": 24,
+              "FP": 0,
+              "TN": 72,
+              "FN": 0
+            },
+            "oculus": {
+              "TP": 24,
+              "FP": 0,
+              "TN": 72,
+              "FN": 0
+            }
+          }
+        },
+        "additional": {
+          "TP": 109,
+          "FP": 0,
+          "TN": 360,
+          "FN": 11,
+          "extra_marks": 0,
+          "recall": 0.9083333333333333,
+          "false_positive_rate": 0.0,
+          "zero_event_iid_upper95": 0.008286950875235677,
+          "by_kind": {
+            "wingdrop": {
+              "TP": 24,
+              "FP": 0,
+              "TN": 72,
+              "FN": 0
+            },
+            "button": {
+              "TP": 23,
+              "FP": 0,
+              "TN": 72,
+              "FN": 1
+            },
+            "blueprint": {
+              "TP": 20,
+              "FP": 0,
+              "TN": 72,
+              "FN": 4
+            },
+            "mora": {
+              "TP": 22,
+              "FP": 0,
+              "TN": 72,
+              "FN": 2
+            },
+            "spincrystal": {
+              "TP": 20,
+              "FP": 0,
+              "TN": 72,
+              "FN": 4
+            }
+          }
+        },
+        "failing": [
+          {
+            "name": "000/button/fresh",
+            "kind": "button",
+            "expected": true,
+            "marks": [],
+            "result": "FN"
+          },
+          {
+            "name": "001/blueprint/fresh_behind_old",
+            "kind": "blueprint",
+            "expected": true,
+            "marks": [],
+            "result": "FN"
+          },
+          {
+            "name": "006/blueprint/fresh",
+            "kind": "blueprint",
+            "expected": true,
+            "marks": [],
+            "result": "FN"
+          },
+          {
+            "name": "007/blueprint/fresh_behind_old",
+            "kind": "blueprint",
+            "expected": true,
+            "marks": [],
+            "result": "FN"
+          },
+          {
+            "name": "014/blueprint/fresh",
+            "kind": "blueprint",
+            "expected": true,
+            "marks": [],
+            "result": "FN"
+          },
+          {
+            "name": "002/mora/fresh",
+            "kind": "mora",
+            "expected": true,
+            "marks": [],
+            "result": "FN"
+          },
+          {
+            "name": "009/mora/fresh_behind_old",
+            "kind": "mora",
+            "expected": true,
+            "marks": [],
+            "result": "FN"
+          },
+          {
+            "name": "002/spincrystal/fresh",
+            "kind": "spincrystal",
+            "expected": true,
+            "marks": [],
+            "result": "FN"
+          },
+          {
+            "name": "013/spincrystal/fresh_behind_old",
+            "kind": "spincrystal",
+            "expected": true,
+            "marks": [],
+            "result": "FN"
+          },
+          {
+            "name": "016/spincrystal/fresh",
+            "kind": "spincrystal",
+            "expected": true,
+            "marks": [],
+            "result": "FN"
+          },
+          {
+            "name": "022/spincrystal/fresh",
+            "kind": "spincrystal",
+            "expected": true,
+            "marks": [],
+            "result": "FN"
+          }
+        ]
+      }
+    }
+  }
+}

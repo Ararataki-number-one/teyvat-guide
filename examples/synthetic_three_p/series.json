@@ -1,0 +1,330 @@
+{
+  "format_version": 1,
+  "bvid": "BV1xx0000000",
+  "title": "R2 synthetic route cross-P test",
+  "parts": [
+    {
+      "part": 1,
+      "title": "合成第1段 共1个(22)成就数1 冰神瞳23",
+      "role": "main",
+      "route": "P01.groute",
+      "status": "learned",
+      "expected": {
+        "ranges": {
+          "chest": [
+            22,
+            22
+          ],
+          "oculus": [
+            23,
+            23
+          ]
+        },
+        "counts": {
+          "chest": 1,
+          "oculus": 1
+        },
+        "ids": {
+          "chest": [
+            22
+          ],
+          "oculus": [
+            23
+          ]
+        },
+        "quests": [],
+        "realms": [],
+        "label": "合成第1段",
+        "achievement_count": 1
+      },
+      "cid": 1001,
+      "duration": 16,
+      "actual": {
+        "counts": {
+          "chest": 1,
+          "oculus": 1
+        },
+        "ids": {
+          "chest": [
+            22
+          ],
+          "oculus": [
+            23
+          ]
+        },
+        "confirmed_ids": {},
+        "reviewed_points": 0
+      },
+      "reconciliation": {
+        "missing": {},
+        "unexpected": {},
+        "duplicates": {},
+        "unverified": {
+          "chest": [
+            22
+          ],
+          "oculus": [
+            23
+          ]
+        },
+        "unresolved": [
+          {
+            "id": "p0001",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p0002",
+            "kind": "oculus",
+            "reason": "candidate_only"
+          }
+        ],
+        "count_delta": {
+          "chest": 0,
+          "oculus": 0
+        },
+        "unscoped_counts": {}
+      },
+      "media": "local",
+      "samples": {
+        "frames": 64,
+        "tracked": 58,
+        "waypoints": 10,
+        "points": 2
+      }
+    },
+    {
+      "part": 2,
+      "title": "合成第2段 共1个(42)成就数2 影生翼滴43",
+      "role": "main",
+      "route": "P02.groute",
+      "status": "learned",
+      "expected": {
+        "ranges": {
+          "chest": [
+            42,
+            42
+          ],
+          "wingdrop": [
+            43,
+            43
+          ]
+        },
+        "counts": {
+          "chest": 1,
+          "wingdrop": 1
+        },
+        "ids": {
+          "chest": [
+            42
+          ],
+          "wingdrop": [
+            43
+          ]
+        },
+        "quests": [],
+        "realms": [],
+        "label": "合成第2段",
+        "achievement_count": 2
+      },
+      "cid": 1002,
+      "duration": 16,
+      "actual": {
+        "counts": {
+          "chest": 1,
+          "wingdrop": 1
+        },
+        "ids": {
+          "chest": [
+            42
+          ],
+          "wingdrop": [
+            43
+          ]
+        },
+        "confirmed_ids": {},
+        "reviewed_points": 0
+      },
+      "reconciliation": {
+        "missing": {},
+        "unexpected": {},
+        "duplicates": {},
+        "unverified": {
+          "chest": [
+            42
+          ],
+          "wingdrop": [
+            43
+          ]
+        },
+        "unresolved": [
+          {
+            "id": "p0001",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p0002",
+            "kind": "wingdrop",
+            "reason": "candidate_only"
+          }
+        ],
+        "count_delta": {
+          "chest": 0,
+          "wingdrop": 0
+        },
+        "unscoped_counts": {}
+      },
+      "media": "local",
+      "samples": {
+        "frames": 64,
+        "tracked": 58,
+        "waypoints": 10,
+        "points": 2
+      }
+    },
+    {
+      "part": 3,
+      "title": "合成第3段 共1个(62)成就数3 枪械蓝图64",
+      "role": "main",
+      "route": "P03.groute",
+      "status": "learned",
+      "expected": {
+        "ranges": {
+          "chest": [
+            62,
+            62
+          ],
+          "blueprint": [
+            64,
+            64
+          ]
+        },
+        "counts": {
+          "chest": 1,
+          "blueprint": 1
+        },
+        "ids": {
+          "chest": [
+            62
+          ],
+          "blueprint": [
+            64
+          ]
+        },
+        "quests": [],
+        "realms": [],
+        "label": "合成第3段",
+        "achievement_count": 3
+      },
+      "cid": 1003,
+      "duration": 16,
+      "actual": {
+        "counts": {
+          "chest": 1,
+          "blueprint": 1
+        },
+        "ids": {
+          "chest": [
+            62
+          ],
+          "blueprint": [
+            63
+          ]
+        },
+        "confirmed_ids": {},
+        "reviewed_points": 0
+      },
+      "reconciliation": {
+        "missing": {
+          "blueprint": [
+            64
+          ]
+        },
+        "unexpected": {
+          "blueprint": [
+            63
+          ]
+        },
+        "duplicates": {},
+        "unverified": {
+          "chest": [
+            62
+          ],
+          "blueprint": [
+            64
+          ]
+        },
+        "unresolved": [
+          {
+            "id": "p0001",
+            "kind": "chest",
+            "reason": "candidate_only"
+          },
+          {
+            "id": "p0002",
+            "kind": "blueprint",
+            "reason": "outside_title"
+          }
+        ],
+        "count_delta": {
+          "chest": 0,
+          "blueprint": 0
+        },
+        "unscoped_counts": {}
+      },
+      "media": "local",
+      "samples": {
+        "frames": 64,
+        "tracked": 58,
+        "waypoints": 10,
+        "points": 2
+      }
+    }
+  ],
+  "expected": {
+    "headline_counts": {},
+    "mentioned_without_count": [],
+    "numbered_counts": {
+      "chest": 3,
+      "oculus": 1,
+      "wingdrop": 1,
+      "blueprint": 1
+    },
+    "numbered_bounds": {
+      "chest": [
+        22,
+        62
+      ],
+      "oculus": [
+        23,
+        23
+      ],
+      "wingdrop": [
+        43,
+        43
+      ],
+      "blueprint": [
+        64,
+        64
+      ]
+    },
+    "numbered_overlaps": {},
+    "unassigned_counts": {},
+    "correction_repeats": {},
+    "realms": [],
+    "achievement_count": 3
+  },
+  "evidence": "part_status_and_observed_candidates",
+  "pagelist_sha256": "3baf5c638ead17765ff6dbafaeb044deea8b96120e56d827ecdedc14ee6d92c0",
+  "duration": 48,
+  "map": "series-demo.gmap",
+  "map_sha256": "af640220000cfe6312d4681758da377024df36c03ab6ad03614fb15199054ac3",
+  "by_status": {
+    "learned": [
+      1,
+      2,
+      3
+    ]
+  }
+}
